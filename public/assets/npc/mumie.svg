@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 300" width="170" height="300">
+<!-- Imi, der freundliche Mumienwächter – vorläufige Grafik, bewusst niedlich und nicht gruselig -->
+<defs>
+<linearGradient id="b" x1="0" x2="1"><stop offset="0" stop-color="#fbf3df"/><stop offset=".6" stop-color="#efe2c0"/><stop offset="1" stop-color="#d9c79c"/></linearGradient>
+</defs>
+<g stroke="#5a3a1e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+<!-- Füße -->
+<ellipse cx="66" cy="286" rx="18" ry="9" fill="url(#b)"/><ellipse cx="104" cy="286" rx="18" ry="9" fill="url(#b)"/>
+<!-- Körper -->
+<path d="M44,120 Q40,90 85,86 Q130,90 126,120 L132,270 Q85,288 38,270 Z" fill="url(#b)"/>
+<g fill="none" stroke="#c9b48a" stroke-width="2.4">
+<path d="M42,140 Q85,128 128,146"/><path d="M41,166 Q85,182 129,160"/><path d="M40,192 Q85,178 130,200"/><path d="M39,218 Q85,236 131,212"/><path d="M38,246 Q85,232 132,252"/>
+</g>
+<!-- Arme -->
+<path d="M44,124 Q24,150 30,186 L44,186 L52,150 Z" fill="url(#b)"/>
+<path d="M126,124 Q150,132 154,108 L144,100 Q136,120 120,128 Z" fill="url(#b)"/>
+<circle cx="148" cy="98" r="10" fill="url(#b)"/>
+<!-- lose Binde, die lustig flattert -->
+<path d="M30,184 Q14,206 26,226 Q34,240 22,254" fill="none" stroke="#efe2c0" stroke-width="9"/>
+<path d="M30,184 Q14,206 26,226 Q34,240 22,254" fill="none" stroke-width="1.4"/>
+<!-- Kopf -->
+<ellipse cx="85" cy="62" rx="40" ry="38" fill="url(#b)"/>
+<g fill="none" stroke="#c9b48a" stroke-width="2.4"><path d="M48,46 Q85,30 122,48"/><path d="M46,84 Q85,98 124,82"/></g>
+<!-- Augenschlitz -->
+<path d="M50,52 Q85,44 120,52 L120,72 Q85,80 50,72 Z" fill="#6b4a2e"/>
+</g>
+<!-- große freundliche Augen -->
+<g stroke="#2b1a0e" stroke-width="2">
+<ellipse cx="72" cy="62" rx="12" ry="12" fill="#fff"/><ellipse cx="99" cy="62" rx="12" ry="12" fill="#fff"/>
+</g>
+<g fill="#2b1a0e"><circle cx="74" cy="64" r="6"/><circle cx="101" cy="64" r="6"/></g>
+<g fill="#fff"><circle cx="76" cy="61" r="2.2"/><circle cx="103" cy="61" r="2.2"/></g>
+<!-- Wangen und Lächeln -->
+<g fill="#f2a28a" opacity=".7"><ellipse cx="58" cy="86" rx="8" ry="5"/><ellipse cx="112" cy="86" rx="8" ry="5"/></g>
+<path d="M74,88 Q85,98 96,88" fill="none" stroke="#5a3a1e" stroke-width="3" stroke-linecap="round"/>
+<!-- kleiner goldener Kragen -->
+<path d="M58,104 Q85,124 112,104 L112,112 Q85,132 58,112 Z" fill="#e0b043" stroke="#5a3a1e" stroke-width="2"/>
+<path d="M62,110 Q85,128 108,110" fill="none" stroke="#2f6aa6" stroke-width="3"/>
+</svg>

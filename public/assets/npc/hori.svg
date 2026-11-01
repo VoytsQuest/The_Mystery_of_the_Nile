@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 300" width="170" height="300">
+<!-- Schreiber Hori – vorläufige NPC-Grafik: Perücke, Schurz, Schreibpalette -->
+<defs>
+<linearGradient id="skin" x1="0" x2="1"><stop offset="0" stop-color="#b8743f"/><stop offset=".55" stop-color="#c98652"/><stop offset="1" stop-color="#9c5f31"/></linearGradient>
+<linearGradient id="linen" x1="0" x2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset=".7" stop-color="#f1e6cd"/><stop offset="1" stop-color="#d9c9a4"/></linearGradient>
+</defs>
+<g stroke="#3d2412" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+<path d="M64,226 L60,282 L74,282 L78,226 Z" fill="url(#skin)"/>
+<path d="M92,226 L96,282 L110,282 L106,226 Z" fill="url(#skin)"/>
+<path d="M50,292 Q50,281 62,281 L78,281 Q82,292 76,294 L54,294 Q50,294 50,292 Z" fill="#7a4a24"/>
+<path d="M94,281 L112,281 Q122,283 120,291 Q118,295 112,295 L94,294 Q90,288 94,281 Z" fill="#7a4a24"/>
+<path d="M50,150 L120,150 L130,232 Q85,242 40,232 Z" fill="url(#linen)"/>
+<path d="M78,162 L74,222 L94,222 L92,162 Z" fill="#2f6aa6"/>
+<path d="M48,146 L122,146 L122,160 L48,160 Z" fill="#e8dcc0"/>
+<path d="M52,100 Q86,90 118,100 L120,150 L50,150 Z" fill="url(#skin)"/>
+<path d="M56,98 Q85,128 114,98 Q104,90 85,90 Q66,90 56,98 Z" fill="#2f6aa6"/>
+<path d="M60,100 Q85,120 110,100" fill="none" stroke="#e0b043" stroke-width="4"/>
+<!-- Arm mit Papyrus, Arm mit Binse -->
+<path d="M52,104 Q38,112 36,140 L34,176 L46,178 L50,142 Z" fill="url(#skin)"/>
+<rect x="18" y="160" width="46" height="34" rx="4" fill="#f1dfb3"/>
+<path d="M24,170 h34 M24,178 h34 M24,186 h24" stroke="#8a6a3a" stroke-width="1.5"/>
+<path d="M118,104 Q134,112 136,134 L132,150 L114,146 L120,130 Z" fill="url(#skin)"/>
+<line x1="126" y1="150" x2="146" y2="112" stroke="#6b4421" stroke-width="3"/>
+<rect x="100" y="152" width="14" height="40" rx="2" fill="#a9763c" transform="rotate(-10 107 172)"/>
+<circle cx="106" cy="160" r="3" fill="#222"/><circle cx="108" cy="170" r="3" fill="#b0302a"/>
+<!-- Kopf mit Perücke -->
+<path d="M76,80 L76,96 L94,96 L94,80 Z" fill="url(#skin)"/>
+<path d="M54,46 Q54,10 85,8 Q116,10 116,46 L118,86 L104,86 L104,50 L66,50 L66,86 L52,86 Z" fill="#1b120b"/>
+<path d="M64,46 Q64,26 85,24 Q106,26 106,46 Q106,74 85,82 Q64,74 64,46 Z" fill="url(#skin)"/>
+<path d="M62,30 Q85,18 108,30 L108,40 Q85,30 62,40 Z" fill="#1b120b"/>
+</g>
+<g stroke="#3d2412" stroke-linecap="round" fill="none">
+<path d="M70,44 q7,-4 13,-1 M89,43 q7,-3 13,1" stroke-width="3"/>
+<path d="M85,52 q-3,7 1,10" stroke-width="2"/>
+<path d="M77,67 q8,6 16,0" stroke-width="2.4"/>
+</g>
+<g fill="#1b120b"><ellipse cx="76" cy="52" rx="3.2" ry="4"/><ellipse cx="95" cy="52" rx="3.2" ry="4"/></g>
+<g fill="#fff"><circle cx="77" cy="50.6" r="1.1"/><circle cx="96" cy="50.6" r="1.1"/></g>
+</svg>

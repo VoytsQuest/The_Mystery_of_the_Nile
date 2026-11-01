@@ -1,0 +1,195 @@
+{
+  "_hinweis": "Station 12 „Die Pyramiden von Giseh“. Fachgrundlage: Buchvorlage S. 94–95 (Maße, Sphinx, Tempel, Querschnitt). Baumeister Seneb ist eine erfundene Figur. Wie genau die Pyramiden gebaut wurden, steht nicht in der Buchvorlage: Werkzeuge, Transport und die Aussage zu den Arbeitern sind ergänzt und zur fachlichen Prüfung markiert (siehe README).",
+  "npcName": "Baumeister Seneb",
+  "npcTexture": "npc-baumeister-gross",
+  "npcScale": 0.86,
+  "intro": [
+    {
+      "speaker": "Baumeister Seneb",
+      "text": "Sei gegrüßt, {name}! Ich bin Seneb, Baumeister des Pharaos. Sieh nur – die Pyramiden von Giseh!"
+    },
+    {
+      "speaker": "Baumeister Seneb",
+      "text": "Die größte gehört Pharao Cheops, die zweite seinem Sohn Chephren, die kleinste seinem Enkel Mykerinos."
+    },
+    {
+      "speaker": "Baumeister Seneb",
+      "text": "Die Cheops-Pyramide ist über 146 Meter hoch. Bis ins Mittelalter war sie das höchste Bauwerk, das Menschen je errichtet hatten."
+    },
+    {
+      "speaker": "Baumeister Seneb",
+      "text": "Eine Pyramide ist ein Grabmal für den Pharao. Willst du mir beim Bauen helfen? Dann brauchen wir zuerst die richtige Ausrüstung."
+    }
+  ],
+  "tools": {
+    "title": "Was wird gebraucht?",
+    "step": "Teil 1 von 4",
+    "text": "Wähle die 5 Dinge aus, die die Bauleute zum Bewegen und Setzen der Steinblöcke brauchen.",
+    "need": 5,
+    "items": [
+      {
+        "key": "s12-steinbloecke",
+        "label": "Steinblöcke",
+        "correct": true
+      },
+      {
+        "key": "s12-schlitten",
+        "label": "Holzschlitten",
+        "correct": true
+      },
+      {
+        "key": "s12-seile",
+        "label": "Seile",
+        "correct": true
+      },
+      {
+        "key": "s12-rampe",
+        "label": "Rampe",
+        "correct": true
+      },
+      {
+        "key": "s12-saege",
+        "label": "Säge",
+        "correct": false,
+        "why": "Zum Ziehen und Aufsetzen der fertigen Blöcke braucht man keine Säge."
+      },
+      {
+        "key": "s12-kupfernaegel",
+        "label": "Kupfernägel",
+        "correct": false,
+        "why": "Steinblöcke werden nicht zusammengenagelt – sie liegen durch ihr Gewicht fest aufeinander."
+      },
+      {
+        "key": "s12-lot",
+        "label": "Lot",
+        "correct": true
+      },
+      {
+        "key": "s12-sklaven",
+        "label": "Sklaven",
+        "correct": false,
+        "why": "Nach heutigem Wissen bauten keine Sklaven die Pyramiden, sondern Arbeiter, die dafür versorgt wurden, und Bauern im Frondienst."
+      }
+    ],
+    "done": "Sehr gut! Steinblöcke, Holzschlitten, Seile, eine Rampe – und ein Lot, damit die Steinlagen gerade werden."
+  },
+  "transportIntro": [
+    {
+      "speaker": "Baumeister Seneb",
+      "text": "Jetzt wird es schwer – im wahrsten Sinne! Die Blöcke müssen hinauf auf die Pyramide."
+    },
+    {
+      "speaker": "Baumeister Seneb",
+      "text": "Wie genau die Ägypter das gemacht haben, ist bis heute nicht ganz geklärt. Viele Forscher vermuten Rampen, Schlitten und Seile – so probieren wir es."
+    }
+  ],
+  "transport": {
+    "banner": "Auf der Baustelle",
+    "text": "Ziehe den Schlitten die Rampe hinauf: Tippe auf „Ziehen!“ oder wische nach rechts oben.",
+    "facts": [
+      "Gut gezogen! Für einen Block brauchte man viele Menschen, die gemeinsam am Seil ziehen.",
+      "Noch einer! Die Arbeit an einer Pyramide dauerte viele Jahre."
+    ],
+    "done": "Geschafft – alle drei Blöcke liegen oben! Gemeinsam habt ihr eine Steinlage weitergebaut."
+  },
+  "insideIntro": [
+    {
+      "speaker": "Baumeister Seneb",
+      "text": "Gute Arbeit, {name}! Jetzt zeige ich dir ein Geheimnis: das Innere der großen Cheops-Pyramide."
+    },
+    {
+      "speaker": "Baumeister Seneb",
+      "text": "Stell dir vor, wir schneiden die Pyramide in der Mitte durch. Dann sieht man die Gänge und Kammern."
+    }
+  ],
+  "inside": {
+    "title": "Im Inneren der Pyramide",
+    "text": "Tippe im Querschnitt auf die richtige Stelle:",
+    "caption": "Schnitt durch die Cheops-Pyramide (vereinfacht nach dem Buch)",
+    "targets": [
+      {
+        "id": "eingang",
+        "name": "Eingang",
+        "short": "Eingang",
+        "article": "der Eingang",
+        "hint": "Er liegt außen an der Seite der Pyramide, ein Stück über dem Boden.",
+        "explain": "Richtig, das ist der Eingang. Von hier führt ein langer Gang schräg nach unten."
+      },
+      {
+        "id": "grabkammer",
+        "name": "ursprüngliche, unvollendete Grabkammer",
+        "short": "unvollendete Grabkammer",
+        "article": "die unvollendete Grabkammer",
+        "hint": "Sie liegt ganz tief unten im Felsen – unter der Pyramide.",
+        "explain": "Genau! Diese Kammer tief im Felsen wurde nie fertig gebaut.",
+        "side": "left"
+      },
+      {
+        "id": "galerie",
+        "name": "Große Galerie",
+        "short": "Große Galerie",
+        "article": "die Große Galerie",
+        "hint": "Ein langer, breiter Gang, der steil nach oben führt.",
+        "explain": "Richtig! Die Große Galerie führt hinauf zur Königskammer."
+      },
+      {
+        "id": "koenigskammer",
+        "name": "Königskammer",
+        "short": "Königskammer",
+        "article": "die Königskammer",
+        "hint": "Sie liegt am oberen Ende der Großen Galerie.",
+        "explain": "Super! Die Königskammer liegt hoch oben im Inneren der Pyramide."
+      },
+      {
+        "id": "koeniginnenkammer",
+        "name": "unvollendete Kammer („Königinnenkammer“)",
+        "short": "„Königinnenkammer“",
+        "article": "die „Königinnenkammer“",
+        "hint": "Sie liegt in der Mitte, am Ende eines waagerechten Gangs.",
+        "explain": "Richtig! Sie wird „Königinnenkammer“ genannt – sie ist aber eine unvollendete Kammer."
+      }
+    ]
+  },
+  "truefalse": {
+    "title": "Stimmt das?",
+    "step": "Teil 4 von 4",
+    "text": "Was weißt du über die Pyramiden von Giseh?",
+    "statements": [
+      {
+        "text": "Die Pyramiden sind so angeordnet, dass keine ihren Schatten auf eine andere wirft.",
+        "true": true,
+        "explain": "Genau so wurden sie auf der Hochebene von Giseh angeordnet."
+      },
+      {
+        "text": "Die Sphinx hat einen Menschenkopf und den Körper eines Krokodils.",
+        "true": false,
+        "explain": "Die Sphinx ist ein Löwe mit Menschenkopf. Sie trägt das Nemes-Kopftuch und steht für Macht."
+      },
+      {
+        "text": "Die Cheops-Pyramide ist das einzige der Sieben Weltwunder, das heute noch steht.",
+        "true": true,
+        "explain": "Sie gehört zu den Sieben Weltwundern der Antike – und als einziges ist sie bis heute erhalten."
+      },
+      {
+        "text": "Im Taltempel wurde der tote Pharao einbalsamiert und mumifiziert.",
+        "true": true,
+        "explain": "Der Taltempel lag an einem Kanal zum Nil. Im Totentempel an der Pyramide fand dann die Totenfeier statt."
+      }
+    ],
+    "done": "Klasse! Übrigens: Neben den Pyramiden wurden große Holzboote vergraben. Der Sage nach fährt der Pharao damit mit dem Sonnengott Re ins Jenseits."
+  },
+  "outro": [
+    {
+      "speaker": "Baumeister Seneb",
+      "text": "Warum eine Pyramide? Vielleicht als riesige Treppe in den Himmel, auf der der Pharao zu Re hinaufsteigt."
+    },
+    {
+      "speaker": "Baumeister Seneb",
+      "text": "Oder als Urhügel, der einst aus dem Wasser des Nun auftauchte und auf dem Re die Welt erschuf. Ganz sicher weiß man es nicht."
+    },
+    {
+      "speaker": "Baumeister Seneb",
+      "text": "Du warst ein großartiger Baumeister, {name}!"
+    }
+  ]
+}

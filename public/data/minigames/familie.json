@@ -1,0 +1,154 @@
+{
+  "_hinweis": "Station 10 „Familie und Kinder“. Fachgrundlage: Buchvorlage S. 68–69. Mutter Nefret und ihre Familie sind erfundene Figuren; die Entscheidungen beruhen auf den Sachinformationen des Buches.",
+  "npcName": "Mutter Nefret",
+  "npcTexture": "npc-mutter-gross",
+  "npcScale": 0.86,
+  "intro": [
+    {
+      "speaker": "Mutter Nefret",
+      "text": "Sei gegrüßt, {name}! Ich bin Nefret. Das hier ist unser Haus, und das auf meinem Rücken ist mein Jüngster."
+    },
+    {
+      "speaker": "Mutter Nefret",
+      "text": "Heute darfst du einen ganzen Tag mit unserer Familie verbringen – vom Morgen bis zum Abend."
+    },
+    {
+      "speaker": "Mutter Nefret",
+      "text": "Dabei musst du einige Entscheidungen treffen. Überleg gut, wie es damals wirklich war!"
+    }
+  ],
+  "day": {
+    "title": "Ein Tag im Alten Ägypten",
+    "questions": [
+      {
+        "time": "morgen",
+        "step": "Morgen · Entscheidung 1 von 7",
+        "q": "Es ist früh am Morgen. Die Mutter geht zur Arbeit. Was macht sie mit dem Baby?",
+        "options": [
+          "Sie trägt es in einem Korb oder Tuch bei sich",
+          "Sie schiebt es in einem Kinderwagen",
+          "Sie lässt es allein im Haus"
+        ],
+        "correct": 0,
+        "hint": "Schau dir Nefret genau an – was trägt sie?",
+        "explain": "Richtig! Mütter trugen ihre Babys in einem Korb oder Tuch mit sich herum. Sie stillten ihre Kinder zwei bis drei Jahre lang."
+      },
+      {
+        "time": "vormittag",
+        "step": "Vormittag · Entscheidung 2 von 7",
+        "q": "Deine Familie ist nicht reich. Was ist heute deine Aufgabe als Kind?",
+        "options": [
+          "Mit dem Streitwagen spazieren fahren",
+          "Den Eltern helfen, zum Beispiel die Ziegen hüten",
+          "Den ganzen Tag im Palast spielen"
+        ],
+        "correct": 1,
+        "hint": "Kinder armer Familien mussten früh mit anpacken.",
+        "explain": "Genau. Die Kinder armer Familien halfen ihren Eltern, zum Beispiel beim Ziegenhüten."
+      },
+      {
+        "time": "mittag",
+        "step": "Mittag · Entscheidung 3 von 7",
+        "q": "Ein Schreiber kommt vorbei und schreibt die Namen auf. Wie notiert er deinen Bruder Senmut, dessen Vater Menech heißt?",
+        "options": [
+          "Senmut Menech-Müller",
+          "Herr Senmut aus Ägypten",
+          "Senmut, Sohn des Menech"
+        ],
+        "correct": 2,
+        "hint": "Familiennamen wie heute gab es nicht.",
+        "explain": "Richtig! Familiennamen gab es nicht. Der Schreiber nannte den Vater dazu. Erwachsene bekamen oft ihren Beruf dazu: „Senmut, der Goldschmied“."
+      },
+      {
+        "time": "mittag",
+        "step": "Mittag · Entscheidung 4 von 7",
+        "q": "Jedes Kind bekam zwei Vornamen. Wozu diente der zweite Name?",
+        "options": [
+          "Er war eine Kurzform, mit der man im Alltag gerufen wurde",
+          "Er war der Name des Pharaos",
+          "Er durfte nur im Tempel benutzt werden"
+        ],
+        "correct": 0,
+        "hint": "Der erste Name war oft ein ganzer Satz – zu lang zum Rufen!",
+        "explain": "Genau! Der erste Name war oft ein Satz wie „Ptah sagt, dass er leben wird“. Der zweite, kurze Name wurde im Alltag benutzt."
+      },
+      {
+        "time": "nachmittag",
+        "step": "Nachmittag · Entscheidung 5 von 7",
+        "q": "Deine große Schwester heiratet heute! Wie läuft die Hochzeit ab?",
+        "options": [
+          "Ein Priester traut das Paar im Tempel",
+          "Sie zieht in das Haus des Bräutigams, und es gibt ein Fest",
+          "Der Bräutigam zieht bei ihrer Familie ein"
+        ],
+        "correct": 1,
+        "hint": "Eine Feier im Tempel gab es nicht.",
+        "explain": "Richtig! Die Braut zog einfach in das Haus des Bräutigams und wurde dort zur „Hausherrin“. Eine Zeremonie gab es nicht – aber ein Festessen."
+      },
+      {
+        "time": "nachmittag",
+        "step": "Nachmittag · Entscheidung 6 von 7",
+        "q": "Was bringt der Bräutigam meistens als Mitgift in die Ehe?",
+        "options": [
+          "Einen Sack voll Goldmünzen",
+          "Gar nichts",
+          "Ein Haus"
+        ],
+        "correct": 2,
+        "hint": "Die Braut zieht doch bei ihm ein …",
+        "explain": "Genau. Der Bräutigam brachte eine Mitgift mit – meistens ein Haus."
+      },
+      {
+        "time": "abend",
+        "step": "Abend · Entscheidung 7 von 7",
+        "q": "Die Nachbarin erwartet bald ein Baby. Wen bittet die Familie um Hilfe für eine gute Geburt?",
+        "options": [
+          "Die Götter Toeris und Bes",
+          "Den Wesir des Pharaos",
+          "Die Soldaten der Armee"
+        ],
+        "correct": 0,
+        "hint": "Es sind zwei Götter, die Mutter und Kind beschützen sollten.",
+        "explain": "Richtig! Man bat die Götter Toeris und Bes um Hilfe und trug Amulette. Das Kind kam auf einem Gebärstuhl zur Welt."
+      }
+    ]
+  },
+  "truefalse": {
+    "title": "Stimmt das?",
+    "step": "Zum Abschluss des Tages",
+    "text": "Was weißt du jetzt über Familien im Alten Ägypten?",
+    "statements": [
+      {
+        "text": "Mädchen heirateten oft schon mit 14 bis 18 Jahren.",
+        "true": true,
+        "explain": "Man heiratete jung: Mädchen mit 14 bis 18, Jungen meist vor ihrem 20. Lebensjahr."
+      },
+      {
+        "text": "Meist suchten die Eltern den Ehepartner aus.",
+        "true": true,
+        "explain": "Die Eltern bestimmten die Ehe. Die Familien kamen meist aus demselben Dorf und derselben Schicht."
+      },
+      {
+        "text": "Kleine Kinder trugen immer prächtige Kleider.",
+        "true": false,
+        "explain": "Kleine Kinder waren meistens nackt."
+      },
+      {
+        "text": "Kinderlose Paare adoptierten manchmal Waisenkinder.",
+        "true": true,
+        "explain": "Viele Kinder starben früh. Paare ohne Kinder nahmen oft Waisen auf."
+      }
+    ],
+    "done": "Toll! Übrigens: Söhne von Königen und Adligen trugen einen kahl geschorenen Kopf mit einer Seitenlocke."
+  },
+  "outro": [
+    {
+      "speaker": "Mutter Nefret",
+      "text": "Was für ein Tag! Du hast gesehen, wie eine Familie bei uns lebt, {name}."
+    },
+    {
+      "speaker": "Mutter Nefret",
+      "text": "Danke für deine Hilfe – und grüß die Kinder auf dem Spielplatz, wenn du dort vorbeikommst!"
+    }
+  ]
+}

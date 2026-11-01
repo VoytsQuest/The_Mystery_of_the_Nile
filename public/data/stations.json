@@ -1,0 +1,181 @@
+{
+  "_hinweis": "Die 16 Lernstationen in der Reihenfolge der Buchvorlage. 'phase' = Entwicklungsphase, in der die Station spielbar wird.",
+  "stations": [
+    {
+      "id": 1,
+      "title": "Ägypten, ein Geschenk des Nils",
+      "short": "Geschenk des Nils",
+      "place": "Nilufer",
+      "icon": "papyrus",
+      "phase": 4,
+      "teaser": "Warum ist der Nil für Ägypten lebenswichtig?",
+      "hint": "Station 1 liegt im Süden am Ostufer des Nils, ganz in der Nähe von Nebi.",
+      "objective": "Gehe zu Station 1 und hilf Bauer Ipi bei der Nilflut."
+    },
+    {
+      "id": 2,
+      "title": "Der Pharao als Gottkönig",
+      "short": "Pharao",
+      "place": "Königspalast",
+      "icon": "krummstab",
+      "phase": 5,
+      "teaser": "Welche Macht hatte der Pharao?",
+      "hint": "Der Königspalast steht in Theben am Ostufer. Folge dem Weg von Station 1 nach Norden.",
+      "objective": "Gehe zu Station 2 im Königspalast von Theben und sprich mit dem Wesir."
+    },
+    {
+      "id": 3,
+      "title": "Eine perfekt organisierte Verwaltung",
+      "short": "Verwaltung",
+      "place": "Verwaltungshaus",
+      "icon": "rolle",
+      "phase": 5,
+      "teaser": "Wer sorgte dafür, dass im Reich alles geordnet war?",
+      "hint": "Das Verwaltungshaus liegt nördlich des Palastes, ebenfalls am Ostufer.",
+      "objective": "Gehe zu Station 3 ins Verwaltungshaus und sprich mit Schreiber Hori."
+    },
+    {
+      "id": 4,
+      "title": "Eine mächtige Armee",
+      "short": "Armee",
+      "place": "Militärlager",
+      "icon": "speer",
+      "phase": 5,
+      "teaser": "Wie schützten Soldaten das Land?",
+      "hint": "Das Militärlager liegt im Osten am Rand der Arabischen Wüste, nordöstlich von Station 1.",
+      "objective": "Gehe zu Station 4 ins Militärlager und melde dich bei Hauptmann Nacht."
+    },
+    {
+      "id": 5,
+      "title": "Die ägyptische Gesellschaft",
+      "short": "Gesellschaft",
+      "place": "Dorfplatz",
+      "icon": "stufen",
+      "phase": 6,
+      "teaser": "Welche Gruppen gab es in der Gesellschaft?",
+      "hint": "Der Dorfplatz liegt am Westufer. Nimm die südliche Fähre über den Nil.",
+      "objective": "Gehe zu Station 5 auf den Dorfplatz am Westufer und sprich mit Priester Hapu."
+    },
+    {
+      "id": 6,
+      "title": "Ackerbau und Viehzucht",
+      "short": "Ackerbau",
+      "place": "Bauernhof",
+      "icon": "aehre",
+      "phase": 6,
+      "teaser": "Wie arbeiteten die Bauern am Nil?",
+      "hint": "Der Bauernhof liegt am Westufer zwischen den Feldern, nördlich vom Dorfplatz.",
+      "objective": "Gehe zu Station 6 zum Bauernhof und hilf Bäuerin Tia."
+    },
+    {
+      "id": 7,
+      "title": "Fischfang",
+      "short": "Fischfang",
+      "place": "Fischerhafen",
+      "icon": "fisch",
+      "phase": 6,
+      "teaser": "Wie fingen die Menschen Fische im Nil?",
+      "hint": "Der Fischerhafen liegt direkt am Ostufer. Nimm eine Fähre über den Nil.",
+      "objective": "Gehe zu Station 7 zum Fischerhafen am Ostufer und sprich mit Fischer Pepi."
+    },
+    {
+      "id": 8,
+      "title": "Die Jagd und ägyptischer Wein",
+      "short": "Jagd und Wein",
+      "place": "Sumpfgebiet und Weinberg",
+      "icon": "traube",
+      "phase": 6,
+      "teaser": "Welche Tiere lebten im Schilf – und wie entstand Wein?",
+      "hint": "Sumpf und Weinberg findest du östlich vom Fischerhafen bei den kleinen Teichen.",
+      "objective": "Gehe zu Station 8 zum Weinberg bei den Sümpfen und besuche Weinbäuerin Henut."
+    },
+    {
+      "id": 9,
+      "title": "Der Tauschhandel und die Steuerlast",
+      "short": "Handel",
+      "place": "Marktplatz",
+      "icon": "waage",
+      "phase": 7,
+      "teaser": "Wie bezahlte man ohne Münzen?",
+      "hint": "Der Marktplatz liegt am Westufer am Rand der Wüste.",
+      "objective": "Gehe zu Station 9 zum Marktplatz am Westufer und sprich mit Händlerin Meret."
+    },
+    {
+      "id": 10,
+      "title": "Familie und Kinder",
+      "short": "Familie",
+      "place": "Wohnviertel",
+      "icon": "haus",
+      "phase": 7,
+      "teaser": "Wie lebten Familien im Alten Ägypten?",
+      "hint": "Das Wohnviertel liegt am Westufer in der Nähe von Memphis.",
+      "objective": "Gehe zu Station 10 ins Wohnviertel und besuche Mutter Nefret."
+    },
+    {
+      "id": 11,
+      "title": "Spiel und Spaß für Groß und Klein",
+      "short": "Spiel",
+      "place": "Spielplatz",
+      "icon": "senet",
+      "phase": 7,
+      "teaser": "Womit spielten Kinder und Erwachsene?",
+      "hint": "Der Spielplatz liegt nördlich vom Wohnviertel.",
+      "objective": "Gehe zu Station 11 zum Spielplatz und spiele mit Bata."
+    },
+    {
+      "id": 12,
+      "title": "Die Pyramiden von Giseh",
+      "short": "Pyramiden",
+      "place": "Pyramidenbezirk",
+      "icon": "pyramide",
+      "phase": 7,
+      "teaser": "Warum wurden die Pyramiden gebaut?",
+      "hint": "Die Pyramiden von Gizeh stehen in der Wüste westlich des Nils.",
+      "objective": "Gehe zu Station 12 zu den Pyramiden von Giseh und triff Baumeister Seneb."
+    },
+    {
+      "id": 13,
+      "title": "Hieroglyphen – mit Bildzeichen schreiben",
+      "short": "Hieroglyphen",
+      "place": "Schrifttempel",
+      "icon": "anch",
+      "phase": 8,
+      "teaser": "Wie funktionieren Hieroglyphen?",
+      "hint": "Der Schrifttempel steht am Ostufer, kurz bevor sich der Nil ins Delta teilt.",
+      "objective": "Gehe zu Station 13 zum Schrifttempel und sprich mit Tempelschreiber Kenna."
+    },
+    {
+      "id": 14,
+      "title": "Die Schreiber und die Entschlüsselung der Hieroglyphen",
+      "short": "Schreiber",
+      "place": "Schreiberschule",
+      "icon": "palette",
+      "phase": 8,
+      "teaser": "Wie wurde man Schreiber?",
+      "hint": "Die Schreiberschule liegt im Nildelta zwischen den beiden Nilarmen. Nimm eine Fähre.",
+      "objective": "Nimm die Fähre ins Delta und besuche Schulmeister Bak in der Schreiberschule (Station 14)."
+    },
+    {
+      "id": 15,
+      "title": "Wissenschaft im alten Ägypten",
+      "short": "Wissenschaft",
+      "place": "Haus der Gelehrten",
+      "icon": "stern",
+      "phase": 8,
+      "teaser": "Was wussten die Ägypter über Sterne und Zahlen?",
+      "hint": "Das Haus der Gelehrten liegt im Norden des Deltas, nahe am Mittelmeer.",
+      "objective": "Gehe zu Station 15 zum Haus der Gelehrten im Norden und triff Sternkundigen Senu."
+    },
+    {
+      "id": 16,
+      "title": "Medizin und Magie",
+      "short": "Medizin",
+      "place": "Haus des Heilers",
+      "icon": "schale",
+      "phase": 8,
+      "teaser": "Wie wurden Kranke behandelt?",
+      "hint": "Das Haus des Heilers liegt östlich des Deltas.",
+      "objective": "Gehe zu Station 16 zum Haus des Heilers östlich des Deltas und besuche Heiler Sabu."
+    }
+  ]
+}

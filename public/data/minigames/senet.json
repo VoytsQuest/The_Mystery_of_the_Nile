@@ -1,0 +1,146 @@
+{
+  "_hinweis": "Station 11 „Spiel und Spaß für Groß und Klein“. Fachgrundlage: Buchvorlage S. 70–71. Das Kind Bata ist eine erfundene Figur. Die Senet-Regeln im Spiel sind vereinfacht und für das Lernspiel festgelegt – die echten Regeln sind nicht überliefert (so auch im Buch).",
+  "npcName": "Bata",
+  "npcTexture": "npc-spielkind-gross",
+  "npcScale": 0.9,
+  "intro": [
+    {
+      "speaker": "Bata",
+      "text": "Hallo {name}! Ich bin Bata. Komm, spiel mit uns!"
+    },
+    {
+      "speaker": "Bata",
+      "text": "Wir Kinder spielen mit Bällen und Puppen. Unser Spielzeug ist aus Holz oder Ton."
+    },
+    {
+      "speaker": "Bata",
+      "text": "Aber ein paar komische Sachen sind in meine Spielzeugkiste geraten … Hilfst du mir beim Aufräumen?"
+    }
+  ],
+  "toys": {
+    "title": "Batas Spielzeugkiste",
+    "step": "Teil 1 von 3",
+    "text": "Welche 4 Spielzeuge gab es schon im Alten Ägypten? Tippe sie an und prüfe dann.",
+    "need": 4,
+    "items": [
+      {
+        "key": "ic-ball",
+        "label": "Ball aus Leder",
+        "correct": true
+      },
+      {
+        "key": "ic-fahrrad",
+        "label": "Fahrrad",
+        "correct": false,
+        "why": "Das Fahrrad wurde erst vor gut 200 Jahren erfunden."
+      },
+      {
+        "key": "ic-kreisel",
+        "label": "Kreisel",
+        "correct": true
+      },
+      {
+        "key": "ic-holztier",
+        "label": "Holztier auf Rädern",
+        "correct": true
+      },
+      {
+        "key": "ic-konsole",
+        "label": "Spielkonsole",
+        "correct": false,
+        "why": "Strom und Bildschirme gab es damals natürlich nicht."
+      },
+      {
+        "key": "ic-puppe",
+        "label": "Puppe",
+        "correct": true
+      }
+    ],
+    "done": "Genau! Bälle, Puppen, Kreisel und Tiere auf Rädern, zum Beispiel Mäuse, Krokodile oder Pferde. Kleine Figuren formten die Kinder aus Ton und ließen sie in der Sonne trocknen."
+  },
+  "senetIntro": [
+    {
+      "speaker": "Bata",
+      "text": "Und jetzt das Beste: Senet! Das ist das beliebteste Brettspiel in ganz Ägypten."
+    },
+    {
+      "speaker": "Bata",
+      "text": "Zwei Spieler ziehen ihre Figuren über ein Brett mit 30 Feldern. Manche Felder bringen Glück, andere halten dich auf."
+    },
+    {
+      "speaker": "Bata",
+      "text": "Aber psst: Die genauen Regeln von Senet kennt heute niemand mehr! Wir spielen deshalb mit einfachen Regeln, die wir uns selbst ausgedacht haben."
+    },
+    {
+      "speaker": "Bata",
+      "text": "Statt Würfeln werfen wir vier Stäbe. Zähle die hellen Seiten – das ist deine Zahl. Liegt keine helle Seite oben, darfst du 5 Felder ziehen."
+    }
+  ],
+  "legend": "Feld 15 (Lebenszeichen) und Feld 26 (Stern): Glück – noch einmal werfen. Feld 27 (Wasser): zurück auf Feld 15. Triffst du eine Figur von Bata, tauscht ihr die Plätze.",
+  "game": {
+    "title": "Senet",
+    "step": "Teil 2 von 3 · unsere vereinfachten Regeln",
+    "text": "Du spielst die hellen Kegel, Bata die blauen Spulen. Wer zuerst alle 3 Figuren ins Ziel bringt, gewinnt.",
+    "yourTurn": "Du bist dran: Wirf die Stäbe!",
+    "pick": "Du hast eine {n} geworfen. Tippe auf einen hüpfenden Kegel.",
+    "noMove": "Eine {n} – aber kein Zug ist möglich. Bata ist dran.",
+    "notYours": "Das ist eine Figur von Bata. Tippe auf einen deiner hellen Kegel.",
+    "blocked": "Mit diesem Kegel geht es nicht – dort steht schon ein eigener Kegel. Nimm einen hüpfenden Kegel.",
+    "extraMe": "Glücksfeld! Du darfst noch einmal werfen.",
+    "extraNpc": "Glücksfeld! Bata darf noch einmal werfen.",
+    "offMe": "Ein Kegel ist im Ziel!",
+    "offNpc": "Eine Spule von Bata ist im Ziel.",
+    "swapMe": "Getroffen! Bata muss mit dir die Plätze tauschen.",
+    "swapNpc": "Oh! Bata hat dich getroffen – ihr tauscht die Plätze.",
+    "waterMe": "Platsch – ins Wasser! Zurück auf Feld 15.",
+    "waterNpc": "Platsch – Bata fällt ins Wasser! Zurück auf Feld 15.",
+    "npcThrows": "Bata wirft die Stäbe …",
+    "npcMoves": "Bata zieht {n} Felder.",
+    "npcNoMove": "Bata hat eine {n} geworfen, kann aber nicht ziehen.",
+    "won": "Du hast gewonnen! Du bist ein echter Senet-Meister.",
+    "lost": "Diesmal war Bata schneller – aber das war ein spannendes Spiel! Du kannst es noch einmal versuchen oder weitergehen."
+  },
+  "truefalse": {
+    "title": "Stimmt das?",
+    "step": "Teil 3 von 3",
+    "text": "Es gab noch viele andere Spiele. Was stimmt?",
+    "statements": [
+      {
+        "text": "Beim Schlangenspiel gewinnt, wer zuerst die Mitte der Schlange erreicht.",
+        "true": true,
+        "explain": "Das Brett war eine Scheibe mit einer aufgerollten Schlange. Jeder Spieler hatte bunte Kugeln und sechs Löwen."
+      },
+      {
+        "text": "Die Regeln von „Hund und Schakal“ sind genau bekannt.",
+        "true": false,
+        "explain": "Auch die Regeln dieses Spiels mit Würfeln und Stäbchen mit Tierköpfen sind unbekannt."
+      },
+      {
+        "text": "Beim Ziegenspiel sprangen die Jungen übereinander – fast wie beim Bockspringen.",
+        "true": true,
+        "explain": "Das Ziegenspiel ähnelte unserem Bockspringen."
+      },
+      {
+        "text": "Bei Wasserspielen versuchten zwei Mannschaften in Papyrusbooten, das andere Boot umzukippen.",
+        "true": true,
+        "explain": "Mit langen Stangen versuchten sie, die andere Mannschaft ins Wasser zu stoßen."
+      },
+      {
+        "text": "Ringen und Stockfechten waren verboten.",
+        "true": false,
+        "explain": "Im Gegenteil: Mit einem Schiedsrichter wurde gerungen und mit Stöcken gefochten. Ab dem Mittleren Reich gehörte das zur Ausbildung der Soldaten."
+      }
+    ],
+    "done": "Super! Mädchen jonglierten übrigens mit Lederbällen, die mit Stroh gefüllt waren."
+  },
+  "outro": [
+    {
+      "speaker": "Bata",
+      "text": "Das hat Spaß gemacht, {name}! Komm bald wieder zum Spielen."
+    },
+    {
+      "speaker": "Bata",
+      "text": "Wenn du zu den großen Pyramiden willst: Die stehen westlich von hier in der Wüste."
+    }
+  ]
+}

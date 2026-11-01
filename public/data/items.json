@@ -1,0 +1,29 @@
+{
+  "_hinweis": "Gegenstände im Inventar. Wissensfragmente (fragment-1 … fragment-16) werden automatisch aus den Stationen erzeugt.",
+  "items": [
+    {
+      "id": "papyrus",
+      "name": "Papyrusrolle",
+      "icon": "papyrus",
+      "text": "Eine alte, aufgerollte Papyrusrolle. Papyrus wurde aus der Papyruspflanze gemacht, die am Nil wächst."
+    },
+    {
+      "id": "udjat",
+      "name": "Udjat-Amulett",
+      "icon": "udjat",
+      "text": "Ein Amulett mit dem Udjat-Auge. Die Ägypter trugen solche Amulette als Schutzzeichen."
+    },
+    {
+      "id": "schluessel",
+      "name": "Alter Schlüssel",
+      "icon": "schluessel",
+      "text": "Ein Schlüssel aus Bronze. Wozu er wohl gehört?"
+    },
+    {
+      "id": "schriftrolle",
+      "name": "Die verschwundene Schriftrolle",
+      "icon": "papyrus",
+      "text": "Die Schriftrolle, die du in der großen Pyramide wiedergefunden hast. Auf ihr steht viel Wissen über das Alte Ägypten. (Erfundene Handlung)"
+    }
+  ]
+}

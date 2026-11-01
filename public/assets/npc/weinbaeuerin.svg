@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 300" width="170" height="300">
+<!-- Weinbäuerin Henut – vorläufige NPC-Grafik: Kleid, Haarband, Korb mit Trauben -->
+<defs>
+<linearGradient id="skin" x1="0" x2="1"><stop offset="0" stop-color="#b8743f"/><stop offset=".55" stop-color="#c98652"/><stop offset="1" stop-color="#9c5f31"/></linearGradient>
+<linearGradient id="dress" x1="0" x2="1"><stop offset="0" stop-color="#fbf5e6"/><stop offset=".7" stop-color="#ecdfc2"/><stop offset="1" stop-color="#d1bd94"/></linearGradient>
+</defs>
+<g stroke="#3d2412" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+<path d="M56,292 Q56,283 66,283 L80,283 Q84,292 78,294 L60,294 Q56,294 56,292 Z" fill="#7a4a24"/>
+<path d="M92,283 L106,283 Q114,285 112,292 Q110,295 104,295 L92,294 Q88,288 92,283 Z" fill="#7a4a24"/>
+<path d="M68,250 L66,284 L78,284 L80,250 Z M92,250 L94,284 L106,284 L104,250 Z" fill="url(#skin)"/>
+<!-- Kleid -->
+<path d="M58,104 L112,104 L126,256 Q85,266 44,256 Z" fill="url(#dress)"/>
+<path d="M70,120 L62,250 M86,116 L86,258 M100,120 L108,250" fill="none" stroke="#d6c7a3" stroke-width="2"/>
+<path d="M56,150 L114,150" stroke="#6a2b6e" stroke-width="5"/>
+<path d="M62,100 L70,128 M108,100 L100,128" stroke="#dccfb0" stroke-width="7"/>
+<!-- Arme, Korb auf der Hüfte -->
+<path d="M58,104 Q42,124 44,160 L56,162 L62,128 Z" fill="url(#skin)"/>
+<circle cx="50" cy="166" r="8" fill="url(#skin)"/>
+<path d="M112,104 Q130,124 130,150 L118,156 L112,130 Z" fill="url(#skin)"/>
+<path d="M104,150 L154,150 L148,190 L110,190 Z" fill="#b8853f"/>
+<path d="M106,162 h46 M108,176 h42" stroke="#7a5418" stroke-width="2"/>
+<g fill="#6a2b6e" stroke="#2e1230" stroke-width="1.5"><circle cx="114" cy="146" r="6"/><circle cx="126" cy="144" r="6"/><circle cx="138" cy="146" r="6"/><circle cx="150" cy="146" r="6"/><circle cx="120" cy="136" r="6"/><circle cx="132" cy="134" r="6"/><circle cx="144" cy="136" r="6"/><circle cx="126" cy="126" r="6"/><circle cx="138" cy="126" r="6"/></g><path d="M132,124 q4,-10 12,-12" stroke="#3f7a26" stroke-width="3" fill="none"/><circle cx="122" cy="156" r="8" fill="url(#skin)"/>
+<!-- Kopf mit Haar und Kopftuch -->
+<path d="M76,80 L76,104 L94,104 L94,80 Z" fill="url(#skin)"/>
+<path d="M56,50 Q54,12 85,10 Q116,12 114,50 L118,104 Q108,108 104,100 L106,54 L64,54 L66,100 Q62,108 52,104 Z" fill="#1b120b"/>
+<path d="M64,48 Q64,24 85,22 Q106,24 106,48 Q106,74 85,82 Q64,74 64,48 Z" fill="url(#skin)"/>
+<path d="M58,30 Q85,8 112,30 L110,40 Q85,24 60,40 Z" fill="#3f7a26"/>
+</g>
+<g stroke="#3d2412" stroke-linecap="round" fill="none">
+<path d="M71,46 q6,-3 12,-1 M89,45 q6,-2 12,1" stroke-width="2.6"/>
+<path d="M85,54 q-2,6 1,8" stroke-width="2"/>
+<path d="M78,67 q7,5 14,0" stroke-width="2.4"/>
+</g>
+<g fill="#1b120b"><ellipse cx="76" cy="53" rx="3.2" ry="4"/><ellipse cx="95" cy="53" rx="3.2" ry="4"/></g>
+<g fill="#fff"><circle cx="77" cy="51.6" r="1.1"/><circle cx="96" cy="51.6" r="1.1"/></g>
+</svg>

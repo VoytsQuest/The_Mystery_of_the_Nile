@@ -1,0 +1,20 @@
+{
+  "characters": [
+    { "id": "baeuerin",    "name": "Junge Bäuerin",    "group": "maedchen", "image": "assets/characters/baeuerin.png",    "facing": "right",
+      "text": "Sie kennt die Felder am Nil und weiß, wie wichtig das Wasser für die Ernte ist." },
+    { "id": "schreiberin", "name": "Junge Schreiberin", "group": "maedchen", "image": "assets/characters/schreiberin.png", "facing": "right",
+      "text": "Sie liebt Papyrus, Tinte und Schriftzeichen und möchte jedes Rätsel lesen können." },
+    { "id": "adlige",      "name": "Junge Adlige",      "group": "maedchen", "image": "assets/characters/adlige.png",      "facing": "right",
+      "text": "Sie ist am Hof aufgewachsen und kennt die Paläste und Tempel des Landes." },
+    { "id": "jaegerin",    "name": "Junge Jägerin",     "group": "maedchen", "image": "assets/characters/jaegerin.png",    "facing": "right",
+      "text": "Sie ist flink, mutig und kennt die Tiere im Schilf am Nil." },
+    { "id": "bauer",       "name": "Junger Bauer",      "group": "jungen",   "image": "assets/characters/bauer.png",       "facing": "right",
+      "text": "Er packt mit an, wo Hilfe gebraucht wird – auf dem Feld und am Fluss." },
+    { "id": "schreiber",   "name": "Junger Schreiber",  "group": "jungen",   "image": "assets/characters/schreiber.png",   "facing": "right",
+      "text": "Er lernt in der Schreiberschule und hat immer eine Papyrusrolle dabei." },
+    { "id": "adliger",     "name": "Junger Adliger",    "group": "jungen",   "image": "assets/characters/adliger.png",     "facing": "right",
+      "text": "Er kennt das Leben im Palast und möchte sein Land besser verstehen." },
+    { "id": "waechter",    "name": "Junger Wächter",    "group": "jungen",   "image": "assets/characters/waechter.png",    "facing": "right",
+      "text": "Er ist aufmerksam und mutig und beschützt seine Freunde auf der Reise." }
+  ]
+}

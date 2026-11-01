@@ -1,0 +1,91 @@
+{
+  "_hinweis": "Finale Teil 2: Wissensduell mit dem freundlichen Mumienwächter Imi (erfundene Figur, bewusst nicht gruselig). Fragen aus den Wissensprüfungen der Stationen. Imis Antworten folgen einem festen Muster; es gibt keine Niederlage.",
+  "npcName": "Imi, der Wächter",
+  "npcShort": "Imi",
+  "npcTexture": "npc-mumie-gross",
+  "npcScale": 0.9,
+  "station": {
+    "id": "finale",
+    "title": "Das Finale: Die Grabkammer",
+    "icon": "pyramide"
+  },
+  "duelTitle": "Das Wissensduell",
+  "intro": [
+    {
+      "speaker": "Imi, der Wächter",
+      "text": "Huch! Besuch! Uaaah … entschuldigt, ich habe ein bisschen geschlafen. Etwa 3000 Jahre lang."
+    },
+    {
+      "speaker": "Imi, der Wächter",
+      "text": "Ich bin Imi, der Wächter der Schriftrolle. Keine Angst – ich bin nur in Leinenbinden gewickelt, ich beiße nicht!"
+    },
+    {
+      "speaker": "Nebi",
+      "text": "Wir suchen die verschwundene Schriftrolle, Imi. {name} hat auf der ganzen Reise viel gelernt."
+    },
+    {
+      "speaker": "Imi, der Wächter",
+      "text": "Viel gelernt? Das wollen wir sehen! Lass uns ein Wissensduell spielen: acht Fragen. Wir antworten beide – wer mehr weiß, hat gewonnen."
+    },
+    {
+      "speaker": "Imi, der Wächter",
+      "text": "Ein Lämpchen leuchtet golden, wenn du beim ersten Versuch richtig liegst. Und du hast alle Zeit der Welt – ich habe ja auch schon 3000 Jahre gewartet."
+    }
+  ],
+  "mummyPattern": [
+    1,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0
+  ],
+  "mummyRight": [
+    "Das wusste ich! Ich bin ja schon sehr alt.",
+    "Richtig! Das stand schon zu meiner Zeit auf jeder Tempelwand.",
+    "Gewusst! Ich hatte viel Zeit zum Nachdenken.",
+    "Ha! Diese Frage war leicht für einen alten Wächter."
+  ],
+  "mummyWrong": [
+    "Ähm … das habe ich vergessen. Meine Binden drücken aufs Gedächtnis!",
+    "Oh je, ich hätte etwas anderes gesagt. Du bist gut!",
+    "Hmm, da war ich wohl zu lange im Sarkophag …",
+    "Falsch geraten! Du weißt mehr als ich."
+  ],
+  "won": [
+    {
+      "speaker": "Imi, der Wächter",
+      "text": "Unglaublich! Du hast gewonnen, {name}! So viel Wissen habe ich seit Jahrtausenden nicht gesehen."
+    },
+    {
+      "speaker": "Imi, der Wächter",
+      "text": "Wer so klug ist, dem gehört die Schriftrolle. Hier, nimm sie – und pass gut auf sie auf!"
+    }
+  ],
+  "lost": [
+    {
+      "speaker": "Imi, der Wächter",
+      "text": "Hihi, diesmal war ich knapp vorne. Aber weißt du was? Du hast mich wirklich beeindruckt, {name}!"
+    },
+    {
+      "speaker": "Imi, der Wächter",
+      "text": "Wer so viel gelernt hat, verdient die Schriftrolle trotzdem. Hier, nimm sie!"
+    }
+  ],
+  "outro": [
+    {
+      "speaker": "Nebi",
+      "text": "Die verschwundene Schriftrolle! Endlich! Das ganze Wissen über unser Land ist gerettet – dank dir, {name}."
+    },
+    {
+      "speaker": "Imi, der Wächter",
+      "text": "Endlich kann ich weiterschlafen. Uaaah … Besuch mich mal wieder. Gute Nacht!"
+    },
+    {
+      "speaker": "Nebi",
+      "text": "Komm, {name}. Draußen wartet eine Urkunde auf dich!"
+    }
+  ]
+}

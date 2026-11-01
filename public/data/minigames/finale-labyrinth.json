@@ -1,0 +1,90 @@
+{
+  "_hinweis": "Finale Teil 1: Labyrinth in der großen Pyramide. Erfundene Handlung (Nebi, Schriftrolle, Labyrinth). Die Torfragen stammen aus den Wissensprüfungen der Stationen 1–16. Hinweis: Die echte Cheops-Pyramide hat kein Labyrinth – das ist ein Spiel-Element.",
+  "npcName": "Nebi",
+  "npcTexture": "npc-schreiber-gross",
+  "npcScale": 0.86,
+  "station": {
+    "id": "finale",
+    "title": "Das Finale: In der großen Pyramide",
+    "icon": "pyramide"
+  },
+  "seed": 31,
+  "exitLabel": "Grab-\nkammer",
+  "hintButton": "Tipp",
+  "gatesLabel": "Rätseltore",
+  "coinsLabel": "Münzen",
+  "intro": [
+    {
+      "speaker": "Nebi",
+      "text": "Da bist du ja, {name}! Ich bin dir gefolgt. Mit deinen 16 Wissensfragmenten hat sich das Steintor geöffnet."
+    },
+    {
+      "speaker": "Nebi",
+      "text": "Irgendwo hier drinnen liegt die verschwundene Schriftrolle. Aber vier Rätseltore versperren den Weg."
+    },
+    {
+      "speaker": "Nebi",
+      "text": "Jedes Tor stellt dir eine Frage aus deiner Reise. Keine Sorge: Du hast so viel Zeit, wie du brauchst."
+    },
+    {
+      "speaker": "Nebi",
+      "text": "Bewege dich mit den Pfeiltasten, mit W A S D oder mit dem Joystick. Wenn du nicht weiterweißt, tippe auf „Tipp“ – dann zeigen dir leuchtende Spuren den Weg."
+    }
+  ],
+  "gates": [
+    {
+      "title": "Das Tor der Sonne",
+      "topic": "Nil, Pharao, Verwaltung, Armee",
+      "stations": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "intro": "Das erste Tor trägt das Zeichen der Sonne. Es fragt nach dem Nil, dem Pharao, der Verwaltung und der Armee."
+    },
+    {
+      "title": "Das Tor des Lebens",
+      "topic": "Gesellschaft, Ackerbau, Fischfang, Jagd und Wein",
+      "stations": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "intro": "Das Anch, das Zeichen des Lebens! Dieses Tor fragt nach dem Leben der Menschen: Gesellschaft, Felder, Fischfang, Jagd und Wein."
+    },
+    {
+      "title": "Das Tor des Horusauges",
+      "topic": "Handel, Familie, Spiele, Pyramiden",
+      "stations": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "intro": "Das Auge des Horus wacht über dieses Tor. Es fragt nach Handel, Familie, Spielen und den Pyramiden."
+    },
+    {
+      "title": "Das Tor des Falken",
+      "topic": "Hieroglyphen, Schreiber, Wissenschaft, Medizin",
+      "stations": [
+        13,
+        14,
+        15,
+        16
+      ],
+      "intro": "Das letzte Tor! Der Falke fragt nach Schrift, Schreibern, Wissenschaft und Medizin."
+    }
+  ],
+  "outro": [
+    {
+      "speaker": "Nebi",
+      "text": "Alle vier Tore sind offen – und dort vorne ist die Grabkammer!"
+    },
+    {
+      "speaker": "Nebi",
+      "text": "Ich höre … jemanden gähnen? Keine Angst, {name}. Komm, wir sehen nach."
+    }
+  ]
+}

@@ -1,0 +1,238 @@
+{
+  "_hinweis": "Minispiel „Die Nilflut“ (Station 1). Fachgrundlage: Buchvorlage S. 8–9 (Ägypten, ein Geschenk des Nils) und S. 40–41 (Ackerbau und Viehzucht). Monate: 0 = Juli … 11 = Juni (das ägyptische Jahr begann im Juli, Buch S. 112). Die Namen Achet, Peret und Schemu stehen nicht im Buch – bitte fachlich prüfen.",
+  "farmerName": "Bauer Ipi",
+  "months": [
+    "Jul",
+    "Aug",
+    "Sep",
+    "Okt",
+    "Nov",
+    "Dez",
+    "Jan",
+    "Feb",
+    "Mär",
+    "Apr",
+    "Mai",
+    "Jun"
+  ],
+  "monthsLong": [
+    "Juli",
+    "August",
+    "September",
+    "Oktober",
+    "November",
+    "Dezember",
+    "Januar",
+    "Februar",
+    "März",
+    "April",
+    "Mai",
+    "Juni"
+  ],
+  "riverLevel": [
+    0.55,
+    1.0,
+    1.0,
+    0.65,
+    0.35,
+    0.2,
+    0.12,
+    0.08,
+    0.05,
+    0.03,
+    0.02,
+    0.05
+  ],
+  "intro": [
+    {
+      "speaker": "Bauer Ipi",
+      "text": "Sei gegrüßt, {name}! Ich bin Ipi, ein Bauer. Mein Feld liegt direkt am Nil."
+    },
+    {
+      "speaker": "Bauer Ipi",
+      "text": "In Ägypten regnet es so gut wie nie. Ohne den Nil wäre hier überall Wüste."
+    },
+    {
+      "speaker": "Bauer Ipi",
+      "text": "Weit im Süden, im Hochland von Äthiopien, gibt es jeden Sommer starke Regenfälle. Dann schwillt der Nil an."
+    },
+    {
+      "speaker": "Bauer Ipi",
+      "text": "Das Hochwasser überflutet unsere Felder. Wenn es zurückgeht, bleibt fruchtbarer Schlamm liegen."
+    },
+    {
+      "speaker": "Bauer Ipi",
+      "text": "Hilfst du mir durch ein ganzes Bauernjahr? Du entscheidest, wann wir was tun!"
+    }
+  ],
+  "order": {
+    "title": "Teil 1: Vor, während und nach der Flut",
+    "text": "Tippe die drei Bilder in der richtigen Reihenfolge an.",
+    "items": [
+      {
+        "key": "zustand-trocken",
+        "label": "Vor der Flut",
+        "sub": "trocken und rissig",
+        "hint": "Am Anfang ist der Boden trocken und hat Risse."
+      },
+      {
+        "key": "zustand-flut",
+        "label": "Während der Flut",
+        "sub": "Wasser auf den Feldern",
+        "hint": "Danach kommt das Wasser und bedeckt die Felder."
+      },
+      {
+        "key": "zustand-fruchtbar",
+        "label": "Nach der Flut",
+        "sub": "fruchtbar und grün",
+        "hint": "Zum Schluss wächst auf dem Schlamm das Getreide."
+      }
+    ],
+    "done": "Richtig! Erst trocken, dann überflutet, dann fruchtbar. Jetzt spielen wir das Bauernjahr durch."
+  },
+  "tasks": [
+    {
+      "id": "flut",
+      "title": "Teil 2: Das Hochwasser",
+      "text": "Der Nil steigt. Wann öffnest du die Dämme, damit das Wasser auf die Felder fließt? Schiebe den Regler und schau dir den Fluss an.",
+      "action": "Dämme öffnen",
+      "correct": [
+        0,
+        1,
+        2
+      ],
+      "wrong": [
+        {
+          "months": [
+            3
+          ],
+          "text": "Im Oktober geht das Wasser schon zurück. Das ist zu spät!"
+        },
+        {
+          "months": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "text": "Jetzt ist der Nil niedrig – es gibt kein Hochwasser, das auf die Felder fließen könnte."
+        }
+      ],
+      "hint": "Schau auf den Fluss: In welchen Monaten ist er am höchsten?",
+      "success": "Das Wasser strömt auf die Felder! Wochenlang stehen sie unter Wasser. In dieser Zeit können die Bauern nicht auf den Feldern arbeiten.",
+      "season": {
+        "from": 0,
+        "to": 2,
+        "label": "Überschwemmung",
+        "color": "0x2f6aa6"
+      }
+    },
+    {
+      "id": "saat",
+      "title": "Teil 3: Die Aussaat",
+      "text": "Das Hochwasser ist vorbei. Wann pflügst du und säst das Getreide?",
+      "action": "Säen",
+      "correct": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "wrong": [
+        {
+          "months": [
+            0,
+            1,
+            2
+          ],
+          "text": "Jetzt stehen die Felder noch unter Wasser. Die Saat würde weggeschwemmt!"
+        },
+        {
+          "months": [
+            8,
+            9,
+            10,
+            11
+          ],
+          "text": "Das ist zu spät. Jetzt beginnt die trockene Zeit – das Getreide hätte nicht genug Zeit zum Wachsen."
+        }
+      ],
+      "hint": "Ab Oktober geht das Wasser zurück. Dann ist der Boden noch feucht.",
+      "success": "Der feuchte Schlamm ist weich und fruchtbar. Ein Rinderpaar zieht den Pflug, der Sämann verteilt die Körner – bald keimt das Getreide.",
+      "season": {
+        "from": 3,
+        "to": 7,
+        "label": "Aussaat",
+        "color": "0x4f8d32"
+      }
+    },
+    {
+      "id": "ernte",
+      "title": "Teil 4: Die Ernte",
+      "text": "Das Getreide wird goldgelb. Wann erntest du?",
+      "action": "Ernten",
+      "correct": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "wrong": [
+        {
+          "months": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "text": "Dann kommt schon wieder das Hochwasser – die Ernte wäre verloren!"
+        },
+        {
+          "months": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "text": "Das Getreide wächst noch. Es ist noch nicht reif."
+        }
+      ],
+      "hint": "Geerntet wird in der trockenen Zeit, bevor das nächste Hochwasser kommt.",
+      "success": "Von März bis Juni wird eine Ernte nach der anderen eingeholt. Mit Sicheln schneiden die Bauern das Getreide.",
+      "season": {
+        "from": 8,
+        "to": 11,
+        "label": "Ernte",
+        "color": "0xc8901f"
+      }
+    }
+  ],
+  "summary": {
+    "title": "Das Jahr am Nil",
+    "text": "Juli bis September: Überschwemmung · Oktober bis Februar: Aussaat · März bis Juni: Ernte. Danach ist das Land trocken – bis im Juli das Wasser wieder steigt.",
+    "extra": "Übrigens: Die Ägypter teilten ihr Jahr in drei Jahreszeiten ein: Achet (Überschwemmung), Peret (Aussaat) und Schemu (Ernte)."
+  },
+  "outro": [
+    {
+      "speaker": "Bauer Ipi",
+      "text": "Wunderbar, {name}! Dank dir haben wir eine gute Ernte."
+    },
+    {
+      "speaker": "Bauer Ipi",
+      "text": "Ist das Hochwasser zu schwach, sind die Ernten mager. Ist es zu stark, zerstört es die Dörfer. Darum beobachten wir den Nil genau."
+    },
+    {
+      "speaker": "Bauer Ipi",
+      "text": "Darum bringt der Pharao dem Nilgott Hapy Opfergaben: Das Hochwasser soll reichlich kommen, aber nicht zu stark."
+    },
+    {
+      "speaker": "Bauer Ipi",
+      "text": "Jetzt verstehst du, warum man sagt: Ägypten ist ein Geschenk des Nils!"
+    }
+  ]
+}

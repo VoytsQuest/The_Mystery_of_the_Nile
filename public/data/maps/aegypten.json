@@ -1,0 +1,1806 @@
+{
+  "_hinweis": "Große Ägyptenkarte (Phase 2). Norden ist oben. Spielerische, nicht maßstabsgetreue Interpretation der Buchkarte (Kapitel 1). Wegpunkte können 'station:N' oder 'ferry:ID:west|east' sein – sie werden zur Laufzeit in Koordinaten umgerechnet.",
+  "id": "aegypten",
+  "title": "Das Alte Ägypten",
+  "width": 4000,
+  "height": 6000,
+  "terrainScale": 0.5,
+  "spawn": {
+    "x": 2480,
+    "y": 5430
+  },
+  "rivers": {
+    "channels": [
+      {
+        "id": "main",
+        "points": [
+          [
+            2050,
+            6150
+          ],
+          [
+            2000,
+            5600
+          ],
+          [
+            2150,
+            5000
+          ],
+          [
+            2250,
+            4400
+          ],
+          [
+            2200,
+            3800
+          ],
+          [
+            2300,
+            3200
+          ],
+          [
+            2250,
+            2600
+          ],
+          [
+            2300,
+            2100
+          ],
+          [
+            2250,
+            1700
+          ]
+        ],
+        "halfWidth": [
+          115,
+          140
+        ]
+      },
+      {
+        "id": "west",
+        "points": [
+          [
+            2250,
+            1700
+          ],
+          [
+            2080,
+            1300
+          ],
+          [
+            1850,
+            800
+          ],
+          [
+            1620,
+            350
+          ],
+          [
+            1520,
+            40
+          ]
+        ],
+        "halfWidth": [
+          95,
+          85
+        ]
+      },
+      {
+        "id": "east",
+        "points": [
+          [
+            2250,
+            1700
+          ],
+          [
+            2440,
+            1300
+          ],
+          [
+            2700,
+            800
+          ],
+          [
+            2920,
+            350
+          ],
+          [
+            3020,
+            40
+          ]
+        ],
+        "halfWidth": [
+          95,
+          85
+        ]
+      }
+    ],
+    "sea": {
+      "coast": [
+        [
+          0,
+          330
+        ],
+        [
+          500,
+          305
+        ],
+        [
+          1000,
+          285
+        ],
+        [
+          1500,
+          255
+        ],
+        [
+          1900,
+          205
+        ],
+        [
+          2250,
+          180
+        ],
+        [
+          2600,
+          205
+        ],
+        [
+          3000,
+          250
+        ],
+        [
+          3500,
+          290
+        ],
+        [
+          4000,
+          325
+        ]
+      ]
+    },
+    "lakes": [
+      {
+        "x": 520,
+        "y": 3950,
+        "rx": 190,
+        "ry": 110,
+        "green": 230,
+        "name": "Oase"
+      },
+      {
+        "x": 3330,
+        "y": 2110,
+        "rx": 150,
+        "ry": 85,
+        "green": 140
+      },
+      {
+        "x": 3560,
+        "y": 2200,
+        "rx": 90,
+        "ry": 55,
+        "green": 100
+      }
+    ]
+  },
+  "fertile": {
+    "main": 850,
+    "west": 520,
+    "east": 520,
+    "default": 500,
+    "delta": [
+      [
+        2250,
+        1650
+      ],
+      [
+        1880,
+        1150
+      ],
+      [
+        1600,
+        650
+      ],
+      [
+        1420,
+        250
+      ],
+      [
+        3120,
+        250
+      ],
+      [
+        2950,
+        650
+      ],
+      [
+        2650,
+        1150
+      ]
+    ]
+  },
+  "rapids": [
+    {
+      "x": 2010,
+      "y": 5720,
+      "w": 260,
+      "h": 320
+    }
+  ],
+  "ferries": [
+    {
+      "id": "F1",
+      "channel": "main",
+      "y": 4550
+    },
+    {
+      "id": "F2",
+      "channel": "main",
+      "y": 3400
+    },
+    {
+      "id": "F3",
+      "channel": "main",
+      "y": 2450
+    },
+    {
+      "id": "F4",
+      "channel": "main",
+      "y": 1950
+    },
+    {
+      "id": "F5",
+      "channel": "east",
+      "y": 1100
+    },
+    {
+      "id": "F6",
+      "channel": "west",
+      "y": 1100
+    }
+  ],
+  "stations": [
+    {
+      "id": 1,
+      "x": 2420,
+      "y": 5260
+    },
+    {
+      "id": 2,
+      "x": 2900,
+      "y": 3930
+    },
+    {
+      "id": 3,
+      "x": 2860,
+      "y": 3200
+    },
+    {
+      "id": 4,
+      "x": 3250,
+      "y": 4560
+    },
+    {
+      "id": 5,
+      "x": 1450,
+      "y": 4800
+    },
+    {
+      "id": 6,
+      "x": 1150,
+      "y": 3560
+    },
+    {
+      "id": 7,
+      "x": 2520,
+      "y": 2740
+    },
+    {
+      "id": 8,
+      "x": 3080,
+      "y": 2300
+    },
+    {
+      "id": 9,
+      "x": 1100,
+      "y": 2800
+    },
+    {
+      "id": 10,
+      "x": 1500,
+      "y": 2400
+    },
+    {
+      "id": 11,
+      "x": 1600,
+      "y": 2000
+    },
+    {
+      "id": 12,
+      "x": 900,
+      "y": 1760
+    },
+    {
+      "id": 13,
+      "x": 2900,
+      "y": 1760
+    },
+    {
+      "id": 14,
+      "x": 2280,
+      "y": 990
+    },
+    {
+      "id": 15,
+      "x": 2270,
+      "y": 570
+    },
+    {
+      "id": 16,
+      "x": 3160,
+      "y": 1230
+    }
+  ],
+  "plazas": [
+    {
+      "x": 2420,
+      "y": 5280,
+      "rx": 170,
+      "ry": 90
+    },
+    {
+      "x": 2900,
+      "y": 3960,
+      "rx": 260,
+      "ry": 90
+    },
+    {
+      "x": 2860,
+      "y": 3220,
+      "rx": 200,
+      "ry": 80
+    },
+    {
+      "x": 3260,
+      "y": 4560,
+      "rx": 260,
+      "ry": 140
+    },
+    {
+      "x": 1450,
+      "y": 4820,
+      "rx": 230,
+      "ry": 130
+    },
+    {
+      "x": 1150,
+      "y": 3580,
+      "rx": 170,
+      "ry": 80
+    },
+    {
+      "x": 2560,
+      "y": 2750,
+      "rx": 150,
+      "ry": 80
+    },
+    {
+      "x": 3080,
+      "y": 2320,
+      "rx": 150,
+      "ry": 80
+    },
+    {
+      "x": 1100,
+      "y": 2800,
+      "rx": 230,
+      "ry": 120
+    },
+    {
+      "x": 1500,
+      "y": 2410,
+      "rx": 210,
+      "ry": 110
+    },
+    {
+      "x": 1600,
+      "y": 2010,
+      "rx": 220,
+      "ry": 120
+    },
+    {
+      "x": 900,
+      "y": 1790,
+      "rx": 230,
+      "ry": 90
+    },
+    {
+      "x": 2900,
+      "y": 1780,
+      "rx": 230,
+      "ry": 80
+    },
+    {
+      "x": 2280,
+      "y": 1010,
+      "rx": 150,
+      "ry": 70
+    },
+    {
+      "x": 2270,
+      "y": 590,
+      "rx": 150,
+      "ry": 70
+    },
+    {
+      "x": 3160,
+      "y": 1250,
+      "rx": 150,
+      "ry": 70
+    }
+  ],
+  "paths": [
+    {
+      "width": 70,
+      "points": [
+        [
+          2480,
+          5560
+        ],
+        "station:1",
+        [
+          2540,
+          5290
+        ],
+        [
+          2510,
+          5000
+        ],
+        [
+          2470,
+          4720
+        ],
+        "ferry:F1:east"
+      ]
+    },
+    {
+      "width": 60,
+      "points": [
+        [
+          2470,
+          4720
+        ],
+        [
+          2850,
+          4650
+        ],
+        "station:4"
+      ]
+    },
+    {
+      "width": 70,
+      "points": [
+        "ferry:F1:east",
+        [
+          2520,
+          4300
+        ],
+        [
+          2800,
+          4150
+        ],
+        "station:2"
+      ]
+    },
+    {
+      "width": 64,
+      "points": [
+        "station:2",
+        [
+          3380,
+          3990
+        ],
+        [
+          3390,
+          3700
+        ],
+        [
+          3000,
+          3420
+        ],
+        "station:3"
+      ]
+    },
+    {
+      "width": 60,
+      "points": [
+        "ferry:F2:east",
+        [
+          2620,
+          3330
+        ],
+        "station:3"
+      ]
+    },
+    {
+      "width": 64,
+      "points": [
+        "station:3",
+        [
+          2650,
+          3250
+        ],
+        [
+          2600,
+          2950
+        ],
+        "station:7"
+      ]
+    },
+    {
+      "width": 60,
+      "points": [
+        "station:7",
+        [
+          2700,
+          2790
+        ],
+        [
+          2850,
+          2700
+        ],
+        [
+          2950,
+          2450
+        ],
+        "station:8"
+      ]
+    },
+    {
+      "width": 56,
+      "points": [
+        "ferry:F3:east",
+        [
+          2620,
+          2480
+        ],
+        [
+          2950,
+          2450
+        ]
+      ]
+    },
+    {
+      "width": 60,
+      "points": [
+        "station:8",
+        [
+          2930,
+          2330
+        ],
+        [
+          2950,
+          2050
+        ],
+        [
+          2800,
+          1920
+        ],
+        "station:13"
+      ]
+    },
+    {
+      "width": 56,
+      "points": [
+        "ferry:F4:east",
+        [
+          2800,
+          1920
+        ]
+      ]
+    },
+    {
+      "width": 56,
+      "points": [
+        "station:13",
+        [
+          3200,
+          1800
+        ],
+        [
+          3250,
+          1450
+        ],
+        "station:16"
+      ]
+    },
+    {
+      "width": 56,
+      "points": [
+        "station:13",
+        [
+          2620,
+          1800
+        ],
+        [
+          2560,
+          1500
+        ],
+        [
+          2700,
+          1250
+        ],
+        "ferry:F5:east"
+      ]
+    },
+    {
+      "width": 56,
+      "points": [
+        "ferry:F5:west",
+        [
+          2420,
+          1050
+        ],
+        "station:14"
+      ]
+    },
+    {
+      "width": 56,
+      "points": [
+        "station:14",
+        [
+          2120,
+          1010
+        ],
+        [
+          2110,
+          780
+        ],
+        "station:15"
+      ]
+    },
+    {
+      "width": 56,
+      "points": [
+        "ferry:F6:east",
+        [
+          2150,
+          1070
+        ],
+        "station:14"
+      ]
+    },
+    {
+      "width": 70,
+      "points": [
+        "ferry:F1:west",
+        [
+          1900,
+          4800
+        ],
+        "station:5"
+      ]
+    },
+    {
+      "width": 50,
+      "points": [
+        "station:5",
+        [
+          1520,
+          5300
+        ],
+        [
+          1600,
+          5650
+        ]
+      ]
+    },
+    {
+      "width": 64,
+      "points": [
+        "station:5",
+        [
+          1050,
+          4850
+        ],
+        [
+          1050,
+          4250
+        ],
+        [
+          1000,
+          3900
+        ],
+        "station:6"
+      ]
+    },
+    {
+      "width": 60,
+      "points": [
+        "station:6",
+        [
+          1350,
+          3560
+        ],
+        [
+          1650,
+          3540
+        ],
+        [
+          1900,
+          3420
+        ],
+        "ferry:F2:west"
+      ]
+    },
+    {
+      "width": 64,
+      "points": [
+        "station:6",
+        [
+          980,
+          3620
+        ],
+        [
+          1000,
+          3150
+        ],
+        [
+          1100,
+          3000
+        ],
+        "station:9"
+      ]
+    },
+    {
+      "width": 64,
+      "points": [
+        "station:9",
+        [
+          1380,
+          2850
+        ],
+        [
+          1400,
+          2600
+        ],
+        "station:10"
+      ]
+    },
+    {
+      "width": 60,
+      "points": [
+        "ferry:F3:west",
+        [
+          1800,
+          2430
+        ],
+        "station:10"
+      ]
+    },
+    {
+      "width": 60,
+      "points": [
+        "station:10",
+        [
+          1600,
+          2440
+        ],
+        [
+          1590,
+          2200
+        ],
+        "station:11"
+      ]
+    },
+    {
+      "width": 60,
+      "points": [
+        "station:11",
+        [
+          1880,
+          1960
+        ],
+        "ferry:F4:west"
+      ]
+    },
+    {
+      "width": 64,
+      "points": [
+        "station:11",
+        [
+          1250,
+          1850
+        ],
+        "station:12"
+      ]
+    },
+    {
+      "width": 56,
+      "points": [
+        "station:12",
+        [
+          1300,
+          1820
+        ],
+        [
+          1450,
+          1450
+        ],
+        [
+          1700,
+          1170
+        ],
+        "ferry:F6:west"
+      ]
+    },
+    {
+      "width": 50,
+      "points": [
+        "station:9",
+        [
+          1100,
+          3000
+        ],
+        [
+          700,
+          3300
+        ],
+        [
+          620,
+          3800
+        ]
+      ]
+    },
+    {
+      "id": "finale",
+      "width": 56,
+      "points": [
+        [
+          985,
+          1745
+        ],
+        [
+          950,
+          1600
+        ],
+        [
+          1000,
+          1440
+        ]
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "x": 2580,
+      "y": 5060,
+      "w": 300,
+      "h": 200,
+      "type": "getreide",
+      "canal": "main"
+    },
+    {
+      "x": 2600,
+      "y": 5360,
+      "w": 280,
+      "h": 190,
+      "type": "jung",
+      "canal": "main"
+    },
+    {
+      "x": 2620,
+      "y": 4820,
+      "w": 260,
+      "h": 170,
+      "type": "acker"
+    },
+    {
+      "x": 2560,
+      "y": 3560,
+      "w": 280,
+      "h": 190,
+      "type": "getreide",
+      "canal": "main"
+    },
+    {
+      "x": 3180,
+      "y": 3480,
+      "w": 240,
+      "h": 170,
+      "type": "jung"
+    },
+    {
+      "x": 2500,
+      "y": 4100,
+      "w": 220,
+      "h": 160,
+      "type": "acker",
+      "canal": "main"
+    },
+    {
+      "x": 1270,
+      "y": 3280,
+      "w": 300,
+      "h": 200,
+      "type": "getreide",
+      "canal": "main"
+    },
+    {
+      "x": 1360,
+      "y": 3640,
+      "w": 290,
+      "h": 210,
+      "type": "acker",
+      "canal": "main"
+    },
+    {
+      "x": 1700,
+      "y": 3640,
+      "w": 280,
+      "h": 230,
+      "type": "getreide",
+      "canal": "main"
+    },
+    {
+      "x": 1520,
+      "y": 4220,
+      "w": 300,
+      "h": 200,
+      "type": "getreide",
+      "canal": "main"
+    },
+    {
+      "x": 1660,
+      "y": 4980,
+      "w": 260,
+      "h": 180,
+      "type": "jung",
+      "canal": "main"
+    },
+    {
+      "x": 1720,
+      "y": 2720,
+      "w": 280,
+      "h": 200,
+      "type": "acker",
+      "canal": "main"
+    },
+    {
+      "x": 1730,
+      "y": 3000,
+      "w": 260,
+      "h": 170,
+      "type": "getreide",
+      "canal": "main"
+    },
+    {
+      "x": 1990,
+      "y": 390,
+      "w": 150,
+      "h": 130,
+      "type": "getreide",
+      "canal": "west"
+    },
+    {
+      "x": 2380,
+      "y": 700,
+      "w": 160,
+      "h": 140,
+      "type": "jung",
+      "canal": "east"
+    },
+    {
+      "x": 3280,
+      "y": 1110,
+      "w": 190,
+      "h": 120,
+      "type": "jung"
+    }
+  ],
+  "objects": [
+    {
+      "type": "haus-b",
+      "x": 2650,
+      "y": 5220
+    },
+    {
+      "type": "kruege",
+      "x": 2300,
+      "y": 5205
+    },
+    {
+      "type": "palast",
+      "x": 2900,
+      "y": 3845
+    },
+    {
+      "type": "obelisk",
+      "x": 2560,
+      "y": 3890
+    },
+    {
+      "type": "obelisk",
+      "x": 3240,
+      "y": 3890
+    },
+    {
+      "type": "standarte",
+      "x": 2500,
+      "y": 3960
+    },
+    {
+      "type": "standarte",
+      "x": 3300,
+      "y": 3960
+    },
+    {
+      "type": "saeulenhaus",
+      "x": 2860,
+      "y": 3115
+    },
+    {
+      "type": "speicher",
+      "x": 3120,
+      "y": 3130
+    },
+    {
+      "type": "haus-a",
+      "x": 3180,
+      "y": 3360
+    },
+    {
+      "type": "zelt",
+      "x": 3100,
+      "y": 4440
+    },
+    {
+      "type": "zelt",
+      "x": 3270,
+      "y": 4410
+    },
+    {
+      "type": "zelt",
+      "x": 3440,
+      "y": 4440
+    },
+    {
+      "type": "zelt",
+      "x": 3110,
+      "y": 4730
+    },
+    {
+      "type": "zelt",
+      "x": 3420,
+      "y": 4730
+    },
+    {
+      "type": "standarte",
+      "x": 3170,
+      "y": 4560
+    },
+    {
+      "type": "standarte",
+      "x": 3340,
+      "y": 4560
+    },
+    {
+      "type": "haus-a",
+      "x": 1230,
+      "y": 4720
+    },
+    {
+      "type": "haus-a",
+      "x": 1680,
+      "y": 4720
+    },
+    {
+      "type": "haus-b",
+      "x": 1260,
+      "y": 5010
+    },
+    {
+      "type": "kruege",
+      "x": 1360,
+      "y": 4735
+    },
+    {
+      "type": "speicher",
+      "x": 860,
+      "y": 3560
+    },
+    {
+      "type": "haus-b",
+      "x": 900,
+      "y": 3760
+    },
+    {
+      "type": "rind",
+      "x": 1300,
+      "y": 3950
+    },
+    {
+      "type": "rind",
+      "x": 1430,
+      "y": 3990,
+      "flip": true
+    },
+    {
+      "type": "rind",
+      "x": 1250,
+      "y": 4070
+    },
+    {
+      "type": "haus-b",
+      "x": 2690,
+      "y": 2660
+    },
+    {
+      "type": "kruege",
+      "x": 2700,
+      "y": 2900
+    },
+    {
+      "type": "boot-anker",
+      "bank": "east",
+      "channel": "main",
+      "y": 2690,
+      "offset": -70
+    },
+    {
+      "type": "boot-anker",
+      "bank": "east",
+      "channel": "main",
+      "y": 2810,
+      "offset": -80,
+      "flip": true
+    },
+    {
+      "type": "weinlaube",
+      "x": 3250,
+      "y": 2490
+    },
+    {
+      "type": "weinlaube",
+      "x": 3470,
+      "y": 2510
+    },
+    {
+      "type": "weinlaube",
+      "x": 3340,
+      "y": 2680
+    },
+    {
+      "type": "marktstand",
+      "x": 940,
+      "y": 2730
+    },
+    {
+      "type": "marktstand",
+      "x": 1100,
+      "y": 2700
+    },
+    {
+      "type": "marktstand",
+      "x": 1260,
+      "y": 2730
+    },
+    {
+      "type": "marktstand",
+      "x": 970,
+      "y": 2930
+    },
+    {
+      "type": "marktstand",
+      "x": 1230,
+      "y": 2930
+    },
+    {
+      "type": "speicher",
+      "x": 760,
+      "y": 2830
+    },
+    {
+      "type": "haus-a",
+      "x": 1290,
+      "y": 2300
+    },
+    {
+      "type": "haus-a",
+      "x": 1760,
+      "y": 2300
+    },
+    {
+      "type": "haus-b",
+      "x": 1260,
+      "y": 2580
+    },
+    {
+      "type": "haus-b",
+      "x": 1700,
+      "y": 2560
+    },
+    {
+      "type": "palme",
+      "x": 1350,
+      "y": 2120
+    },
+    {
+      "type": "palme",
+      "x": 1790,
+      "y": 1920
+    },
+    {
+      "type": "kruege",
+      "x": 1740,
+      "y": 2110
+    },
+    {
+      "type": "pyramide",
+      "x": 1000,
+      "y": 1360
+    },
+    {
+      "type": "pyramide-2",
+      "x": 690,
+      "y": 1540,
+      "scale": 0.95
+    },
+    {
+      "type": "pyramide",
+      "x": 450,
+      "y": 1700,
+      "scale": 0.5
+    },
+    {
+      "type": "sphinx",
+      "x": 1150,
+      "y": 1640,
+      "scale": 0.9
+    },
+    {
+      "type": "tempel",
+      "x": 2900,
+      "y": 1665
+    },
+    {
+      "type": "obelisk",
+      "x": 2680,
+      "y": 1710
+    },
+    {
+      "type": "obelisk",
+      "x": 3120,
+      "y": 1710
+    },
+    {
+      "type": "saeulenhaus",
+      "x": 2280,
+      "y": 910,
+      "scale": 0.85
+    },
+    {
+      "type": "saeulenhaus",
+      "x": 2270,
+      "y": 495,
+      "scale": 0.8
+    },
+    {
+      "type": "obelisk",
+      "x": 2440,
+      "y": 520,
+      "scale": 0.6
+    },
+    {
+      "type": "haus-a",
+      "x": 3160,
+      "y": 1140
+    },
+    {
+      "type": "kruege",
+      "x": 3010,
+      "y": 1160
+    }
+  ],
+  "pickups": [
+    {
+      "id": "rolle-1",
+      "item": "papyrus",
+      "x": 2330,
+      "y": 5600
+    },
+    {
+      "id": "rolle-2",
+      "item": "papyrus",
+      "x": 3560,
+      "y": 4620
+    },
+    {
+      "id": "rolle-3",
+      "item": "papyrus",
+      "x": 640,
+      "y": 2560
+    },
+    {
+      "id": "rolle-4",
+      "item": "papyrus",
+      "x": 3330,
+      "y": 1660
+    },
+    {
+      "id": "rolle-5",
+      "item": "papyrus",
+      "x": 2420,
+      "y": 760
+    },
+    {
+      "id": "rolle-6",
+      "item": "papyrus",
+      "x": 1250,
+      "y": 5420
+    },
+    {
+      "id": "amulett-oase",
+      "item": "udjat",
+      "x": 800,
+      "y": 3990
+    },
+    {
+      "id": "schluessel-gizeh",
+      "item": "schluessel",
+      "x": 1000,
+      "y": 1150
+    }
+  ],
+  "coins": {
+    "spacing": 360,
+    "start": 160,
+    "value": 1
+  },
+  "npcs": [
+    {
+      "id": "bauer_ipi",
+      "name": "Bauer Ipi",
+      "texture": "npc-bauer",
+      "x": 2660,
+      "y": 5305,
+      "facing": "left",
+      "dialogue": "bauer_station1",
+      "dialogueDone": {
+        "station": 1,
+        "dialogue": "bauer_danach"
+      },
+      "prompt": "Sprechen"
+    },
+    {
+      "id": "alter_schreiber",
+      "name": "Alter Schreiber",
+      "texture": "npc-schreiber",
+      "x": 2330,
+      "y": 5340,
+      "facing": "left",
+      "dialogue": "schreiber_erstes_treffen",
+      "dialogueAfter": {
+        "flag": "metScribe",
+        "dialogue": "schreiber_wiedersehen"
+      },
+      "prompt": "Sprechen",
+      "dialogueFinal": {
+        "flag": "finaleDone",
+        "dialogue": "schreiber_finale"
+      }
+    },
+    {
+      "id": "wesir",
+      "name": "Wesir",
+      "texture": "npc-wesir",
+      "x": 2780,
+      "y": 4005,
+      "facing": "left",
+      "dialogue": "wesir_start",
+      "dialogueLocked": {
+        "station": 2,
+        "dialogue": "wesir_locked"
+      },
+      "dialogueDone": {
+        "station": 2,
+        "dialogue": "wesir_done"
+      },
+      "prompt": "Sprechen"
+    },
+    {
+      "id": "hori",
+      "name": "Schreiber Hori",
+      "texture": "npc-hori",
+      "x": 2990,
+      "y": 3255,
+      "facing": "left",
+      "dialogue": "hori_start",
+      "dialogueLocked": {
+        "station": 3,
+        "dialogue": "hori_locked"
+      },
+      "dialogueDone": {
+        "station": 3,
+        "dialogue": "hori_done"
+      },
+      "prompt": "Sprechen"
+    },
+    {
+      "id": "hauptmann",
+      "name": "Hauptmann Nacht",
+      "texture": "npc-hauptmann",
+      "x": 3335,
+      "y": 4650,
+      "facing": "left",
+      "dialogue": "hauptmann_start",
+      "dialogueLocked": {
+        "station": 4,
+        "dialogue": "hauptmann_locked"
+      },
+      "dialogueDone": {
+        "station": 4,
+        "dialogue": "hauptmann_done"
+      },
+      "prompt": "Sprechen"
+    },
+    {
+      "id": "priester",
+      "name": "Priester Hapu",
+      "texture": "npc-priester",
+      "x": 1330,
+      "y": 4880,
+      "facing": "right",
+      "dialogue": "priester_start",
+      "dialogueLocked": {
+        "station": 5,
+        "dialogue": "priester_locked"
+      },
+      "dialogueDone": {
+        "station": 5,
+        "dialogue": "priester_done"
+      },
+      "prompt": "Sprechen"
+    },
+    {
+      "id": "tia",
+      "name": "Bäuerin Tia",
+      "texture": "npc-baeuerin",
+      "x": 1080,
+      "y": 3470,
+      "facing": "right",
+      "dialogue": "tia_start",
+      "dialogueLocked": {
+        "station": 6,
+        "dialogue": "tia_locked"
+      },
+      "dialogueDone": {
+        "station": 6,
+        "dialogue": "tia_done"
+      },
+      "prompt": "Sprechen"
+    },
+    {
+      "id": "pepi",
+      "name": "Fischer Pepi",
+      "texture": "npc-fischer",
+      "x": 2470,
+      "y": 2830,
+      "facing": "right",
+      "dialogue": "pepi_start",
+      "dialogueLocked": {
+        "station": 7,
+        "dialogue": "pepi_locked"
+      },
+      "dialogueDone": {
+        "station": 7,
+        "dialogue": "pepi_done"
+      },
+      "prompt": "Sprechen"
+    },
+    {
+      "id": "henut",
+      "name": "Weinbäuerin Henut",
+      "texture": "npc-weinbaeuerin",
+      "x": 3200,
+      "y": 2375,
+      "facing": "left",
+      "dialogue": "henut_start",
+      "dialogueLocked": {
+        "station": 8,
+        "dialogue": "henut_locked"
+      },
+      "dialogueDone": {
+        "station": 8,
+        "dialogue": "henut_done"
+      },
+      "prompt": "Sprechen"
+    },
+    {
+      "id": "meret",
+      "name": "Händlerin Meret",
+      "texture": "npc-haendlerin",
+      "x": 990,
+      "y": 2820,
+      "facing": "right",
+      "dialogue": "meret_start",
+      "dialogueLocked": {
+        "station": 9,
+        "dialogue": "meret_locked"
+      },
+      "dialogueDone": {
+        "station": 9,
+        "dialogue": "meret_done"
+      },
+      "prompt": "Sprechen"
+    },
+    {
+      "id": "nefret",
+      "name": "Mutter Nefret",
+      "texture": "npc-mutter",
+      "x": 1395,
+      "y": 2400,
+      "facing": "right",
+      "dialogue": "nefret_start",
+      "dialogueLocked": {
+        "station": 10,
+        "dialogue": "nefret_locked"
+      },
+      "dialogueDone": {
+        "station": 10,
+        "dialogue": "nefret_done"
+      },
+      "prompt": "Sprechen"
+    },
+    {
+      "id": "bata",
+      "name": "Bata",
+      "texture": "npc-spielkind",
+      "x": 1700,
+      "y": 2050,
+      "facing": "left",
+      "dialogue": "bata_start",
+      "dialogueLocked": {
+        "station": 11,
+        "dialogue": "bata_locked"
+      },
+      "dialogueDone": {
+        "station": 11,
+        "dialogue": "bata_done"
+      },
+      "prompt": "Sprechen"
+    },
+    {
+      "id": "seneb",
+      "name": "Baumeister Seneb",
+      "texture": "npc-baumeister",
+      "x": 790,
+      "y": 1800,
+      "facing": "right",
+      "dialogue": "seneb_start",
+      "dialogueLocked": {
+        "station": 12,
+        "dialogue": "seneb_locked"
+      },
+      "dialogueDone": {
+        "station": 12,
+        "dialogue": "seneb_done"
+      },
+      "prompt": "Sprechen"
+    },
+    {
+      "id": "kenna",
+      "name": "Tempelschreiber Kenna",
+      "texture": "npc-tempelschreiber",
+      "x": 3010,
+      "y": 1712,
+      "facing": "left",
+      "dialogue": "kenna_start",
+      "dialogueLocked": {
+        "station": 13,
+        "dialogue": "kenna_locked"
+      },
+      "dialogueDone": {
+        "station": 13,
+        "dialogue": "kenna_done"
+      },
+      "prompt": "Sprechen"
+    },
+    {
+      "id": "bak",
+      "name": "Schulmeister Bak",
+      "texture": "npc-lehrer",
+      "x": 2380,
+      "y": 950,
+      "facing": "left",
+      "dialogue": "bak_start",
+      "dialogueLocked": {
+        "station": 14,
+        "dialogue": "bak_locked"
+      },
+      "dialogueDone": {
+        "station": 14,
+        "dialogue": "bak_done"
+      },
+      "prompt": "Sprechen"
+    },
+    {
+      "id": "senu",
+      "name": "Sternkundiger Senu",
+      "texture": "npc-gelehrter",
+      "x": 2380,
+      "y": 590,
+      "facing": "left",
+      "dialogue": "senu_start",
+      "dialogueLocked": {
+        "station": 15,
+        "dialogue": "senu_locked"
+      },
+      "dialogueDone": {
+        "station": 15,
+        "dialogue": "senu_done"
+      },
+      "prompt": "Sprechen"
+    },
+    {
+      "id": "sabu",
+      "name": "Heiler Sabu",
+      "texture": "npc-heiler",
+      "x": 3290,
+      "y": 1225,
+      "facing": "left",
+      "dialogue": "sabu_start",
+      "dialogueLocked": {
+        "station": 16,
+        "dialogue": "sabu_locked"
+      },
+      "dialogueDone": {
+        "station": 16,
+        "dialogue": "sabu_done"
+      },
+      "prompt": "Sprechen"
+    }
+  ],
+  "interactables": [
+    {
+      "id": "wegweiser-sued",
+      "type": "wegweiser",
+      "x": 2560,
+      "y": 5470,
+      "dialogue": "wegweiser",
+      "prompt": "Lesen",
+      "label": "Norden"
+    },
+    {
+      "id": "pyramiden-tor",
+      "type": "pyramiden-tor",
+      "x": 1000,
+      "y": 1385,
+      "prompt": "Eintreten",
+      "dialogueStates": {
+        "locked": "pyramide_tor_zu",
+        "open": "pyramide_tor_offen",
+        "done": "pyramide_tor_danach",
+        "explore": "pyramide_tor_erkunden"
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": "MITTELMEER",
+      "x": 2000,
+      "y": 90,
+      "size": 70,
+      "color": "#e8f4ff"
+    },
+    {
+      "text": "NILDELTA",
+      "x": 2290,
+      "y": 1340,
+      "size": 34
+    },
+    {
+      "text": "UNTERÄGYPTEN",
+      "x": 3450,
+      "y": 1720,
+      "size": 50
+    },
+    {
+      "text": "OBERÄGYPTEN",
+      "x": 3500,
+      "y": 5050,
+      "size": 50
+    },
+    {
+      "text": "LIBYSCHE WÜSTE",
+      "x": 470,
+      "y": 3250,
+      "size": 54
+    },
+    {
+      "text": "ARABISCHE WÜSTE",
+      "x": 3620,
+      "y": 3150,
+      "size": 50
+    },
+    {
+      "text": "Gizeh",
+      "x": 620,
+      "y": 1900,
+      "size": 34
+    },
+    {
+      "text": "Memphis",
+      "x": 1820,
+      "y": 2250,
+      "size": 30
+    },
+    {
+      "text": "Theben",
+      "x": 3300,
+      "y": 3720,
+      "size": 32
+    },
+    {
+      "text": "Elephantine (Assuan)",
+      "x": 2550,
+      "y": 5800,
+      "size": 26
+    },
+    {
+      "text": "Katarakt",
+      "x": 1700,
+      "y": 5720,
+      "size": 26
+    },
+    {
+      "text": "Oase",
+      "x": 520,
+      "y": 3800,
+      "size": 28
+    }
+  ],
+  "boats": [
+    {
+      "channel": "main",
+      "d": 400,
+      "speed": 20,
+      "lane": 30
+    },
+    {
+      "channel": "main",
+      "d": 1600,
+      "speed": 16,
+      "lane": -30,
+      "dir": -1
+    },
+    {
+      "channel": "main",
+      "d": 2700,
+      "speed": 22,
+      "lane": 30
+    },
+    {
+      "channel": "main",
+      "d": 3800,
+      "speed": 18,
+      "lane": -25,
+      "dir": -1
+    },
+    {
+      "channel": "west",
+      "d": 600,
+      "speed": 16,
+      "lane": 0
+    },
+    {
+      "channel": "east",
+      "d": 300,
+      "speed": 18,
+      "lane": 0,
+      "dir": -1
+    }
+  ],
+  "objective": "Sprich mit dem alten Schreiber am Nilufer."
+}

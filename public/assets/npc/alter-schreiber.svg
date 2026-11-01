@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 300" width="170" height="300">
+<!-- Vorläufige NPC-Grafik (Platzhalter) – wird durch eine Illustration im Stil der Charakterbögen ersetzt -->
+<defs>
+<linearGradient id="skin" x1="0" x2="1"><stop offset="0" stop-color="#b8743f"/><stop offset=".55" stop-color="#c98652"/><stop offset="1" stop-color="#9c5f31"/></linearGradient>
+<linearGradient id="linen" x1="0" x2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset=".7" stop-color="#f1e6cd"/><stop offset="1" stop-color="#d9c9a4"/></linearGradient>
+<linearGradient id="scroll" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3e2b8"/><stop offset="1" stop-color="#d4b680"/></linearGradient>
+</defs>
+<g stroke="#3d2412" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+<!-- Beine & Sandalen -->
+<path d="M64,236 L60,284 L74,284 L76,236 Z" fill="url(#skin)"/>
+<path d="M94,236 L96,284 L110,284 L106,236 Z" fill="url(#skin)"/>
+<path d="M50,292 Q50,282 62,282 L78,282 Q82,292 76,294 L54,294 Q50,294 50,292 Z" fill="#7a4a24"/>
+<path d="M94,282 L112,282 Q122,284 120,292 Q118,295 112,295 L94,294 Q90,288 94,282 Z" fill="#7a4a24"/>
+<!-- Langer Schurz -->
+<path d="M50,150 L120,150 L130,244 Q86,254 40,244 Z" fill="url(#linen)"/>
+<path d="M70,160 L64,240 M86,158 L86,246 M102,160 L110,242" fill="none" stroke="#c9b68e" stroke-width="2"/>
+<path d="M48,150 L122,150 L122,164 L48,164 Z" fill="#e8dcc0"/>
+<path d="M80,164 L76,212 L92,212 L88,164 Z" fill="#2f6aa6"/>
+<path d="M76,212 L92,212 L90,220 L78,220 Z" fill="#d9a53a"/>
+<!-- Oberkörper -->
+<path d="M52,100 Q86,88 118,100 L122,152 L48,152 Z" fill="url(#skin)"/>
+<!-- Linker Arm (vom Betrachter aus) mit Schriftrolle -->
+<path d="M52,104 Q38,110 36,140 L34,176 L46,178 L50,142 Z" fill="url(#skin)"/>
+<rect x="22" y="168" width="40" height="22" rx="10" fill="url(#scroll)"/>
+<ellipse cx="22" cy="179" rx="5" ry="11" fill="#c9a86c"/>
+<!-- Rechter Arm mit Schreibbinse -->
+<path d="M118,104 Q134,112 136,134 L132,150 L114,146 L120,130 Z" fill="url(#skin)"/>
+<path d="M114,146 L132,150 L124,162 L106,156 Z" fill="url(#skin)"/>
+<rect x="96" y="150" width="16" height="44" rx="2" fill="#a9763c" transform="rotate(-12 104 172)"/>
+<circle cx="102" cy="160" r="3" fill="#222"/><circle cx="104" cy="170" r="3" fill="#b0302a"/>
+<line x1="120" y1="158" x2="138" y2="120" stroke="#6b4421" stroke-width="3"/>
+<!-- Breiter Halskragen -->
+<path d="M58,98 Q85,128 112,98 Q104,92 85,92 Q66,92 58,98 Z" fill="#2f6aa6"/>
+<path d="M62,100 Q85,120 108,100" fill="none" stroke="#e0b043" stroke-width="4"/>
+<path d="M66,104 Q85,116 104,104" fill="none" stroke="#3d2412" stroke-width="1.5"/>
+<!-- Hals & Kopf -->
+<path d="M76,80 L76,96 L94,96 L94,80 Z" fill="url(#skin)"/>
+<ellipse cx="57" cy="58" rx="6" ry="9" fill="#b8743f"/>
+<ellipse cx="113" cy="58" rx="6" ry="9" fill="#9c5f31"/>
+<path d="M58,48 Q58,16 85,14 Q112,16 112,48 Q112,78 85,86 Q58,78 58,48 Z" fill="url(#skin)"/>
+<path d="M58,52 Q56,40 62,34 L64,54 Z M112,52 Q114,40 108,34 L106,54 Z" fill="#cfc7bb"/>
+</g>
+<!-- Gesicht -->
+<g stroke="#3d2412" stroke-linecap="round" fill="none">
+<path d="M68,42 q7,-5 14,-1" stroke="#e8e2d8" stroke-width="4"/><path d="M90,41 q7,-4 14,1" stroke="#e8e2d8" stroke-width="4"/>
+<path d="M70,26 q15,-6 30,0" stroke-width="1.5" opacity=".6"/><path d="M72,32 q13,-4 26,0" stroke-width="1.5" opacity=".5"/>
+<path d="M85,52 q-3,9 1,12" stroke-width="2"/>
+<path d="M75,68 q10,8 20,0" stroke-width="2.6"/>
+<path d="M66,62 q2,4 0,8 M104,62 q-2,4 0,8" stroke-width="1.5" opacity=".6"/>
+</g>
+<g fill="#2b1a0e"><ellipse cx="75" cy="50" rx="3.4" ry="4.2"/><ellipse cx="96" cy="50" rx="3.4" ry="4.2"/></g>
+<g fill="#fff"><circle cx="76.2" cy="48.6" r="1.2"/><circle cx="97.2" cy="48.6" r="1.2"/></g>
+<path d="M66,22 Q80,14 96,18" stroke="#fff" stroke-width="3" opacity=".35" fill="none" stroke-linecap="round"/>
+</svg>

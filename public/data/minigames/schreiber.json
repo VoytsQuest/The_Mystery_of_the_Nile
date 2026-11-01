@@ -1,0 +1,230 @@
+{
+  "_hinweis": "Station 14 „Die Schreiber und die Entschlüsselung der Hieroglyphen“. Fachgrundlage: Buchvorlage S. 110–111. Schulmeister Bak ist eine erfundene Figur. Die Diktat-Zeichenfolgen sind Übungsreihen und kein echter Text.",
+  "npcName": "Schulmeister Bak",
+  "npcTexture": "npc-lehrer-gross",
+  "npcScale": 0.86,
+  "intro": [
+    {
+      "speaker": "Schulmeister Bak",
+      "text": "Ruhe in der Klasse! Ah – ein neuer Schüler. Ich bin Bak, der Schulmeister. Setz dich, {name}!"
+    },
+    {
+      "speaker": "Schulmeister Bak",
+      "text": "Lesen und schreiben lernen dauert bei uns vier bis fünf Jahre. Der Unterricht beginnt mit neun Jahren."
+    },
+    {
+      "speaker": "Schulmeister Bak",
+      "text": "Meistens werden die Söhne von Schreibern selbst Schreiber. Die beste Schule ist im Palast des Pharaos – daneben gibt es viele Tempelschulen."
+    },
+    {
+      "speaker": "Schulmeister Bak",
+      "text": "Zuerst brauchst du dein Schreibzeug. Zeig mir, was in einen Schreiberkasten gehört!"
+    }
+  ],
+  "tools": {
+    "title": "Der Schreiberkasten",
+    "step": "Teil 1 von 4",
+    "text": "Wähle die 5 Dinge aus, mit denen ein ägyptischer Schreiber arbeitete.",
+    "need": 5,
+    "items": [
+      {
+        "key": "ic-binse",
+        "label": "Binse (Calamus)",
+        "correct": true
+      },
+      {
+        "key": "ic-fueller",
+        "label": "Füller",
+        "correct": false,
+        "why": "Füller gab es im Alten Ägypten noch nicht – sie wurden erst sehr viel später erfunden."
+      },
+      {
+        "key": "ic-palette",
+        "label": "Palette",
+        "correct": true
+      },
+      {
+        "key": "ic-papyrusrolle",
+        "label": "Papyrus",
+        "correct": true
+      },
+      {
+        "key": "ic-bleistift",
+        "label": "Bleistift",
+        "correct": false,
+        "why": "Bleistifte wurden erst sehr viel später erfunden."
+      },
+      {
+        "key": "ic-tonscherbe",
+        "label": "Tonscherbe",
+        "correct": true
+      },
+      {
+        "key": "ic-radierer",
+        "label": "Radiergummi",
+        "correct": false,
+        "why": "Einen Radiergummi kannten die Ägypter nicht."
+      },
+      {
+        "key": "ic-pinsel",
+        "label": "Pinsel",
+        "correct": true
+      }
+    ],
+    "done": "Richtig! Die Binse mit zerkautem Ende ist das wichtigste Werkzeug. Papyrus ist teuer – in der Schule schreibt man auf Tonscherben oder Kalksteinstücke. Für Tempelmauern und Grabwände nimmt man Pinsel."
+  },
+  "dictationIntro": [
+    {
+      "speaker": "Schulmeister Bak",
+      "text": "Jetzt kommt das Diktat! Ich zeige dir Zeichen auf der Tafel. Präge sie dir gut ein."
+    },
+    {
+      "speaker": "Schulmeister Bak",
+      "text": "Dann schreibst du sie in der richtigen Reihenfolge ab. Wenn du unsicher bist, darfst du noch einmal hinschauen. Hier gibt es keine Eile."
+    }
+  ],
+  "dictation": {
+    "title": "Das Diktat",
+    "look": "Schau dir die {n} Zeichen auf der Tafel genau an. Tippe auf den Knopf, wenn du sie dir gemerkt hast.",
+    "ready": "Ich habe sie mir gemerkt",
+    "write": "Tippe die Zeichen in der richtigen Reihenfolge an – von links nach rechts.",
+    "again": "Noch einmal ansehen",
+    "resume": "Weiter schreiben",
+    "wrong": "Das war nicht das nächste Zeichen. Tipp: Tippe auf „Noch einmal ansehen“, wenn du nachschauen möchtest.",
+    "rounds": [
+      {
+        "glyphs": [
+          "eule",
+          "brot",
+          "falke"
+        ],
+        "choices": [
+          "falke",
+          "ibis",
+          "eule",
+          "anch",
+          "brot",
+          "wasser",
+          "korb",
+          "schlinge"
+        ],
+        "done": "Sehr ordentlich! So schreibt ein guter Schüler."
+      },
+      {
+        "glyphs": [
+          "anch",
+          "wasser",
+          "ibis",
+          "fuss"
+        ],
+        "choices": [
+          "fuss",
+          "anch",
+          "falke",
+          "teich",
+          "ibis",
+          "wasser",
+          "arm",
+          "lotus"
+        ],
+        "done": "Gut gemacht! Regelmäßig machen die Lehrer solche Diktate."
+      },
+      {
+        "glyphs": [
+          "schakal",
+          "sonne",
+          "korb",
+          "schilfblatt",
+          "kobra"
+        ],
+        "choices": [
+          "kobra",
+          "korb",
+          "sonne",
+          "scheibe",
+          "schilfblatt",
+          "schakal",
+          "schlange",
+          "brot"
+        ],
+        "done": "Hervorragend! Fünf Zeichen – du wirst einmal ein großer Schreiber."
+      }
+    ]
+  },
+  "rosettaIntro": [
+    {
+      "speaker": "Schulmeister Bak",
+      "text": "Jetzt erzähle ich dir eine Geschichte aus ferner Zukunft. Um 400 n. Chr. werden die Tempel geschlossen. Niemand kann die heilige Schrift mehr lesen."
+    },
+    {
+      "speaker": "Schulmeister Bak",
+      "text": "Erst 1500 Jahre später wird ein besonderer Stein gefunden – bei Rosetta im Nildelta. Darauf steht derselbe Text dreimal, in drei Schriften."
+    }
+  ],
+  "rosetta": {
+    "title": "Der Stein von Rosetta",
+    "step": "Teil 3 von 4",
+    "text": "Ziehe jede Schrift auf ihren Teil des Steins (oder tippe die Karte und dann den Stein an).",
+    "cards": [
+      {
+        "text": "Hieroglyphen",
+        "zone": 0,
+        "hint": "Die Hieroglyphen stehen ganz oben, im abgebrochenen Teil."
+      },
+      {
+        "text": "Demotisch",
+        "zone": 1,
+        "hint": "Die demotische Schrift steht in der Mitte."
+      },
+      {
+        "text": "Griechisch",
+        "zone": 2,
+        "hint": "Die griechische Schrift steht unten."
+      }
+    ],
+    "order": [
+      1,
+      2,
+      0
+    ],
+    "done": "Genau! Oben Hieroglyphen, in der Mitte Demotisch, unten Griechisch. Die Inschrift ist eine Verordnung aus der Zeit von Ptolemaios V."
+  },
+  "truefalse": {
+    "title": "Stimmt das?",
+    "step": "Teil 4 von 4",
+    "text": "Was weißt du über die Schreiber und die Entschlüsselung?",
+    "statements": [
+      {
+        "text": "Die schwarze Tinte wurde aus Ruß gemacht, die rote aus Ocker.",
+        "true": true,
+        "explain": "Ocker ist eine lehmige Erde. Vor dem Schreiben löste der Schreiber die Farbe in etwas Wasser auf."
+      },
+      {
+        "text": "Die Schulmeister waren immer sanft und geduldig.",
+        "true": false,
+        "explain": "Die Schulmeister waren streng und teilten sogar Stockschläge aus."
+      },
+      {
+        "text": "Der Franzose Jean-François Champollion hat die Hieroglyphen entschlüsselt.",
+        "true": true,
+        "explain": "Champollion (1790–1832) lernte schon jung viele Sprachen, darunter Koptisch."
+      },
+      {
+        "text": "Eine Kartusche von Ramses II. half Champollion beim Entschlüsseln.",
+        "true": true,
+        "explain": "Er erkannte daran, dass die Hieroglyphen als Symbol und als Laut benutzt werden."
+      }
+    ],
+    "done": "Ausgezeichnet! Danach konnte Champollion in kurzer Zeit zahlreiche Texte entschlüsseln."
+  },
+  "outro": [
+    {
+      "speaker": "Schulmeister Bak",
+      "text": "Du bist ein fleißiger Schüler, {name}! Der Unterricht ist für heute beendet."
+    },
+    {
+      "speaker": "Schulmeister Bak",
+      "text": "Im Norden, nahe am Meer, steht das Haus der Gelehrten. Dort lernst du, wie wir Zahlen schreiben und die Sterne beobachten."
+    }
+  ]
+}

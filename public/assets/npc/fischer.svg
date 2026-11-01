@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 300" width="180" height="300">
+<!-- Fischer Pepi – vorläufige NPC-Grafik: Lendenschurz, Netz über der Schulter, Fisch in der Hand -->
+<defs>
+<linearGradient id="skin" x1="0" x2="1"><stop offset="0" stop-color="#9c5f31"/><stop offset=".55" stop-color="#b16f3c"/><stop offset="1" stop-color="#7f4a24"/></linearGradient>
+<linearGradient id="linen" x1="0" x2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#d9c9a4"/></linearGradient>
+<pattern id="net" width="12" height="12" patternUnits="userSpaceOnUse"><rect width="12" height="12" fill="#d9c49a"/><path d="M0,0 L12,12 M12,0 L0,12" stroke="#8a6a3a" stroke-width="1.6"/></pattern>
+</defs>
+<g stroke="#3d2412" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+<path d="M62,196 L58,282 L72,282 L76,196 Z" fill="url(#skin)"/>
+<path d="M94,196 L98,282 L112,282 L108,196 Z" fill="url(#skin)"/>
+<path d="M50,292 Q50,282 60,282 L74,282 Q78,292 72,294 L54,294 Q50,294 50,292 Z" fill="url(#skin)"/>
+<path d="M96,282 L112,282 Q122,284 120,292 Q118,295 112,295 L96,294 Q92,288 96,282 Z" fill="url(#skin)"/>
+<path d="M52,150 L120,150 L124,206 Q86,214 48,206 Z" fill="url(#linen)"/>
+<path d="M50,146 L122,146 L122,158 L50,158 Z" fill="#c9b58a"/>
+<path d="M52,100 Q86,90 118,100 L120,150 L50,150 Z" fill="url(#skin)"/>
+<!-- Netz über der Schulter -->
+<path d="M56,96 Q40,150 64,214 L84,206 Q66,150 80,98 Z" fill="url(#net)"/>
+<path d="M118,104 Q138,118 140,146 L126,152 L116,128 Z" fill="url(#skin)"/>
+<!-- Fisch -->
+<path d="M120,160 Q150,140 172,160 Q150,180 120,160 Z" fill="#9bb0c0"/>
+<path d="M120,160 L106,150 L108,172 Z" fill="#9bb0c0"/>
+<circle cx="160" cy="157" r="2.5" fill="#1b120b"/>
+<circle cx="132" cy="156" r="8" fill="url(#skin)"/>
+<path d="M52,104 Q38,124 42,158 L54,160 L58,126 Z" fill="url(#skin)"/>
+<circle cx="48" cy="164" r="8" fill="url(#skin)"/>
+<path d="M76,78 L76,98 L94,98 L94,78 Z" fill="url(#skin)"/>
+<path d="M60,46 Q60,14 85,12 Q110,14 110,46 Q110,74 85,82 Q60,74 60,46 Z" fill="url(#skin)"/>
+<path d="M58,42 Q58,10 85,8 Q112,10 112,42 Q100,26 85,26 Q70,26 58,42 Z" fill="#1b120b"/>
+</g>
+<g stroke="#3d2412" stroke-linecap="round" fill="none">
+<path d="M70,44 q7,-4 13,-1 M89,43 q7,-3 13,1" stroke-width="3"/>
+<path d="M85,52 q-3,7 1,10" stroke-width="2"/>
+<path d="M76,66 q9,7 18,0" stroke-width="2.6"/>
+</g>
+<g fill="#1b120b"><ellipse cx="76" cy="51" rx="3.2" ry="4"/><ellipse cx="95" cy="51" rx="3.2" ry="4"/></g>
+<g fill="#fff"><circle cx="77" cy="49.6" r="1.1"/><circle cx="96" cy="49.6" r="1.1"/></g>
+</svg>

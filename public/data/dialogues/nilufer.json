@@ -1,0 +1,1367 @@
+{
+  "_hinweis": "Dialoge für das Testgebiet (Phase 1). Fachinhalte nach Buchvorlage, Kapitel 1 ‚Ägypten, ein Geschenk des Nils'. Die Figur Nebi und die verschwundene Schriftrolle sind erfundene Handlung.",
+  "schreiber_erstes_treffen": {
+    "start": "s1",
+    "nodes": {
+      "s1": {
+        "speaker": "Alter Schreiber",
+        "text": "Sei gegrüßt, {name}! Wie gut, dass du kommst. Ich bin Nebi, ein alter Schreiber.",
+        "next": "s2"
+      },
+      "s2": {
+        "speaker": "Nebi",
+        "text": "Etwas Schlimmes ist geschehen: Eine wertvolle Schriftrolle ist verschwunden! Auf ihr steht viel Wissen über unser Land.",
+        "next": "s3"
+      },
+      "s3": {
+        "speaker": "Nebi",
+        "text": "Schau dich um: Hier am Fluss ist alles grün. Doch nur wenige Schritte weiter beginnt die Wüste.",
+        "next": "s4"
+      },
+      "s4": {
+        "speaker": "Nebi",
+        "text": "Das fruchtbare Land nennen wir Kemet – das schwarze Land. Es ist dunkel vom Nilschlamm.",
+        "next": "s5"
+      },
+      "s5": {
+        "speaker": "Nebi",
+        "text": "Die Wüste nennen wir Descheret – das rote Land. Dort wächst fast nichts.",
+        "next": "frage"
+      },
+      "frage": {
+        "speaker": "Nebi",
+        "text": "Willst du mir helfen, die Schriftrolle wiederzufinden?",
+        "choices": [
+          {
+            "text": "Ja, ich helfe dir!",
+            "next": "ja"
+          },
+          {
+            "text": "Erzähl mir mehr über den Nil.",
+            "next": "mehr1"
+          }
+        ]
+      },
+      "mehr1": {
+        "speaker": "Nebi",
+        "text": "Der Nil fließt von Süden nach Norden. Im Norden teilt er sich in viele Arme und mündet ins Mittelmeer.",
+        "next": "mehr2"
+      },
+      "mehr2": {
+        "speaker": "Nebi",
+        "text": "Jedes Jahr tritt er über die Ufer. Danach bleibt fruchtbarer Schlamm auf den Feldern zurück.",
+        "next": "frage"
+      },
+      "ja": {
+        "speaker": "Nebi",
+        "text": "Wunderbar, {name}! Für jede gelöste Aufgabe bekommst du Goldmünzen und Punkte. Unterwegs liegen auch Münzen und alte Fundstücke.",
+        "next": "ja2"
+      },
+      "ja2": {
+        "speaker": "Nebi",
+        "text": "Deine erste Station ist ganz in der Nähe. Dort wartet Bauer Ipi auf dich. Folge dem goldenen Pfeil!",
+        "next": null,
+        "setFlag": "metScribe"
+      }
+    }
+  },
+  "schreiber_wiedersehen": {
+    "start": "w1",
+    "nodes": {
+      "w1": {
+        "speaker": "Nebi",
+        "text": "Da bist du ja wieder, {name}! Weißt du noch, wie wir das fruchtbare Land nennen?",
+        "choices": [
+          {
+            "text": "Kemet – das schwarze Land",
+            "next": "richtig"
+          },
+          {
+            "text": "Descheret – das rote Land",
+            "next": "falsch"
+          }
+        ]
+      },
+      "richtig": {
+        "speaker": "Nebi",
+        "text": "Genau! Der dunkle Nilschlamm macht das Land fruchtbar. Die Reise beginnt bald.",
+        "next": null
+      },
+      "falsch": {
+        "speaker": "Nebi",
+        "text": "Fast! Descheret ist die Wüste. Denk an die Farbe des Nilschlamms – er ist dunkel.",
+        "next": "w1"
+      }
+    }
+  },
+  "wegweiser": {
+    "start": "x1",
+    "nodes": {
+      "x1": {
+        "speaker": "Wegweiser",
+        "text": "Norden: zum Mittelmeer. Süden: flussaufwärts zu den Quellen des Nils.",
+        "next": "x2"
+      },
+      "x2": {
+        "speaker": "Wegweiser",
+        "text": "Tipp: Auf unserer Karte ist Norden immer oben. Der Nil fließt also von unten nach oben.",
+        "next": null
+      }
+    }
+  },
+  "station_wiederholen": {
+    "start": "r1",
+    "nodes": {
+      "r1": {
+        "speaker": "Hinweis",
+        "text": "Du kennst diese Station schon. Wiederholen hilft beim Merken – eine zweite Belohnung gibt es aber nicht.",
+        "next": null
+      }
+    }
+  },
+  "bauer_station1": {
+    "start": "b1",
+    "nodes": {
+      "b1": {
+        "speaker": "Bauer Ipi",
+        "text": "Hallo, {name}! Ich bin Ipi. Mein Feld liegt hier direkt am Nil.",
+        "next": "b2"
+      },
+      "b2": {
+        "speaker": "Bauer Ipi",
+        "text": "Bald kommt das Hochwasser – und ich brauche Hilfe, damit mein Feld eine gute Ernte bringt. Hilfst du mir?",
+        "choices": [
+          {
+            "text": "Ja, ich helfe dir!",
+            "next": "b3"
+          },
+          {
+            "text": "Später",
+            "next": "b4"
+          }
+        ]
+      },
+      "b3": {
+        "speaker": "Bauer Ipi",
+        "text": "Großartig! Komm mit zu meinem Feld.",
+        "next": null,
+        "action": "startStation:1"
+      },
+      "b4": {
+        "speaker": "Bauer Ipi",
+        "text": "Gut, ich warte hier auf dich.",
+        "next": null
+      }
+    }
+  },
+  "bauer_danach": {
+    "start": "d1",
+    "nodes": {
+      "d1": {
+        "speaker": "Bauer Ipi",
+        "text": "Dank dir haben wir eine gute Ernte, {name}!",
+        "choices": [
+          {
+            "text": "Ich möchte die Nilflut noch einmal üben.",
+            "next": "d2"
+          },
+          {
+            "text": "Tschüss, Ipi!",
+            "next": "d3"
+          }
+        ]
+      },
+      "d2": {
+        "speaker": "Bauer Ipi",
+        "text": "Gern! Komm mit zu meinem Feld.",
+        "next": null,
+        "action": "startStation:1"
+      },
+      "d3": {
+        "speaker": "Bauer Ipi",
+        "text": "Gute Reise! Im Königspalast in Theben wartet schon die nächste Aufgabe.",
+        "next": null
+      }
+    }
+  },
+  "wesir_start": {
+    "start": "a",
+    "nodes": {
+      "a": {
+        "speaker": "Wesir",
+        "text": "Sei gegrüßt, {name}. Ich bin der Wesir des Pharaos. Möchtest du den Gottkönig und seine Zeichen der Macht kennenlernen?",
+        "choices": [
+          {
+            "text": "Ja, gern!",
+            "next": "b"
+          },
+          {
+            "text": "Später",
+            "next": "c"
+          }
+        ]
+      },
+      "b": {
+        "speaker": "Wesir",
+        "text": "Folge mir in den Thronsaal.",
+        "next": null,
+        "action": "startStation:2"
+      },
+      "c": {
+        "speaker": "Wesir",
+        "text": "Gut. Komm wieder, wenn du bereit bist.",
+        "next": null
+      }
+    }
+  },
+  "wesir_locked": {
+    "start": "a",
+    "nodes": {
+      "a": {
+        "speaker": "Wesir",
+        "text": "Sei gegrüßt, {name}. Ich habe noch keine Aufgabe für dich. Hilf zuerst Bauer Ipi am Nilufer im Süden.",
+        "next": null
+      }
+    }
+  },
+  "wesir_done": {
+    "start": "a",
+    "nodes": {
+      "a": {
+        "speaker": "Wesir",
+        "text": "Du kennst nun die Zeichen der Macht, {name}.",
+        "choices": [
+          {
+            "text": "Ich möchte es noch einmal üben.",
+            "next": "b"
+          },
+          {
+            "text": "Auf Wiedersehen!",
+            "next": "c"
+          }
+        ]
+      },
+      "b": {
+        "speaker": "Wesir",
+        "text": "Gern, komm mit!",
+        "next": null,
+        "action": "startStation:2"
+      },
+      "c": {
+        "speaker": "Wesir",
+        "text": "Gute Reise, {name}!",
+        "next": null
+      }
+    }
+  },
+  "hori_start": {
+    "start": "a",
+    "nodes": {
+      "a": {
+        "speaker": "Schreiber Hori",
+        "text": "Hallo, {name}! Ich bin Hori, Schreiber im Verwaltungshaus. Willst du sehen, wie das große Reich verwaltet wird?",
+        "choices": [
+          {
+            "text": "Ja, gern!",
+            "next": "b"
+          },
+          {
+            "text": "Später",
+            "next": "c"
+          }
+        ]
+      },
+      "b": {
+        "speaker": "Schreiber Hori",
+        "text": "Komm mit in die Schreibstube.",
+        "next": null,
+        "action": "startStation:3"
+      },
+      "c": {
+        "speaker": "Schreiber Hori",
+        "text": "Gut. Komm wieder, wenn du bereit bist.",
+        "next": null
+      }
+    }
+  },
+  "hori_locked": {
+    "start": "a",
+    "nodes": {
+      "a": {
+        "speaker": "Schreiber Hori",
+        "text": "Sei gegrüßt, {name}. Ich habe noch keine Aufgabe für dich. Besuche zuerst den Wesir im Königspalast.",
+        "next": null
+      }
+    }
+  },
+  "hori_done": {
+    "start": "a",
+    "nodes": {
+      "a": {
+        "speaker": "Schreiber Hori",
+        "text": "Danke für deine Hilfe in der Schreibstube, {name}!",
+        "choices": [
+          {
+            "text": "Ich möchte es noch einmal üben.",
+            "next": "b"
+          },
+          {
+            "text": "Auf Wiedersehen!",
+            "next": "c"
+          }
+        ]
+      },
+      "b": {
+        "speaker": "Schreiber Hori",
+        "text": "Gern, komm mit!",
+        "next": null,
+        "action": "startStation:3"
+      },
+      "c": {
+        "speaker": "Schreiber Hori",
+        "text": "Gute Reise, {name}!",
+        "next": null
+      }
+    }
+  },
+  "hauptmann_start": {
+    "start": "a",
+    "nodes": {
+      "a": {
+        "speaker": "Hauptmann Nacht",
+        "text": "Halt! Ach, du bist es, {name}. Ich bin Hauptmann Nacht. Willst du sehen, wie unsere Soldaten ausgerüstet sind?",
+        "choices": [
+          {
+            "text": "Ja, gern!",
+            "next": "b"
+          },
+          {
+            "text": "Später",
+            "next": "c"
+          }
+        ]
+      },
+      "b": {
+        "speaker": "Hauptmann Nacht",
+        "text": "Dann komm auf den Übungsplatz!",
+        "next": null,
+        "action": "startStation:4"
+      },
+      "c": {
+        "speaker": "Hauptmann Nacht",
+        "text": "Gut. Komm wieder, wenn du bereit bist.",
+        "next": null
+      }
+    }
+  },
+  "hauptmann_locked": {
+    "start": "a",
+    "nodes": {
+      "a": {
+        "speaker": "Hauptmann Nacht",
+        "text": "Sei gegrüßt, {name}. Ich habe noch keine Aufgabe für dich. Besuche zuerst das Verwaltungshaus.",
+        "next": null
+      }
+    }
+  },
+  "hauptmann_done": {
+    "start": "a",
+    "nodes": {
+      "a": {
+        "speaker": "Hauptmann Nacht",
+        "text": "Du wärst ein guter Bogenschütze, {name}!",
+        "choices": [
+          {
+            "text": "Ich möchte es noch einmal üben.",
+            "next": "b"
+          },
+          {
+            "text": "Auf Wiedersehen!",
+            "next": "c"
+          }
+        ]
+      },
+      "b": {
+        "speaker": "Hauptmann Nacht",
+        "text": "Gern, komm mit!",
+        "next": null,
+        "action": "startStation:4"
+      },
+      "c": {
+        "speaker": "Hauptmann Nacht",
+        "text": "Gute Reise, {name}!",
+        "next": null
+      }
+    }
+  },
+  "priester_start": {
+    "start": "a",
+    "nodes": {
+      "a": {
+        "speaker": "Priester Hapu",
+        "text": "Sei gegrüßt, {name}. Ich bin Priester Hapu. Möchtest du erfahren, wie die Menschen in Ägypten zusammenleben?",
+        "choices": [
+          {
+            "text": "Ja, gern!",
+            "next": "b"
+          },
+          {
+            "text": "Später",
+            "next": "c"
+          }
+        ]
+      },
+      "b": {
+        "speaker": "Priester Hapu",
+        "text": "Komm mit auf den Dorfplatz.",
+        "next": null,
+        "action": "startStation:5"
+      },
+      "c": {
+        "speaker": "Priester Hapu",
+        "text": "Gut. Komm wieder, wenn du bereit bist.",
+        "next": null
+      }
+    }
+  },
+  "priester_locked": {
+    "start": "a",
+    "nodes": {
+      "a": {
+        "speaker": "Priester Hapu",
+        "text": "Sei gegrüßt, {name}. Ich habe noch keine Aufgabe für dich. Besuche zuerst Hauptmann Nacht im Militärlager.",
+        "next": null
+      }
+    }
+  },
+  "priester_done": {
+    "start": "a",
+    "nodes": {
+      "a": {
+        "speaker": "Priester Hapu",
+        "text": "Du kennst jetzt die Ordnung unserer Gesellschaft, {name}.",
+        "choices": [
+          {
+            "text": "Ich möchte es noch einmal üben.",
+            "next": "b"
+          },
+          {
+            "text": "Auf Wiedersehen!",
+            "next": "c"
+          }
+        ]
+      },
+      "b": {
+        "speaker": "Priester Hapu",
+        "text": "Gern, komm mit!",
+        "next": null,
+        "action": "startStation:5"
+      },
+      "c": {
+        "speaker": "Priester Hapu",
+        "text": "Gute Reise, {name}!",
+        "next": null
+      }
+    }
+  },
+  "tia_start": {
+    "start": "a",
+    "nodes": {
+      "a": {
+        "speaker": "Bäuerin Tia",
+        "text": "Hallo, {name}! Ich bin Tia. Auf dem Hof gibt es viel Arbeit. Hilfst du mir?",
+        "choices": [
+          {
+            "text": "Ja, gern!",
+            "next": "b"
+          },
+          {
+            "text": "Später",
+            "next": "c"
+          }
+        ]
+      },
+      "b": {
+        "speaker": "Bäuerin Tia",
+        "text": "Wunderbar, komm mit aufs Feld!",
+        "next": null,
+        "action": "startStation:6"
+      },
+      "c": {
+        "speaker": "Bäuerin Tia",
+        "text": "Gut. Komm wieder, wenn du bereit bist.",
+        "next": null
+      }
+    }
+  },
+  "tia_locked": {
+    "start": "a",
+    "nodes": {
+      "a": {
+        "speaker": "Bäuerin Tia",
+        "text": "Sei gegrüßt, {name}. Ich habe noch keine Aufgabe für dich. Der Priester auf dem Dorfplatz hat zuerst eine Aufgabe für dich.",
+        "next": null
+      }
+    }
+  },
+  "tia_done": {
+    "start": "a",
+    "nodes": {
+      "a": {
+        "speaker": "Bäuerin Tia",
+        "text": "Unsere Felder sind grün – danke, {name}!",
+        "choices": [
+          {
+            "text": "Ich möchte es noch einmal üben.",
+            "next": "b"
+          },
+          {
+            "text": "Auf Wiedersehen!",
+            "next": "c"
+          }
+        ]
+      },
+      "b": {
+        "speaker": "Bäuerin Tia",
+        "text": "Gern, komm mit!",
+        "next": null,
+        "action": "startStation:6"
+      },
+      "c": {
+        "speaker": "Bäuerin Tia",
+        "text": "Gute Reise, {name}!",
+        "next": null
+      }
+    }
+  },
+  "pepi_start": {
+    "start": "a",
+    "nodes": {
+      "a": {
+        "speaker": "Fischer Pepi",
+        "text": "Ahoi, {name}! Ich bin Pepi, Fischer am Nil. Kommst du mit zum Fischen?",
+        "choices": [
+          {
+            "text": "Ja, gern!",
+            "next": "b"
+          },
+          {
+            "text": "Später",
+            "next": "c"
+          }
+        ]
+      },
+      "b": {
+        "speaker": "Fischer Pepi",
+        "text": "Dann steig ins Boot!",
+        "next": null,
+        "action": "startStation:7"
+      },
+      "c": {
+        "speaker": "Fischer Pepi",
+        "text": "Gut. Komm wieder, wenn du bereit bist.",
+        "next": null
+      }
+    }
+  },
+  "pepi_locked": {
+    "start": "a",
+    "nodes": {
+      "a": {
+        "speaker": "Fischer Pepi",
+        "text": "Sei gegrüßt, {name}. Ich habe noch keine Aufgabe für dich. Hilf zuerst Bäuerin Tia auf dem Bauernhof.",
+        "next": null
+      }
+    }
+  },
+  "pepi_done": {
+    "start": "a",
+    "nodes": {
+      "a": {
+        "speaker": "Fischer Pepi",
+        "text": "Das war ein guter Fang, {name}!",
+        "choices": [
+          {
+            "text": "Ich möchte es noch einmal üben.",
+            "next": "b"
+          },
+          {
+            "text": "Auf Wiedersehen!",
+            "next": "c"
+          }
+        ]
+      },
+      "b": {
+        "speaker": "Fischer Pepi",
+        "text": "Gern, komm mit!",
+        "next": null,
+        "action": "startStation:7"
+      },
+      "c": {
+        "speaker": "Fischer Pepi",
+        "text": "Gute Reise, {name}!",
+        "next": null
+      }
+    }
+  },
+  "henut_start": {
+    "start": "a",
+    "nodes": {
+      "a": {
+        "speaker": "Weinbäuerin Henut",
+        "text": "Willkommen, {name}! Ich bin Henut. Willst du sehen, wie Wein entsteht – und welche Tiere im Sumpf leben?",
+        "choices": [
+          {
+            "text": "Ja, gern!",
+            "next": "b"
+          },
+          {
+            "text": "Später",
+            "next": "c"
+          }
+        ]
+      },
+      "b": {
+        "speaker": "Weinbäuerin Henut",
+        "text": "Komm in den Weingarten!",
+        "next": null,
+        "action": "startStation:8"
+      },
+      "c": {
+        "speaker": "Weinbäuerin Henut",
+        "text": "Gut. Komm wieder, wenn du bereit bist.",
+        "next": null
+      }
+    }
+  },
+  "henut_locked": {
+    "start": "a",
+    "nodes": {
+      "a": {
+        "speaker": "Weinbäuerin Henut",
+        "text": "Sei gegrüßt, {name}. Ich habe noch keine Aufgabe für dich. Geh zuerst zu Fischer Pepi am Hafen.",
+        "next": null
+      }
+    }
+  },
+  "henut_done": {
+    "start": "a",
+    "nodes": {
+      "a": {
+        "speaker": "Weinbäuerin Henut",
+        "text": "Danke für deine Hilfe im Weingarten, {name}!",
+        "choices": [
+          {
+            "text": "Ich möchte es noch einmal üben.",
+            "next": "b"
+          },
+          {
+            "text": "Auf Wiedersehen!",
+            "next": "c"
+          }
+        ]
+      },
+      "b": {
+        "speaker": "Weinbäuerin Henut",
+        "text": "Gern, komm mit!",
+        "next": null,
+        "action": "startStation:8"
+      },
+      "c": {
+        "speaker": "Weinbäuerin Henut",
+        "text": "Gute Reise, {name}!",
+        "next": null
+      }
+    }
+  },
+  "meret_start": {
+    "start": "a",
+    "nodes": {
+      "a": {
+        "speaker": "Händlerin Meret",
+        "text": "Willkommen auf dem Markt, {name}! Ich bin Meret. Willst du lernen, wie man ohne Münzen handelt – und was der Schreiber an Steuern verlangt?",
+        "choices": [
+          {
+            "text": "Ja, gern!",
+            "next": "b"
+          },
+          {
+            "text": "Später",
+            "next": "c"
+          }
+        ]
+      },
+      "b": {
+        "speaker": "Händlerin Meret",
+        "text": "Komm an meinen Stand!",
+        "next": null,
+        "action": "startStation:9"
+      },
+      "c": {
+        "speaker": "Händlerin Meret",
+        "text": "Gut. Komm wieder, wenn du bereit bist.",
+        "next": null
+      }
+    }
+  },
+  "meret_locked": {
+    "start": "a",
+    "nodes": {
+      "a": {
+        "speaker": "Händlerin Meret",
+        "text": "Sei gegrüßt, {name}. Ich habe noch keine Aufgabe für dich. Geh zuerst zu Weinbäuerin Henut bei den Sümpfen im Osten.",
+        "next": null
+      }
+    }
+  },
+  "meret_done": {
+    "start": "a",
+    "nodes": {
+      "a": {
+        "speaker": "Händlerin Meret",
+        "text": "Danke für deine Hilfe auf dem Markt, {name}!",
+        "choices": [
+          {
+            "text": "Ich möchte es noch einmal üben.",
+            "next": "b"
+          },
+          {
+            "text": "Auf Wiedersehen!",
+            "next": "c"
+          }
+        ]
+      },
+      "b": {
+        "speaker": "Händlerin Meret",
+        "text": "Gern, komm mit!",
+        "next": null,
+        "action": "startStation:9"
+      },
+      "c": {
+        "speaker": "Händlerin Meret",
+        "text": "Gute Geschäfte, {name}!",
+        "next": null
+      }
+    }
+  },
+  "nefret_start": {
+    "start": "a",
+    "nodes": {
+      "a": {
+        "speaker": "Mutter Nefret",
+        "text": "Sei gegrüßt, {name}! Ich bin Nefret. Möchtest du einen Tag mit unserer Familie verbringen?",
+        "choices": [
+          {
+            "text": "Ja, gern!",
+            "next": "b"
+          },
+          {
+            "text": "Später",
+            "next": "c"
+          }
+        ]
+      },
+      "b": {
+        "speaker": "Mutter Nefret",
+        "text": "Komm herein in unseren Hof!",
+        "next": null,
+        "action": "startStation:10"
+      },
+      "c": {
+        "speaker": "Mutter Nefret",
+        "text": "Gut. Komm wieder, wenn du bereit bist.",
+        "next": null
+      }
+    }
+  },
+  "nefret_locked": {
+    "start": "a",
+    "nodes": {
+      "a": {
+        "speaker": "Mutter Nefret",
+        "text": "Sei gegrüßt, {name}. Ich habe noch keine Aufgabe für dich. Geh zuerst zu Händlerin Meret auf dem Marktplatz.",
+        "next": null
+      }
+    }
+  },
+  "nefret_done": {
+    "start": "a",
+    "nodes": {
+      "a": {
+        "speaker": "Mutter Nefret",
+        "text": "Schön, dass du uns besuchst, {name}!",
+        "choices": [
+          {
+            "text": "Ich möchte es noch einmal üben.",
+            "next": "b"
+          },
+          {
+            "text": "Auf Wiedersehen!",
+            "next": "c"
+          }
+        ]
+      },
+      "b": {
+        "speaker": "Mutter Nefret",
+        "text": "Gern, komm mit!",
+        "next": null,
+        "action": "startStation:10"
+      },
+      "c": {
+        "speaker": "Mutter Nefret",
+        "text": "Pass gut auf dich auf, {name}!",
+        "next": null
+      }
+    }
+  },
+  "bata_start": {
+    "start": "a",
+    "nodes": {
+      "a": {
+        "speaker": "Bata",
+        "text": "Hallo {name}! Ich bin Bata. Spielst du mit mir Senet?",
+        "choices": [
+          {
+            "text": "Ja, gern!",
+            "next": "b"
+          },
+          {
+            "text": "Später",
+            "next": "c"
+          }
+        ]
+      },
+      "b": {
+        "speaker": "Bata",
+        "text": "Juhu! Komm mit zum Spielbrett!",
+        "next": null,
+        "action": "startStation:11"
+      },
+      "c": {
+        "speaker": "Bata",
+        "text": "Gut. Komm wieder, wenn du bereit bist.",
+        "next": null
+      }
+    }
+  },
+  "bata_locked": {
+    "start": "a",
+    "nodes": {
+      "a": {
+        "speaker": "Bata",
+        "text": "Sei gegrüßt, {name}. Ich habe noch keine Aufgabe für dich. Geh zuerst zu Mutter Nefret im Wohnviertel.",
+        "next": null
+      }
+    }
+  },
+  "bata_done": {
+    "start": "a",
+    "nodes": {
+      "a": {
+        "speaker": "Bata",
+        "text": "Hey {name}! Das war ein tolles Spiel!",
+        "choices": [
+          {
+            "text": "Ich möchte es noch einmal üben.",
+            "next": "b"
+          },
+          {
+            "text": "Auf Wiedersehen!",
+            "next": "c"
+          }
+        ]
+      },
+      "b": {
+        "speaker": "Bata",
+        "text": "Gern, komm mit!",
+        "next": null,
+        "action": "startStation:11"
+      },
+      "c": {
+        "speaker": "Bata",
+        "text": "Bis bald, {name}!",
+        "next": null
+      }
+    }
+  },
+  "seneb_start": {
+    "start": "a",
+    "nodes": {
+      "a": {
+        "speaker": "Baumeister Seneb",
+        "text": "Sei gegrüßt, {name}! Ich bin Seneb, Baumeister des Pharaos. Willst du mir bei den Pyramiden helfen?",
+        "choices": [
+          {
+            "text": "Ja, gern!",
+            "next": "b"
+          },
+          {
+            "text": "Später",
+            "next": "c"
+          }
+        ]
+      },
+      "b": {
+        "speaker": "Baumeister Seneb",
+        "text": "Dann komm mit zur Baustelle!",
+        "next": null,
+        "action": "startStation:12"
+      },
+      "c": {
+        "speaker": "Baumeister Seneb",
+        "text": "Gut. Komm wieder, wenn du bereit bist.",
+        "next": null
+      }
+    }
+  },
+  "seneb_locked": {
+    "start": "a",
+    "nodes": {
+      "a": {
+        "speaker": "Baumeister Seneb",
+        "text": "Sei gegrüßt, {name}. Ich habe noch keine Aufgabe für dich. Geh zuerst zu Bata auf dem Spielplatz.",
+        "next": null
+      }
+    }
+  },
+  "seneb_done": {
+    "start": "a",
+    "nodes": {
+      "a": {
+        "speaker": "Baumeister Seneb",
+        "text": "Danke für deine Hilfe auf der Baustelle, {name}!",
+        "choices": [
+          {
+            "text": "Ich möchte es noch einmal üben.",
+            "next": "b"
+          },
+          {
+            "text": "Auf Wiedersehen!",
+            "next": "c"
+          }
+        ]
+      },
+      "b": {
+        "speaker": "Baumeister Seneb",
+        "text": "Gern, komm mit!",
+        "next": null,
+        "action": "startStation:12"
+      },
+      "c": {
+        "speaker": "Baumeister Seneb",
+        "text": "Möge Re dich begleiten, {name}!",
+        "next": null
+      }
+    }
+  },
+  "kenna_start": {
+    "start": "a",
+    "nodes": {
+      "a": {
+        "speaker": "Tempelschreiber Kenna",
+        "text": "Sei gegrüßt, {name}! Ich bin Kenna, Schreiber dieses Tempels. Möchtest du lernen, Hieroglyphen zu lesen?",
+        "choices": [
+          {
+            "text": "Ja, gern!",
+            "next": "b"
+          },
+          {
+            "text": "Später",
+            "next": "c"
+          }
+        ]
+      },
+      "b": {
+        "speaker": "Tempelschreiber Kenna",
+        "text": "Dann tritt ein in den Schrifttempel!",
+        "next": null,
+        "action": "startStation:13"
+      },
+      "c": {
+        "speaker": "Tempelschreiber Kenna",
+        "text": "Gut. Komm wieder, wenn du bereit bist.",
+        "next": null
+      }
+    }
+  },
+  "kenna_locked": {
+    "start": "a",
+    "nodes": {
+      "a": {
+        "speaker": "Tempelschreiber Kenna",
+        "text": "Sei gegrüßt, {name}. Ich habe noch keine Aufgabe für dich. Geh zuerst zu Baumeister Seneb bei den Pyramiden.",
+        "next": null
+      }
+    }
+  },
+  "kenna_done": {
+    "start": "a",
+    "nodes": {
+      "a": {
+        "speaker": "Tempelschreiber Kenna",
+        "text": "Du liest Hieroglyphen schon sehr gut, {name}!",
+        "choices": [
+          {
+            "text": "Ich möchte es noch einmal üben.",
+            "next": "b"
+          },
+          {
+            "text": "Auf Wiedersehen!",
+            "next": "c"
+          }
+        ]
+      },
+      "b": {
+        "speaker": "Tempelschreiber Kenna",
+        "text": "Gern, komm mit!",
+        "next": null,
+        "action": "startStation:13"
+      },
+      "c": {
+        "speaker": "Tempelschreiber Kenna",
+        "text": "Möge Thot dich begleiten, {name}!",
+        "next": null
+      }
+    }
+  },
+  "bak_start": {
+    "start": "a",
+    "nodes": {
+      "a": {
+        "speaker": "Schulmeister Bak",
+        "text": "Ah, ein neuer Schüler! Ich bin Bak, der Schulmeister. Bist du bereit für den Unterricht?",
+        "choices": [
+          {
+            "text": "Ja, gern!",
+            "next": "b"
+          },
+          {
+            "text": "Später",
+            "next": "c"
+          }
+        ]
+      },
+      "b": {
+        "speaker": "Schulmeister Bak",
+        "text": "Gut. Setz dich auf die Matte!",
+        "next": null,
+        "action": "startStation:14"
+      },
+      "c": {
+        "speaker": "Schulmeister Bak",
+        "text": "Gut. Komm wieder, wenn du bereit bist.",
+        "next": null
+      }
+    }
+  },
+  "bak_locked": {
+    "start": "a",
+    "nodes": {
+      "a": {
+        "speaker": "Schulmeister Bak",
+        "text": "Sei gegrüßt, {name}. Ich habe noch keine Aufgabe für dich. Geh zuerst zu Tempelschreiber Kenna im Schrifttempel.",
+        "next": null
+      }
+    }
+  },
+  "bak_done": {
+    "start": "a",
+    "nodes": {
+      "a": {
+        "speaker": "Schulmeister Bak",
+        "text": "Mein bester Schüler, {name}!",
+        "choices": [
+          {
+            "text": "Ich möchte es noch einmal üben.",
+            "next": "b"
+          },
+          {
+            "text": "Auf Wiedersehen!",
+            "next": "c"
+          }
+        ]
+      },
+      "b": {
+        "speaker": "Schulmeister Bak",
+        "text": "Gern, komm mit!",
+        "next": null,
+        "action": "startStation:14"
+      },
+      "c": {
+        "speaker": "Schulmeister Bak",
+        "text": "Vergiss das Üben nicht, {name}!",
+        "next": null
+      }
+    }
+  },
+  "senu_start": {
+    "start": "a",
+    "nodes": {
+      "a": {
+        "speaker": "Sternkundiger Senu",
+        "text": "Sei gegrüßt, {name}! Ich bin Senu. Willst du sehen, wie wir rechnen, die Zeit messen und die Sterne beobachten?",
+        "choices": [
+          {
+            "text": "Ja, gern!",
+            "next": "b"
+          },
+          {
+            "text": "Später",
+            "next": "c"
+          }
+        ]
+      },
+      "b": {
+        "speaker": "Sternkundiger Senu",
+        "text": "Komm in den Hof der Gelehrten!",
+        "next": null,
+        "action": "startStation:15"
+      },
+      "c": {
+        "speaker": "Sternkundiger Senu",
+        "text": "Gut. Komm wieder, wenn du bereit bist.",
+        "next": null
+      }
+    }
+  },
+  "senu_locked": {
+    "start": "a",
+    "nodes": {
+      "a": {
+        "speaker": "Sternkundiger Senu",
+        "text": "Sei gegrüßt, {name}. Ich habe noch keine Aufgabe für dich. Geh zuerst zu Schulmeister Bak in der Schreiberschule.",
+        "next": null
+      }
+    }
+  },
+  "senu_done": {
+    "start": "a",
+    "nodes": {
+      "a": {
+        "speaker": "Sternkundiger Senu",
+        "text": "Schön, dich wiederzusehen, {name}!",
+        "choices": [
+          {
+            "text": "Ich möchte es noch einmal üben.",
+            "next": "b"
+          },
+          {
+            "text": "Auf Wiedersehen!",
+            "next": "c"
+          }
+        ]
+      },
+      "b": {
+        "speaker": "Sternkundiger Senu",
+        "text": "Gern, komm mit!",
+        "next": null,
+        "action": "startStation:15"
+      },
+      "c": {
+        "speaker": "Sternkundiger Senu",
+        "text": "Gute Reise unter den Sternen, {name}!",
+        "next": null
+      }
+    }
+  },
+  "sabu_start": {
+    "start": "a",
+    "nodes": {
+      "a": {
+        "speaker": "Heiler Sabu",
+        "text": "Komm herein, {name}! Ich bin Sabu, Arzt und Priester. Hilfst du mir bei den Kranken?",
+        "choices": [
+          {
+            "text": "Ja, gern!",
+            "next": "b"
+          },
+          {
+            "text": "Später",
+            "next": "c"
+          }
+        ]
+      },
+      "b": {
+        "speaker": "Heiler Sabu",
+        "text": "Danke! Komm mit in den Behandlungsraum.",
+        "next": null,
+        "action": "startStation:16"
+      },
+      "c": {
+        "speaker": "Heiler Sabu",
+        "text": "Gut. Komm wieder, wenn du bereit bist.",
+        "next": null
+      }
+    }
+  },
+  "sabu_locked": {
+    "start": "a",
+    "nodes": {
+      "a": {
+        "speaker": "Heiler Sabu",
+        "text": "Sei gegrüßt, {name}. Ich habe noch keine Aufgabe für dich. Geh zuerst zu Sternkundiger Senu im Haus der Gelehrten.",
+        "next": null
+      }
+    }
+  },
+  "sabu_done": {
+    "start": "a",
+    "nodes": {
+      "a": {
+        "speaker": "Heiler Sabu",
+        "text": "Danke für deine Hilfe, {name}! Bleib gesund.",
+        "choices": [
+          {
+            "text": "Ich möchte es noch einmal üben.",
+            "next": "b"
+          },
+          {
+            "text": "Auf Wiedersehen!",
+            "next": "c"
+          }
+        ]
+      },
+      "b": {
+        "speaker": "Heiler Sabu",
+        "text": "Gern, komm mit!",
+        "next": null,
+        "action": "startStation:16"
+      },
+      "c": {
+        "speaker": "Heiler Sabu",
+        "text": "Möge dein Amulett dich schützen, {name}!",
+        "next": null
+      }
+    }
+  },
+  "pyramide_tor_zu": {
+    "start": "a",
+    "nodes": {
+      "a": {
+        "speaker": "Steintor",
+        "text": "Ein schweres Steintor am Fuß der großen Pyramide. Darauf steht in Hieroglyphen: „Nur wer alle 16 Wissensfragmente besitzt, darf eintreten.“",
+        "next": "b"
+      },
+      "b": {
+        "speaker": "Steintor",
+        "text": "Löse zuerst alle 16 Stationen. Im Aufgabenbuch siehst du, welche Fragmente dir noch fehlen.",
+        "next": null
+      }
+    }
+  },
+  "pyramide_tor_offen": {
+    "start": "a",
+    "nodes": {
+      "a": {
+        "speaker": "Steintor",
+        "text": "Deine 16 Wissensfragmente beginnen zu leuchten … Mit einem Knirschen öffnet sich das Steintor!",
+        "choices": [
+          {
+            "text": "Eintreten",
+            "next": "b"
+          },
+          {
+            "text": "Später",
+            "next": "c"
+          }
+        ]
+      },
+      "b": {
+        "speaker": "Steintor",
+        "text": "Du betrittst die große Pyramide …",
+        "next": null,
+        "action": "startFinale"
+      },
+      "c": {
+        "speaker": "Steintor",
+        "text": "Das Tor bleibt offen. Komm wieder, wenn du bereit bist.",
+        "next": null
+      }
+    }
+  },
+  "pyramide_tor_danach": {
+    "start": "a",
+    "nodes": {
+      "a": {
+        "speaker": "Steintor",
+        "text": "Hier hast du die verschwundene Schriftrolle gefunden. Imi schläft wieder tief und fest.",
+        "choices": [
+          {
+            "text": "Noch einmal ins Labyrinth",
+            "next": "b"
+          },
+          {
+            "text": "Meine Urkunde ansehen",
+            "next": "d"
+          },
+          {
+            "text": "Weitergehen",
+            "next": "c"
+          }
+        ]
+      },
+      "b": {
+        "speaker": "Steintor",
+        "text": "Leise, damit Imi nicht aufwacht …",
+        "next": null,
+        "action": "startFinale"
+      },
+      "d": {
+        "speaker": "Steintor",
+        "text": "Hier ist deine Urkunde.",
+        "next": null,
+        "action": "showCertificate"
+      },
+      "c": {
+        "speaker": "Steintor",
+        "text": "Gute Reise!",
+        "next": null
+      }
+    }
+  },
+  "schreiber_finale": {
+    "start": "a",
+    "nodes": {
+      "a": {
+        "speaker": "Nebi",
+        "text": "{name}! Dank dir ist die Schriftrolle wieder da. Das ganze Wissen über unser Land ist gerettet.",
+        "next": "b"
+      },
+      "b": {
+        "speaker": "Nebi",
+        "text": "Du kannst jederzeit Stationen wiederholen, Tiere entdecken oder dir an der Pyramide deine Urkunde ansehen. Danke für alles!",
+        "next": null
+      }
+    }
+  },
+  "pyramide_tor_erkunden": {
+    "start": "a",
+    "nodes": {
+      "a": {
+        "speaker": "Steintor",
+        "text": "Im Erkundungsmodus steht dir das Steintor offen. Eine Urkunde gibt es hier nicht – die bekommst du nur im Abenteuer-Modus.",
+        "choices": [
+          {
+            "text": "Eintreten",
+            "next": "b"
+          },
+          {
+            "text": "Später",
+            "next": "c"
+          }
+        ]
+      },
+      "b": {
+        "speaker": "Steintor",
+        "text": "Du betrittst die große Pyramide …",
+        "next": null,
+        "action": "startFinale"
+      },
+      "c": {
+        "speaker": "Steintor",
+        "text": "Das Tor bleibt offen. Komm wieder, wenn du bereit bist.",
+        "next": null
+      }
+    }
+  }
+}

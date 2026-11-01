@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 300" width="170" height="300">
+<!-- Baumeister Seneb – vorläufige NPC-Grafik: langer Schurz, Kopftuch, Messstab und Bauplan -->
+<defs><linearGradient id="skin" x1="0" x2="1"><stop offset="0" stop-color="#a8673a"/><stop offset=".55" stop-color="#bd7a48"/><stop offset="1" stop-color="#8e542c"/></linearGradient>
+<linearGradient id="linen" x1="0" x2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset=".7" stop-color="#efe3c8"/><stop offset="1" stop-color="#d6c39c"/></linearGradient></defs>
+<g stroke="#3d2412" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+<path d="M62,236 L58,282 L72,282 L76,236 Z" fill="url(#skin)"/>
+<path d="M94,236 L96,282 L110,282 L106,236 Z" fill="url(#skin)"/>
+<path d="M48,292 Q48,281 60,281 L76,281 Q80,292 74,294 L52,294 Q48,294 48,292 Z" fill="#6b3f1d"/>
+<path d="M94,281 L112,281 Q122,283 120,291 Q118,295 112,295 L94,294 Q90,288 94,281 Z" fill="#6b3f1d"/>
+<path d="M58,100 L112,100 L114,160 L56,160 Z" fill="url(#skin)"/>
+<path d="M50,150 L120,150 L132,244 Q85,252 38,244 Z" fill="url(#linen)"/>
+<path d="M50,150 L120,150 L120,162 L50,162 Z" fill="#2f6aa6"/>
+<path d="M60,100 Q85,124 110,100 L110,110 Q85,134 60,110 Z" fill="#e0b043"/>
+<!-- Messstab -->
+<path d="M30,60 L30,286" stroke="#7a4a24" stroke-width="6"/>
+<path d="M58,104 Q40,120 36,140 L46,146 L60,126 Z" fill="url(#skin)"/>
+<circle cx="36" cy="140" r="8" fill="url(#skin)"/>
+<!-- Papyrusrolle -->
+<path d="M112,104 Q132,120 128,146 L116,146 L112,128 Z" fill="url(#skin)"/>
+<rect x="110" y="140" width="40" height="22" rx="8" fill="#f2e2b6"/>
+<circle cx="122" cy="152" r="8" fill="url(#skin)"/>
+<path d="M76,78 L76,98 L94,98 L94,78 Z" fill="url(#skin)"/>
+<path d="M58,48 Q58,18 85,16 Q112,18 112,48 Q112,74 85,82 Q58,74 58,48 Z" fill="url(#skin)"/>
+<path d="M54,46 Q52,12 85,10 Q118,12 116,46 L122,92 Q114,96 108,90 L106,46 Q96,30 85,30 Q74,30 64,46 L62,90 Q56,96 48,92 Z" fill="#f2e8d0"/>
+<path d="M56,34 Q85,22 114,34" fill="none" stroke="#2f6aa6" stroke-width="6"/>
+</g>
+<g stroke="#3d2412" stroke-linecap="round" fill="none"><path d="M71,46 q6,-3 12,-1 M89,45 q6,-2 12,1" stroke-width="2.6"/><path d="M85,54 q-2,6 1,8" stroke-width="2"/><path d="M78,67 q7,5 14,0" stroke-width="2.4"/></g><g fill="#1b120b"><ellipse cx="76" cy="53" rx="3.2" ry="4"/><ellipse cx="95" cy="53" rx="3.2" ry="4"/></g><g fill="#fff"><circle cx="77" cy="51.6" r="1.1"/><circle cx="96" cy="51.6" r="1.1"/></g>
+</svg>

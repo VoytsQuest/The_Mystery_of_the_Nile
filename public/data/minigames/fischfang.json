@@ -1,0 +1,113 @@
+{
+  "_hinweis": "Station 7 „Fischfang“. Fachgrundlage: Buchvorlage S. 43. Fischer Pepi ist eine erfundene Figur.",
+  "npcName": "Fischer Pepi",
+  "npcTexture": "npc-fischer-gross",
+  "npcScale": 0.86,
+  "intro": [
+    {
+      "speaker": "Fischer Pepi",
+      "text": "Ahoi, {name}! Ich bin Pepi, Fischer am Nil."
+    },
+    {
+      "speaker": "Fischer Pepi",
+      "text": "Im Nil und in den Sümpfen des Deltas gibt es viele Fische. Fisch ist für die Menschen auf dem Land sehr wichtig – er ersetzt das teure Fleisch."
+    },
+    {
+      "speaker": "Fischer Pepi",
+      "text": "Aber Vorsicht: Unsere Boote aus Papyrus sind sehr wackelig. Ein Nilpferd oder Krokodil kann uns zum Kentern bringen!"
+    },
+    {
+      "speaker": "Fischer Pepi",
+      "text": "Steig in mein Boot. Wir fangen zusammen acht Fische."
+    }
+  ],
+  "boat": {
+    "title": "Minispiel: Fischen im Nil",
+    "step": "Teil 1 von 3",
+    "text": "Steuere das Boot mit den Pfeiltasten – oder tippe auf das Wasser. Wirf das Netz aus (Leertaste oder Knopf), wenn Fische in der Nähe sind. Weiche Nilpferden und Krokodilen aus!",
+    "goal": 8,
+    "done": "Ein guter Fang! Fischen war gefährlich – deshalb mussten die Fischer immer auf der Hut sein."
+  },
+  "tools": {
+    "title": "Wie fängt man Fische?",
+    "step": "Teil 2 von 3",
+    "text": "Die Ägypter kannten verschiedene Fangmethoden. Tippe links ein Werkzeug an und dann rechts, wofür man es benutzte.",
+    "left": [
+      {
+        "key": "ic-netz",
+        "label": "Netz"
+      },
+      {
+        "key": "ic-harpune",
+        "label": "Harpune"
+      },
+      {
+        "key": "ic-angel",
+        "label": "Angel"
+      },
+      {
+        "key": "ic-reuse",
+        "label": "Reuse"
+      }
+    ],
+    "right": [
+      "zwischen zwei Booten im Fluss",
+      "Barsche in den Sümpfen",
+      "Hechte – Leine mit Haken",
+      "Korb, in den Fische schwimmen"
+    ],
+    "shuffle": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "hints": [
+      "Das große Netz aus Papyrus wird zwischen zwei Booten gespannt.",
+      "Mit dem Speer stach man in den niedrigen Sümpfen nach Barschen.",
+      "Eine Leine mit einem Haken – damit fing man Hechte.",
+      "Ein geflochtener Korb, aus dem die Fische nicht mehr herausfinden."
+    ],
+    "done": "Richtig! Ab dem Mittleren Reich verwendeten die Fischer auch Angeln mit Stock und Leine – und sie fischten mit Keschern und Reusen."
+  },
+  "keep": {
+    "title": "Wie wird Fisch haltbar?",
+    "step": "Teil 3 von 3",
+    "text": "Fisch verdirbt schnell. Bringe die Schritte in die richtige Reihenfolge.",
+    "items": [
+      {
+        "text": "Fisch fangen",
+        "hint": "Am Anfang steht der Fang."
+      },
+      {
+        "text": "Mit einem Holzhammer erschlagen",
+        "hint": "Sobald der Fisch aus dem Wasser kommt, wird er getötet."
+      },
+      {
+        "text": "Den Fisch ausnehmen",
+        "hint": "Danach wird er ausgenommen."
+      },
+      {
+        "text": "Räuchern oder in der Sonne trocknen",
+        "hint": "Zum Schluss macht man ihn haltbar."
+      }
+    ],
+    "shuffle": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "done": "Genau! Geräuchert oder getrocknet hielt der Fisch lange und konnte gelagert werden."
+  },
+  "outro": [
+    {
+      "speaker": "Fischer Pepi",
+      "text": "Du bist ein geborener Fischer, {name}!"
+    },
+    {
+      "speaker": "Fischer Pepi",
+      "text": "Mein Tipp: Besuche die Sümpfe und den Weinberg im Osten. Dort jagen die Menschen Vögel – und sie machen Wein."
+    }
+  ]
+}

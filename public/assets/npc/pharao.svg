@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 300" width="170" height="300">
+<!-- Pharao – vorläufige NPC-Grafik: Nemes-Kopftuch mit Uräus, Krummstab und Geißel, Schurz mit Stierschwanz -->
+<defs>
+<linearGradient id="skin" x1="0" x2="1"><stop offset="0" stop-color="#b8743f"/><stop offset=".55" stop-color="#c98652"/><stop offset="1" stop-color="#9c5f31"/></linearGradient>
+<linearGradient id="linen" x1="0" x2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset=".7" stop-color="#f1e6cd"/><stop offset="1" stop-color="#d9c9a4"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbe08a"/><stop offset="1" stop-color="#c8901f"/></linearGradient>
+</defs>
+<g stroke="#3d2412" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+<path d="M64,228 L60,282 L74,282 L78,228 Z" fill="url(#skin)"/>
+<path d="M92,228 L96,282 L110,282 L106,228 Z" fill="url(#skin)"/>
+<path d="M50,292 Q50,281 62,281 L78,281 Q82,292 76,294 L54,294 Q50,294 50,292 Z" fill="url(#gold)"/>
+<path d="M94,281 L112,281 Q122,283 120,291 Q118,295 112,295 L94,294 Q90,288 94,281 Z" fill="url(#gold)"/>
+<!-- Schurz mit Mittelteil -->
+<path d="M52,150 L118,150 L128,232 Q85,240 42,232 Z" fill="url(#linen)"/>
+<path d="M72,158 L68,230 M98,158 L104,230" fill="none" stroke="#cbb68c" stroke-width="2"/>
+<path d="M74,166 L96,166 L100,226 L70,226 Z" fill="#2f6aa6"/>
+<path d="M74,184 L96,184 M73,202 L98,202" stroke="#e0b043" stroke-width="4"/>
+<path d="M50,146 L120,146 L121,162 L49,162 Z" fill="url(#gold)"/>
+<!-- Oberkörper -->
+<path d="M52,100 Q86,90 118,100 L120,150 L50,150 Z" fill="url(#skin)"/>
+<!-- Breiter Halskragen -->
+<path d="M54,98 Q85,138 116,98 Q106,90 85,90 Q64,90 54,98 Z" fill="#2f6aa6"/>
+<path d="M58,100 Q85,128 112,100" fill="none" stroke="#e0b043" stroke-width="5"/>
+<path d="M64,106 Q85,122 106,106" fill="none" stroke="#b0302a" stroke-width="3"/>
+<!-- Arme gekreuzt mit Krummstab und Geißel -->
+<path d="M52,104 Q38,120 46,140 L82,132 L80,120 L58,122 Z" fill="url(#skin)"/>
+<path d="M118,104 Q132,120 124,140 L88,132 L90,120 L112,122 Z" fill="url(#skin)"/>
+<path d="M60,74 L104,150" stroke="#1d2f4f" stroke-width="7"/>
+<path d="M60,74 L104,150" stroke="#e0b043" stroke-width="3" stroke-dasharray="6 6"/>
+<path d="M60,74 Q48,58 62,52 Q72,50 70,62" fill="none" stroke="#1d2f4f" stroke-width="7"/>
+<path d="M112,70 L68,150" stroke="#1d2f4f" stroke-width="6"/>
+<path d="M112,70 L124,96 M112,70 L130,88 M112,70 L134,80" stroke="#e0b043" stroke-width="5"/>
+<circle cx="80" cy="128" r="8" fill="url(#skin)"/><circle cx="92" cy="128" r="8" fill="url(#skin)"/>
+<!-- Gesicht & Nemes -->
+<path d="M76,80 L76,96 L94,96 L94,80 Z" fill="url(#skin)"/>
+<path d="M50,50 Q48,10 85,8 Q122,10 120,50 L128,104 L110,100 L108,58 L62,58 L60,100 L42,104 Z" fill="url(#gold)"/>
+<path d="M56,40 L114,40 M54,54 L116,54 M50,70 L60,70 M110,70 L120,70 M48,86 L60,86 M110,86 L122,86" stroke="#1d2f4f" stroke-width="5"/>
+<path d="M62,46 Q62,24 85,22 Q108,24 108,46 Q108,76 85,84 Q62,76 62,46 Z" fill="url(#skin)"/>
+<path d="M78,84 L92,84 L88,100 L82,100 Z" fill="#3d2412"/>
+<path d="M85,8 Q78,0 85,-2 Q92,0 85,8 Z M85,8 L85,20" fill="#e0b043"/>
+</g>
+<g stroke="#3d2412" stroke-linecap="round" fill="none">
+<path d="M70,44 q7,-4 13,-1 M89,43 q7,-3 13,1" stroke-width="3"/>
+<path d="M85,50 q-3,8 1,11" stroke-width="2"/>
+<path d="M78,68 q7,4 14,0" stroke-width="2.4"/>
+</g>
+<g fill="#1b120b"><ellipse cx="76" cy="51" rx="3.2" ry="4"/><ellipse cx="95" cy="51" rx="3.2" ry="4"/></g>
+<g fill="#fff"><circle cx="77" cy="49.6" r="1.1"/><circle cx="96" cy="49.6" r="1.1"/></g>
+<path d="M66,51 h-6 M104,51 h8" stroke="#1b120b" stroke-width="2.5"/>
+</svg>

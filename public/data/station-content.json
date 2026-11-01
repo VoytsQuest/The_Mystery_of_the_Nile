@@ -1,0 +1,1154 @@
+{
+  "_hinweis": "Ablauf der Stationen. Schritte: dialogue (Dialog-ID), minigame (Minispiel-ID), quiz (Fragen), reward (Belohnung). Fachinhalte von Station 1 nach Buchvorlage S. 8–9 und 40–41.",
+  "1": {
+    "steps": [
+      {
+        "type": "minigame",
+        "id": "nilflut"
+      },
+      {
+        "type": "quiz",
+        "title": "Wissensprüfung: Ägypten, ein Geschenk des Nils",
+        "questions": [
+          {
+            "q": "In welche Richtung fließt der Nil?",
+            "options": [
+              "Von Süden nach Norden ins Mittelmeer",
+              "Von Norden nach Süden in die Wüste",
+              "Von Westen nach Osten ins Rote Meer"
+            ],
+            "correct": 0,
+            "hint": "Schau auf die Karte: Norden ist oben – und wo liegt das Meer?",
+            "explain": "Der Nil fließt von Süden nach Norden. Im Norden teilt er sich ins Delta und mündet ins Mittelmeer."
+          },
+          {
+            "q": "Warum nannten die Ägypter ihr fruchtbares Land „Kemet“ – das schwarze Land?",
+            "options": [
+              "Weil dort schwarze Steine liegen",
+              "Wegen des dunklen Nilschlamms",
+              "Weil es dort nachts sehr dunkel ist"
+            ],
+            "correct": 1,
+            "hint": "Denk an das, was der Nil auf den Feldern zurücklässt.",
+            "explain": "Der Nilschlamm ist dunkel. Darum hieß das Land am Fluss Kemet. Die Wüste hieß Descheret – das rote Land."
+          },
+          {
+            "q": "Was passiert, wenn das Hochwasser zu schwach ist?",
+            "options": [
+              "Die Ernten sind mager",
+              "Die Dörfer werden zerstört",
+              "Es regnet in der Wüste"
+            ],
+            "correct": 0,
+            "hint": "Wenig Wasser bedeutet: Nur wenige Felder werden überflutet.",
+            "explain": "Ist das Hochwasser zu schwach, werden nur wenige Felder überflutet – die Ernten sind mager. Ist es zu stark, zerstört es die Dörfer."
+          },
+          {
+            "q": "Wie heißt der Gott des Nils?",
+            "options": [
+              "Hapy",
+              "Re",
+              "Horus"
+            ],
+            "correct": 0,
+            "hint": "Sein Name beginnt mit H und hat nur vier Buchstaben.",
+            "explain": "Der Gott des Nils heißt Hapy. Der Pharao brachte ihm Opfergaben, damit die Nilschwemme gut ausfällt."
+          },
+          {
+            "q": "Wer nannte Ägypten „ein Geschenk des Nils“?",
+            "options": [
+              "Der Pharao Cheops",
+              "Der griechische Geschichtsschreiber Herodot",
+              "Der Gott Hapy"
+            ],
+            "correct": 1,
+            "hint": "Er kam aus Griechenland und besuchte Ägypten im 5. Jahrhundert v. Chr.",
+            "explain": "Der griechische Geschichtsschreiber Herodot besuchte Ägypten im 5. Jahrhundert v. Chr. und schrieb: „Ägypten ist ein Geschenk des Nils.“"
+          }
+        ]
+      },
+      {
+        "type": "reward"
+      }
+    ]
+  },
+  "2": {
+    "steps": [
+      {
+        "type": "minigame",
+        "id": "pharao"
+      },
+      {
+        "type": "quiz",
+        "title": "Wissensprüfung: Der Pharao",
+        "questions": [
+          {
+            "q": "Was bedeutet das Wort „Pharao“?",
+            "options": [
+              "„Sohn der Sonne“",
+              "„Großes Haus“",
+              "„Herr der Krieger“"
+            ],
+            "correct": 1,
+            "hint": "Das ägyptische Wort heißt „Per'aa“.",
+            "explain": "„Pharao“ kommt von „Per'aa“ und bedeutet „Großes Haus“. Erst im Neuen Reich bezog man das Wort auf den König selbst."
+          },
+          {
+            "q": "Als wessen Sohn galt der Pharao?",
+            "options": [
+              "Als Sohn des Sonnengottes Re",
+              "Als Sohn des Nilgottes Hapy",
+              "Als Sohn des Wesirs"
+            ],
+            "correct": 0,
+            "hint": "Es ist der Gott der Sonne.",
+            "explain": "Der Pharao galt als Sohn des Sonnengottes Re und als Verkörperung des Falkengottes Horus."
+          },
+          {
+            "q": "Wer wurde nach der Tradition neuer Pharao?",
+            "options": [
+              "Der stärkste Soldat",
+              "Der älteste Priester",
+              "Der erstgeborene Sohn des Pharaos"
+            ],
+            "correct": 2,
+            "hint": "Die Herrschaft blieb in der Familie.",
+            "explain": "Meist wurde der erstgeborene Sohn Pharao. Gab es keinen Sohn, folgte der Bruder. War der Sohn zu jung, regierte die Mutter für ihn – so konnte auch eine Frau Pharao werden."
+          },
+          {
+            "q": "In welcher Stadt wurde der Pharao gekrönt?",
+            "options": [
+              "Memphis",
+              "Theben",
+              "Gizeh"
+            ],
+            "correct": 0,
+            "hint": "Die Stadt liegt im Norden, nicht weit von den Pyramiden.",
+            "explain": "Die Krönung fand in Memphis statt. Dort überreichten die Priester dem neuen Gottkönig die Zeichen seiner Macht."
+          },
+          {
+            "q": "Wofür steht die Göttin Maat?",
+            "options": [
+              "Für Krieg und Sieg",
+              "Für Wahrheit und Gerechtigkeit",
+              "Für die Nilflut"
+            ],
+            "correct": 1,
+            "hint": "Der Pharao soll nach ihrer guten Ordnung herrschen.",
+            "explain": "Maat steht für Wahrheit und Gerechtigkeit. Sie wird als geflügelte Frau mit einer Feder dargestellt."
+          }
+        ]
+      },
+      {
+        "type": "reward"
+      }
+    ]
+  },
+  "3": {
+    "steps": [
+      {
+        "type": "minigame",
+        "id": "verwaltung"
+      },
+      {
+        "type": "quiz",
+        "title": "Wissensprüfung: Die Verwaltung",
+        "questions": [
+          {
+            "q": "Wer ist nach dem Pharao der mächtigste Mann im Reich?",
+            "options": [
+              "Der oberste Soldat",
+              "Der Wesir",
+              "Der reichste Bauer"
+            ],
+            "correct": 1,
+            "hint": "Er ist der oberste Minister.",
+            "explain": "Der Wesir ist nach dem König der mächtigste Mann. Er befiehlt im Namen des Pharaos allen Beamten."
+          },
+          {
+            "q": "Wie heißen die Provinzen Ägyptens?",
+            "options": [
+              "Gaue",
+              "Oasen",
+              "Deltas"
+            ],
+            "correct": 0,
+            "hint": "Das Wort hat nur vier Buchstaben.",
+            "explain": "Ägypten war in Gaue eingeteilt: im Alten Reich 38, im Neuen Reich 42. Regiert wurden sie von Gaufürsten."
+          },
+          {
+            "q": "Wie nennt ein alter Text den Wesir?",
+            "options": [
+              "„Die Hände des Volkes“",
+              "„Das Herz des Nils“",
+              "„Die Augen und Ohren des Herrschers“"
+            ],
+            "correct": 2,
+            "hint": "Der Wesir sieht und hört alles für den König.",
+            "explain": "Der Wesir sei „der Wille des Meisters und die Augen und die Ohren des Herrschers“."
+          },
+          {
+            "q": "Warum ernannte der Pharao im Neuen Reich zwei Wesire?",
+            "options": [
+              "Weil es so viele Verwaltungsaufgaben gab",
+              "Weil sich die Wesire stritten",
+              "Weil ein Wesir zu alt war"
+            ],
+            "correct": 0,
+            "hint": "Denk an Ober- und Unterägypten.",
+            "explain": "Die Aufgaben waren so umfangreich, dass es einen Wesir für Unterägypten und einen für Oberägypten gab."
+          },
+          {
+            "q": "Wer führt Buch über Amtsgeschäfte und Steuern?",
+            "options": [
+              "Die Polizisten",
+              "Die Schreiber",
+              "Die Gaufürsten"
+            ],
+            "correct": 1,
+            "hint": "Man braucht dafür Papyrus und Tinte.",
+            "explain": "Die Schreiber führen Buch über die Amtsgeschäfte und die Steuern. Tausende Schreiber arbeiteten in der Verwaltung."
+          }
+        ]
+      },
+      {
+        "type": "reward"
+      }
+    ]
+  },
+  "4": {
+    "steps": [
+      {
+        "type": "minigame",
+        "id": "armee"
+      },
+      {
+        "type": "quiz",
+        "title": "Wissensprüfung: Die Armee",
+        "questions": [
+          {
+            "q": "Hatten die Pharaonen des Alten Reiches ein stehendes Heer?",
+            "options": [
+              "Ja, ein riesiges Heer",
+              "Nein, sie stellten Truppen erst auf, wenn die Grenzen bedroht waren",
+              "Nein, Ägypten hatte nie Soldaten"
+            ],
+            "correct": 1,
+            "hint": "Eine Armee entstand erst im Mittleren Reich.",
+            "explain": "Im Alten Reich gab es kein stehendes Heer. Eine Armee entstand erst im Mittleren Reich und wuchs im Neuen Reich weiter."
+          },
+          {
+            "q": "Wer brachte Pferd und Streitwagen nach Ägypten?",
+            "options": [
+              "Die Griechen",
+              "Die Hyksos",
+              "Die Römer"
+            ],
+            "correct": 1,
+            "hint": "Ihr Name beginnt mit H.",
+            "explain": "Nach dem Einfall der Hyksos wurden im Neuen Reich die Fußsoldaten von einer Streitwageneinheit unterstützt."
+          },
+          {
+            "q": "Wie viele Soldaten standen auf einem Streitwagen?",
+            "options": [
+              "Einer",
+              "Zwei: ein Fahrer und ein Bogenschütze",
+              "Vier"
+            ],
+            "correct": 1,
+            "hint": "Einer lenkt, einer schießt.",
+            "explain": "Der Streitwagen wurde von zwei Pferden gezogen. Der Fahrer lenkte, der Bogenschütze schoss Pfeile und warf kurze Speere."
+          },
+          {
+            "q": "Was machten die Soldaten in Friedenszeiten?",
+            "options": [
+              "Sie lebten in Festungen an den Grenzen und übten",
+              "Sie bauten Schiffe für den Handel",
+              "Sie arbeiteten als Schreiber"
+            ],
+            "correct": 0,
+            "hint": "Die Grenzen mussten auch im Frieden bewacht werden.",
+            "explain": "In Friedenszeiten lebten die Soldaten in Festungen an den Reichsgrenzen, trainierten und begleiteten Handelskarawanen."
+          },
+          {
+            "q": "Womit wurden die besten Soldaten bezahlt?",
+            "options": [
+              "Mit Goldmünzen",
+              "Mit Papyrusrollen",
+              "Mit einem Stück Land oder Vieh"
+            ],
+            "correct": 2,
+            "hint": "Münzen gab es damals noch nicht.",
+            "explain": "Die besten Soldaten bekamen ein kleines Stück Land oder Vieh. Offiziere erhielten vom Pharao goldene Fliegen als Orden."
+          }
+        ]
+      },
+      {
+        "type": "reward"
+      }
+    ]
+  },
+  "5": {
+    "steps": [
+      {
+        "type": "minigame",
+        "id": "gesellschaft"
+      },
+      {
+        "type": "quiz",
+        "title": "Wissensprüfung: Die Gesellschaft",
+        "questions": [
+          {
+            "q": "Wer steht an der Spitze der ägyptischen Gesellschaft?",
+            "options": [
+              "Der Wesir",
+              "Der Pharao",
+              "Der Hohepriester"
+            ],
+            "correct": 1,
+            "hint": "Ihm gehören alle Reichtümer.",
+            "explain": "Der Pharao steht an der Spitze. Er besitzt alle Reichtümer und hat die absolute Macht."
+          },
+          {
+            "q": "Wer bildet die große Mehrheit der Bevölkerung?",
+            "options": [
+              "Die Fellachen, Diener und Sklaven",
+              "Die Adligen",
+              "Die Schreiber"
+            ],
+            "correct": 0,
+            "hint": "Es sind die unteren Schichten.",
+            "explain": "Fellachen, Diener und Sklaven gehören zu den unteren Schichten – und sie stellen die große Mehrheit der Bevölkerung."
+          },
+          {
+            "q": "Was bedeutet das Wort „Fellachen“?",
+            "options": [
+              "Händler",
+              "Bauern",
+              "Soldaten"
+            ],
+            "correct": 1,
+            "hint": "Sie arbeiten auf den Feldern.",
+            "explain": "Die überwiegende Mehrheit der Ägypter waren Bauern, die sogenannten Fellachen."
+          },
+          {
+            "q": "Was machten die Schreiber?",
+            "options": [
+              "Sie verfassten Gesetze, vermaßen Felder und trieben Steuern ein",
+              "Sie bauten Tempel",
+              "Sie fingen Fische"
+            ],
+            "correct": 0,
+            "hint": "Sie konnten Hieroglyphen lesen und schreiben.",
+            "explain": "Schreiber verfassten die Gesetze, vermaßen Felder, trieben Steuern ein und führten die Listen des Staatsschatzes. Sie waren Beamte."
+          },
+          {
+            "q": "Was unterscheidet Diener von Sklaven?",
+            "options": [
+              "Diener waren immer Ausländer",
+              "Diener durften ihren Arbeitgeber verlassen, Sklaven ihren Herrn nicht",
+              "Es gab keinen Unterschied"
+            ],
+            "correct": 1,
+            "hint": "Denk daran, wer frei gehen durfte.",
+            "explain": "Diener konnten ihren Arbeitgeber jederzeit verlassen. Sklaven durften ihren Herrn nur verlassen, wenn er ihnen die Freiheit schenkte."
+          }
+        ]
+      },
+      {
+        "type": "reward"
+      }
+    ]
+  },
+  "6": {
+    "steps": [
+      {
+        "type": "minigame",
+        "id": "ackerbau"
+      },
+      {
+        "type": "quiz",
+        "title": "Wissensprüfung: Ackerbau und Viehzucht",
+        "questions": [
+          {
+            "q": "Wann ist in Ägypten die Zeit des Pflügens und der Aussaat?",
+            "options": [
+              "Zwischen November und März",
+              "Im Juli und August",
+              "Nur im Dezember"
+            ],
+            "correct": 0,
+            "hint": "Das Hochwasser muss erst zurückgegangen sein.",
+            "explain": "Zwischen November und März ist die Zeit des Pflügens und der Aussaat. Ab Oktober geht das Wasser zurück."
+          },
+          {
+            "q": "Warum keimten die Samen im feuchten Schlamm schneller?",
+            "options": [
+              "Weil der Boden noch feucht und weich war",
+              "Weil es dort oft regnete",
+              "Weil man sie mit Salz bestreute"
+            ],
+            "correct": 0,
+            "hint": "Der zurückgebliebene Nilschlamm ist noch …",
+            "explain": "Der Nilschlamm ist nach dem Hochwasser noch feucht. Die Bauern ließen Schafe, Ziegen oder Schweine über das Feld treiben, damit sie die Samen in die Erde stampften."
+          },
+          {
+            "q": "Wozu benutzte man den Schaduf?",
+            "options": [
+              "Zum Pflügen",
+              "Zum Schöpfen von Wasser",
+              "Zum Mahlen von Korn"
+            ],
+            "correct": 1,
+            "hint": "Es ist ein Hebelbaum mit Eimer.",
+            "explain": "Der Schaduf ist ein Hebelbaum zum Wasserschöpfen: An einem Ende hängt ein Eimer, am anderen ein Gegengewicht."
+          },
+          {
+            "q": "Welches Tier diente als Lastenträger?",
+            "options": [
+              "Das Kamel",
+              "Der Esel",
+              "Das Pferd"
+            ],
+            "correct": 1,
+            "hint": "Pferde zogen die Streitwagen der Armee.",
+            "explain": "Der Esel war der Lastenträger. Das Pferd kam erst mit den Hyksos und blieb der Armee vorbehalten."
+          },
+          {
+            "q": "Wozu brauchte man Honig?",
+            "options": [
+              "Zum Süßen, für Wundverbände und Kosmetik",
+              "Als Farbe für Wandbilder",
+              "Als Futter für die Rinder"
+            ],
+            "correct": 0,
+            "hint": "Zucker gab es damals noch nicht.",
+            "explain": "Honig süßte die Speisen. Man verwendete ihn auch für Wundverbände und Kosmetik. Aus Bienenwachs machte man Kerzen."
+          }
+        ]
+      },
+      {
+        "type": "reward"
+      }
+    ]
+  },
+  "7": {
+    "steps": [
+      {
+        "type": "minigame",
+        "id": "fischfang"
+      },
+      {
+        "type": "quiz",
+        "title": "Wissensprüfung: Fischfang",
+        "questions": [
+          {
+            "q": "Warum war Fisch so wichtig für die Menschen auf dem Land?",
+            "options": [
+              "Er ersetzte das teure Fleisch",
+              "Man konnte ihn als Geld benutzen",
+              "Er war ein Geschenk für die Götter"
+            ],
+            "correct": 0,
+            "hint": "Fleisch konnten sich viele nicht leisten.",
+            "explain": "Fisch war ein wichtiges Nahrungsmittel für die Landbevölkerung, denn er ersetzte das teure Fleisch."
+          },
+          {
+            "q": "Woraus bestanden die leichten Fischerboote?",
+            "options": [
+              "Aus Zedernholz",
+              "Aus Papyrus",
+              "Aus Stein"
+            ],
+            "correct": 1,
+            "hint": "Die Pflanze wächst überall am Nil.",
+            "explain": "Die Boote waren aus Papyrus gebaut. Sie waren leicht, aber sehr wackelig."
+          },
+          {
+            "q": "Warum war Fischen gefährlich?",
+            "options": [
+              "Wegen starker Stürme",
+              "Nilpferde und Krokodile konnten die Boote zum Kentern bringen",
+              "Weil die Fische bissen"
+            ],
+            "correct": 1,
+            "hint": "Welche großen Tiere leben im Nil?",
+            "explain": "Die Fischer mussten immer auf der Hut sein, damit kein Nilpferd oder Krokodil das wackelige Boot umwarf."
+          },
+          {
+            "q": "Wie fischte man mit dem großen Netz?",
+            "options": [
+              "Man spannte es zwischen zwei Booten",
+              "Man warf es von einem Turm",
+              "Man legte es in die Wüste"
+            ],
+            "correct": 0,
+            "hint": "Dafür braucht man mehr als ein Boot.",
+            "explain": "Das große Netz aus Papyrus wurde zwischen zwei Booten befestigt. An Land holten die Fischer das Netz ein."
+          },
+          {
+            "q": "Wie machte man Fisch haltbar?",
+            "options": [
+              "Man legte ihn in Honig",
+              "Man räucherte ihn oder trocknete ihn in der Sonne",
+              "Man vergrub ihn im Sand"
+            ],
+            "correct": 1,
+            "hint": "Feuer oder Sonne helfen dabei.",
+            "explain": "Der Fisch wurde ausgenommen und dann über dem Feuer geräuchert oder in der Sonne getrocknet."
+          }
+        ]
+      },
+      {
+        "type": "reward"
+      }
+    ]
+  },
+  "8": {
+    "steps": [
+      {
+        "type": "minigame",
+        "id": "wein"
+      },
+      {
+        "type": "quiz",
+        "title": "Wissensprüfung: Jagd und Wein",
+        "questions": [
+          {
+            "q": "Wer schätzte den Wein besonders?",
+            "options": [
+              "Vor allem die reichen Ägypter",
+              "Vor allem die Kinder",
+              "Nur die Soldaten"
+            ],
+            "correct": 0,
+            "hint": "Wein war wertvoll.",
+            "explain": "Wein wurde vor allem von den reichen Ägyptern sehr geschätzt."
+          },
+          {
+            "q": "Wann wurden die Trauben geerntet?",
+            "options": [
+              "Von Juli bis August",
+              "Im Dezember",
+              "Von März bis Juni"
+            ],
+            "correct": 0,
+            "hint": "Es ist die heißeste Zeit des Jahres.",
+            "explain": "Von Juli bis August ernteten die Weinbauern die Trauben."
+          },
+          {
+            "q": "Wie wurden die Trauben gepresst?",
+            "options": [
+              "Mit großen Maschinen",
+              "Zuerst mit den Füßen zerstampft, dann in Tüchern ausgepresst",
+              "Mit Steinen zerschlagen"
+            ],
+            "correct": 1,
+            "hint": "Die Weinbauern hielten sich dabei an Seilen fest.",
+            "explain": "Zuerst zerstampften die Weinbauern die Trauben mit den Füßen. Die Maische wurde dann in Tüchern ausgepresst."
+          },
+          {
+            "q": "Wo jagte der Pharao zum Zeitvertreib?",
+            "options": [
+              "Im Sumpf nach Fröschen",
+              "In der Wüste nach großen Tieren",
+              "Im Palastgarten"
+            ],
+            "correct": 1,
+            "hint": "Dort leben Löwen und Antilopen.",
+            "explain": "Der Pharao jagte die großen Tiere in der Wüste – ab dem Mittleren Reich vom Streitwagen aus, mit Pfeil und Bogen."
+          },
+          {
+            "q": "Womit holten die Jäger im Sumpf die Vögel herunter?",
+            "options": [
+              "Mit Wurfhölzern",
+              "Mit Steinschleudern aus Eisen",
+              "Mit Netzen aus Gold"
+            ],
+            "correct": 0,
+            "hint": "Sie sehen fast aus wie ein Bumerang.",
+            "explain": "Die Jäger warfen bumerangähnliche Wurfhölzer. Manche hatten dressierte Katzen, die die Vögel im Schilf aufspürten."
+          }
+        ]
+      },
+      {
+        "type": "reward"
+      }
+    ]
+  },
+  "9": {
+    "steps": [
+      {
+        "type": "minigame",
+        "id": "markt"
+      },
+      {
+        "type": "quiz",
+        "title": "Wissensprüfung: Handel und Steuern",
+        "questions": [
+          {
+            "q": "Womit bezahlten die Ägypter lange Zeit auf dem Markt?",
+            "options": [
+              "Mit Münzen",
+              "Mit Waren – sie tauschten",
+              "Mit Papiergeld"
+            ],
+            "correct": 1,
+            "hint": "Münzen kamen erst viel später auf.",
+            "explain": "Man tauschte Ware gegen Ware. Münzen gab es erst ab dem 6. Jahrhundert v. Chr."
+          },
+          {
+            "q": "Wie viele Schat ergeben einen Deben?",
+            "options": [
+              "12",
+              "7",
+              "100"
+            ],
+            "correct": 0,
+            "hint": "Denk an die Rechenaufgabe mit dem Armreif.",
+            "explain": "12 Schat sind 1 Deben. Ein Deben entsprach 90 g Gold."
+          },
+          {
+            "q": "Wer musste im Alten Ägypten KEINE Steuern zahlen?",
+            "options": [
+              "Die Bauern",
+              "Die Fischer",
+              "Die Adligen"
+            ],
+            "correct": 2,
+            "hint": "Es war die reichste Gruppe.",
+            "explain": "Alle zahlten Steuern – nur die Adligen nicht."
+          },
+          {
+            "q": "Wann vermaßen die Schreiber die Felder, um die Ernte zu schätzen?",
+            "options": [
+              "Jedes Jahr nach der Flut",
+              "Nur alle zehn Jahre",
+              "Nie"
+            ],
+            "correct": 0,
+            "hint": "Die Flut veränderte jedes Jahr die Felder.",
+            "explain": "Jedes Jahr nach der Nilflut vermaßen die Schreiber die Felder und schätzten die Ernte."
+          },
+          {
+            "q": "Was waren Frondienste?",
+            "options": [
+              "Feste im Tempel",
+              "Öffentliche Arbeiten, z. B. Kanäle reparieren",
+              "Spiele für Kinder"
+            ],
+            "correct": 1,
+            "hint": "Man arbeitete dabei für die Gemeinschaft.",
+            "explain": "Zu den Frondiensten gehörten öffentliche Arbeiten wie das Reparieren von Kanälen oder die Arbeit im Steinbruch."
+          }
+        ]
+      },
+      {
+        "type": "reward"
+      }
+    ]
+  },
+  "10": {
+    "steps": [
+      {
+        "type": "minigame",
+        "id": "familie"
+      },
+      {
+        "type": "quiz",
+        "title": "Wissensprüfung: Familie und Kinder",
+        "questions": [
+          {
+            "q": "In welchem Alter heirateten Mädchen meistens?",
+            "options": [
+              "Mit 14 bis 18 Jahren",
+              "Mit 30 Jahren",
+              "Mit 8 Jahren"
+            ],
+            "correct": 0,
+            "hint": "Man heiratete sehr jung.",
+            "explain": "Mädchen heirateten meist mit 14 bis 18 Jahren, Jungen vor ihrem 20. Lebensjahr."
+          },
+          {
+            "q": "Was brachte der Bräutigam meistens als Mitgift mit?",
+            "options": [
+              "Ein Pferd",
+              "Ein Haus",
+              "Einen Streitwagen"
+            ],
+            "correct": 1,
+            "hint": "Die Braut zog bei ihm ein.",
+            "explain": "Meistens brachte der Bräutigam ein Haus mit in die Ehe."
+          },
+          {
+            "q": "Wie wurde ein Mann im Alten Ägypten aufgeschrieben?",
+            "options": [
+              "Mit Familiennamen",
+              "Mit dem Namen des Vaters, z. B. „Senmut, Sohn des Menech“",
+              "Nur mit einer Nummer"
+            ],
+            "correct": 1,
+            "hint": "Familiennamen gab es noch nicht.",
+            "explain": "Familiennamen gab es nicht. Man nannte den Vater dazu oder später den Beruf."
+          },
+          {
+            "q": "Welche Götter bat man bei einer Geburt um Hilfe?",
+            "options": [
+              "Toeris und Bes",
+              "Re und Amun",
+              "Osiris und Seth"
+            ],
+            "correct": 0,
+            "hint": "Einer davon ist ein kleiner, lustiger Schutzgott.",
+            "explain": "Man bat Toeris und Bes um Hilfe und trug Amulette."
+          },
+          {
+            "q": "Was taten Kinder armer Familien?",
+            "options": [
+              "Sie gingen in den Palast",
+              "Sie halfen ihren Eltern, z. B. beim Ziegenhüten",
+              "Sie reisten in fremde Länder"
+            ],
+            "correct": 1,
+            "hint": "Jede Hand wurde gebraucht.",
+            "explain": "Kinder armer Familien halfen früh mit, zum Beispiel beim Ziegenhüten."
+          }
+        ]
+      },
+      {
+        "type": "reward"
+      }
+    ]
+  },
+  "11": {
+    "steps": [
+      {
+        "type": "minigame",
+        "id": "senet"
+      },
+      {
+        "type": "quiz",
+        "title": "Wissensprüfung: Spiel und Spaß",
+        "questions": [
+          {
+            "q": "Wie viele Felder hat ein Senet-Brett?",
+            "options": [
+              "30",
+              "64",
+              "12"
+            ],
+            "correct": 0,
+            "hint": "Drei Reihen mit je zehn Feldern.",
+            "explain": "Senet wird auf einem Brett mit 30 Feldern gespielt."
+          },
+          {
+            "q": "Was weiß man heute über die Regeln von Senet?",
+            "options": [
+              "Sie sind ganz genau bekannt",
+              "Die genauen Regeln sind nicht bekannt",
+              "Senet hatte keine Regeln"
+            ],
+            "correct": 1,
+            "hint": "Denk an das, was Bata dir verraten hat.",
+            "explain": "Die genauen Regeln von Senet kennt man nicht. Darum gibt es heute verschiedene Ideen, wie es gespielt wurde."
+          },
+          {
+            "q": "Woraus war das Spielzeug der Kinder meistens?",
+            "options": [
+              "Aus Plastik",
+              "Aus Holz oder Ton",
+              "Aus Glas"
+            ],
+            "correct": 1,
+            "hint": "Plastik gab es noch nicht.",
+            "explain": "Spielzeug war aus Holz oder Ton, zum Beispiel Tiere auf Rädern oder Kreisel."
+          },
+          {
+            "q": "Womit jonglierten die Mädchen?",
+            "options": [
+              "Mit Lederbällen, die mit Stroh gefüllt waren",
+              "Mit Steinen",
+              "Mit Eiern"
+            ],
+            "correct": 0,
+            "hint": "Die Bälle waren weich gefüllt.",
+            "explain": "Mädchen jonglierten mit Lederbällen, die mit Stroh gefüllt waren."
+          },
+          {
+            "q": "Wobei gab es einen Schiedsrichter?",
+            "options": [
+              "Beim Ringen und Stockfechten",
+              "Beim Puppenspiel",
+              "Beim Kreiseln"
+            ],
+            "correct": 0,
+            "hint": "Es waren Kampfsportarten.",
+            "explain": "Beim Ringen und Stockfechten gab es einen Schiedsrichter. Der freie Arm wurde mit einer Lederbinde geschützt."
+          }
+        ]
+      },
+      {
+        "type": "reward"
+      }
+    ]
+  },
+  "12": {
+    "steps": [
+      {
+        "type": "minigame",
+        "id": "pyramiden"
+      },
+      {
+        "type": "quiz",
+        "title": "Wissensprüfung: Die Pyramiden von Giseh",
+        "questions": [
+          {
+            "q": "Wem gehört die größte Pyramide von Giseh?",
+            "options": [
+              "Pharao Cheops",
+              "Pharao Mykerinos",
+              "Königin Nofretete"
+            ],
+            "correct": 0,
+            "hint": "Die anderen gehören seinem Sohn und seinem Enkel.",
+            "explain": "Die größte Pyramide gehört Cheops, die zweite seinem Sohn Chephren, die dritte seinem Enkel Mykerinos."
+          },
+          {
+            "q": "Wie sieht die Sphinx aus?",
+            "options": [
+              "Ein Löwe mit Menschenkopf",
+              "Ein Krokodil mit Flügeln",
+              "Ein Falke mit Krone"
+            ],
+            "correct": 0,
+            "hint": "Sie trägt das Nemes-Kopftuch.",
+            "explain": "Die Sphinx ist ein Löwe mit Menschenkopf und steht für Macht."
+          },
+          {
+            "q": "Wozu diente eine Pyramide?",
+            "options": [
+              "Als Grabmal für den Pharao",
+              "Als Kornspeicher",
+              "Als Wohnhaus für Bauern"
+            ],
+            "correct": 0,
+            "hint": "Im Inneren gibt es Grabkammern.",
+            "explain": "Pyramiden waren Grabmäler der Pharaonen."
+          },
+          {
+            "q": "Was geschah im Taltempel?",
+            "options": [
+              "Dort wurde gehandelt",
+              "Der Pharao wurde einbalsamiert und mumifiziert",
+              "Dort spielten Kinder Senet"
+            ],
+            "correct": 1,
+            "hint": "Er lag an einem Kanal zum Nil.",
+            "explain": "Im Taltempel wurde der Pharao einbalsamiert und mumifiziert. Im Totentempel fand die Totenfeier statt."
+          },
+          {
+            "q": "Welche Erklärung für die Pyramidenform nennt das Buch?",
+            "options": [
+              "Eine riesige Treppe in den Himmel zu Re",
+              "Ein Schutz vor Regen",
+              "Ein Wegweiser für Schiffe"
+            ],
+            "correct": 0,
+            "hint": "Der Pharao wollte zum Sonnengott.",
+            "explain": "Eine Erklärung: Die Pyramide ist eine riesige Treppe, auf der der Pharao in den Himmel zu Re steigt. Eine andere: Sie ist der Urhügel, auf dem Re die Welt erschuf."
+          }
+        ]
+      },
+      {
+        "type": "reward"
+      }
+    ]
+  },
+  "13": {
+    "steps": [
+      {
+        "type": "minigame",
+        "id": "hieroglyphen"
+      },
+      {
+        "type": "quiz",
+        "title": "Wissensprüfung: Hieroglyphen",
+        "questions": [
+          {
+            "q": "Was stellen die Hieroglyphen dar?",
+            "options": [
+              "Buchstaben wie unser ABC",
+              "Bilder von Dingen aus dem täglichen Leben",
+              "Nur Zahlen"
+            ],
+            "correct": 1,
+            "hint": "Denk an Mann, Auge, Ente oder Schilfrohr.",
+            "explain": "Jedes Bildzeichen stellt etwas aus dem täglichen Leben dar."
+          },
+          {
+            "q": "Wann tauchten die ägyptischen Hieroglyphen auf?",
+            "options": [
+              "Um 3100 v. Chr.",
+              "Um 500 n. Chr.",
+              "Um 1800 n. Chr."
+            ],
+            "correct": 0,
+            "hint": "Etwas später als die Schrift im Zweistromland (3300 v. Chr.).",
+            "explain": "Die Hieroglyphen tauchten um 3100 v. Chr. auf."
+          },
+          {
+            "q": "Welcher Gott brachte nach ägyptischem Glauben die Schrift zu den Menschen?",
+            "options": [
+              "Re",
+              "Thot",
+              "Seth"
+            ],
+            "correct": 1,
+            "hint": "Er war der Gott der Schreiber.",
+            "explain": "Nach ägyptischem Glauben brachte der Gott Thot die Schrift zu den Menschen."
+          },
+          {
+            "q": "Die Zeichen einer Zeile schauen nach links. Wie liest man sie?",
+            "options": [
+              "Von links nach rechts",
+              "Von rechts nach links",
+              "Gar nicht"
+            ],
+            "correct": 0,
+            "hint": "Man beginnt dort, wohin die Zeichen schauen.",
+            "explain": "Die Zeichen schauen zum Anfang der Zeile – hier also nach links. Man liest von links nach rechts."
+          },
+          {
+            "q": "Welche Schrift benutzten die Schreiber im Alltag und in der Buchführung?",
+            "options": [
+              "Die hieratische Schrift",
+              "Die Hieroglyphen",
+              "Die lateinische Schrift"
+            ],
+            "correct": 0,
+            "hint": "Es waren vereinfachte, schneller zu schreibende Zeichen.",
+            "explain": "Im Alltag benutzte man die hieratische Schrift. Hieroglyphen waren heilige Zeichen."
+          }
+        ]
+      },
+      {
+        "type": "reward"
+      }
+    ]
+  },
+  "14": {
+    "steps": [
+      {
+        "type": "minigame",
+        "id": "schreiber"
+      },
+      {
+        "type": "quiz",
+        "title": "Wissensprüfung: Schreiber und Entschlüsselung",
+        "questions": [
+          {
+            "q": "In welchem Alter begann der Unterricht für Schreiber?",
+            "options": [
+              "Mit sechs Jahren",
+              "Mit neun Jahren",
+              "Mit fünfzehn Jahren"
+            ],
+            "correct": 1,
+            "hint": "Es ist etwas später als bei uns.",
+            "explain": "Der Unterricht begann im Alter von neun Jahren."
+          },
+          {
+            "q": "Was war das wichtigste Schreibwerkzeug?",
+            "options": [
+              "Der Calamus, eine Binse mit zerkautem Ende",
+              "Ein Gänsekiel",
+              "Ein Bleistift"
+            ],
+            "correct": 0,
+            "hint": "Es wächst am Nil.",
+            "explain": "Das wichtigste Werkzeug war der Calamus, eine Binse mit zerkautem Ende."
+          },
+          {
+            "q": "Warum schrieb man in der Schule meist auf Tonscherben?",
+            "options": [
+              "Papyrus war teuer",
+              "Tonscherben waren schöner",
+              "Papyrus war verboten"
+            ],
+            "correct": 0,
+            "hint": "Papyrus nahm man nur für wichtige Dokumente.",
+            "explain": "Papyrusbögen waren teuer und wurden nur für wichtige Dokumente und heilige Bücher verwendet."
+          },
+          {
+            "q": "In welchen drei Schriften steht der Text auf dem Stein von Rosetta?",
+            "options": [
+              "Hieroglyphen, Demotisch, Griechisch",
+              "Latein, Griechisch, Arabisch",
+              "Hieroglyphen, Hieratisch, Koptisch"
+            ],
+            "correct": 0,
+            "hint": "Oben, Mitte, unten …",
+            "explain": "Hieroglyphen, demotische Schrift und griechische Schrift – in zwei Sprachen."
+          },
+          {
+            "q": "Wer entschlüsselte die Hieroglyphen?",
+            "options": [
+              "Jean-François Champollion",
+              "Ptolemaios V.",
+              "Herodot"
+            ],
+            "correct": 0,
+            "hint": "Ein Franzose, der schon jung viele Sprachen lernte.",
+            "explain": "Der Franzose Jean-François Champollion (1790–1832) entschlüsselte die Hieroglyphen."
+          }
+        ]
+      },
+      {
+        "type": "reward"
+      }
+    ]
+  },
+  "15": {
+    "steps": [
+      {
+        "type": "minigame",
+        "id": "wissenschaft"
+      },
+      {
+        "type": "quiz",
+        "title": "Wissensprüfung: Wissenschaft",
+        "questions": [
+          {
+            "q": "Welches Zeichen steht für 100?",
+            "options": [
+              "Ein Strich",
+              "Ein Bogen",
+              "Ein Schnörkel"
+            ],
+            "correct": 2,
+            "hint": "Strich = 1, Bogen = 10 …",
+            "explain": "Ein Schnörkel steht für 100, eine Lotusblume für 1000."
+          },
+          {
+            "q": "Wie viele Tage hatte das ägyptische Jahr?",
+            "options": [
+              "354 Tage",
+              "360 Tage",
+              "365 Tage"
+            ],
+            "correct": 2,
+            "hint": "12 Monate zu 30 Tagen und noch 5 Festtage.",
+            "explain": "12 × 30 = 360 Tage plus 5 Festtage = 365 Tage."
+          },
+          {
+            "q": "Welchen Vorteil hatte die Wasseruhr?",
+            "options": [
+              "Sie funktionierte tagsüber und nachts",
+              "Sie war aus Gold",
+              "Sie zeigte das Datum an"
+            ],
+            "correct": 0,
+            "hint": "Die Sonnenuhr braucht Sonne …",
+            "explain": "Die Wasseruhr funktionierte tagsüber und nachts."
+          },
+          {
+            "q": "Wie lang ist eine königliche Elle?",
+            "options": [
+              "52,4 cm",
+              "1 Meter",
+              "10 cm"
+            ],
+            "correct": 0,
+            "hint": "Etwa so lang wie ein Unterarm mit Hand.",
+            "explain": "Eine königliche Elle misst 52,4 cm."
+          },
+          {
+            "q": "Gab es in den ägyptischen Zahlen eine Null?",
+            "options": [
+              "Ja",
+              "Nein"
+            ],
+            "correct": 1,
+            "hint": "Jede Einheit hatte ihr eigenes Zeichen.",
+            "explain": "Es gab keine Null. Man setzte die Zeichen einfach nebeneinander."
+          }
+        ]
+      },
+      {
+        "type": "reward"
+      }
+    ]
+  },
+  "16": {
+    "steps": [
+      {
+        "type": "minigame",
+        "id": "medizin"
+      },
+      {
+        "type": "quiz",
+        "title": "Wissensprüfung: Medizin und Magie",
+        "questions": [
+          {
+            "q": "Wer konnte im Alten Ägypten zugleich Arzt sein?",
+            "options": [
+              "Schreiber oder Priester",
+              "Nur Soldaten",
+              "Nur der Pharao"
+            ],
+            "correct": 0,
+            "hint": "Sie konnten lesen und die alten Texte studieren.",
+            "explain": "Schreiber oder Priester konnten zugleich Ärzte sein."
+          },
+          {
+            "q": "Was machten die Chirurgen?",
+            "options": [
+              "Sie renkten gebrochene Knochen ein",
+              "Sie zogen Zähne",
+              "Sie mischten Wein"
+            ],
+            "correct": 0,
+            "hint": "Denk an den Arbeiter mit dem gebrochenen Arm.",
+            "explain": "Die Chirurgen renkten gebrochene Knochen ein."
+          },
+          {
+            "q": "Welches Organ hielten die Ägypter für das wichtigste?",
+            "options": [
+              "Das Gehirn",
+              "Das Herz",
+              "Die Leber"
+            ],
+            "correct": 1,
+            "hint": "Es schlägt.",
+            "explain": "Sie glaubten, dass das Herz das wichtigste Organ ist."
+          },
+          {
+            "q": "Womit wurden die Heilmittel aus Pflanzen vermischt?",
+            "options": [
+              "Mit Honig oder Salz",
+              "Mit Sand",
+              "Mit Wein und Gold"
+            ],
+            "correct": 0,
+            "hint": "Etwas Süßes war dabei.",
+            "explain": "Die Heilmittel wurden zum Beispiel mit Honig oder Salz vermischt."
+          },
+          {
+            "q": "Wozu trugen die Ägypter Amulette?",
+            "options": [
+              "Zur Abwehr von Krankheiten",
+              "Als Geld",
+              "Damit sie schneller laufen"
+            ],
+            "correct": 0,
+            "hint": "Denk an das Auge des Horus und den Skarabäus.",
+            "explain": "Amulette sollten Krankheiten abwehren oder bekämpfen."
+          }
+        ]
+      },
+      {
+        "type": "reward"
+      }
+    ]
+  }
+}

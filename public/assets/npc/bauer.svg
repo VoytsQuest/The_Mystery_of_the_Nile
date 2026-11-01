@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 300" width="170" height="300">
+<!-- Bauer Ipi – vorläufige NPC-Grafik im Stil der Referenzszene (Level 1) -->
+<defs>
+<linearGradient id="skin" x1="0" x2="1"><stop offset="0" stop-color="#a8673a"/><stop offset=".55" stop-color="#bd7a48"/><stop offset="1" stop-color="#8e542c"/></linearGradient>
+<linearGradient id="linen" x1="0" x2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset=".7" stop-color="#efe3c8"/><stop offset="1" stop-color="#d6c39c"/></linearGradient>
+<linearGradient id="cloth" x1="0" x2="1"><stop offset="0" stop-color="#fbf5e6"/><stop offset="1" stop-color="#dccdaa"/></linearGradient>
+</defs>
+<g stroke="#3d2412" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+<path d="M62,226 L58,282 L72,282 L76,226 Z" fill="url(#skin)"/>
+<path d="M94,226 L96,282 L110,282 L106,226 Z" fill="url(#skin)"/>
+<path d="M48,292 Q48,281 60,281 L76,281 Q80,292 74,294 L52,294 Q48,294 48,292 Z" fill="#6b3f1d"/>
+<path d="M94,281 L112,281 Q122,283 120,291 Q118,295 112,295 L94,294 Q90,288 94,281 Z" fill="#6b3f1d"/>
+<!-- Tunika -->
+<path d="M50,100 Q85,90 120,100 L132,236 Q86,246 38,236 Z" fill="url(#linen)"/>
+<path d="M70,150 L62,232 M86,150 L86,238 M104,150 L112,232" fill="none" stroke="#cbb68c" stroke-width="2"/>
+<path d="M46,146 L124,146 L125,162 L45,162 Z" fill="#8a5a2c"/>
+<path d="M78,162 L74,200 L84,200 L86,162 Z" fill="#8a5a2c"/>
+<!-- Arme -->
+<path d="M52,104 Q36,112 34,146 L32,178 L46,180 L50,146 Z" fill="url(#skin)"/>
+<path d="M118,104 Q140,108 150,96 L158,102 Q148,124 120,128 Z" fill="url(#skin)"/>
+<circle cx="155" cy="97" r="8" fill="url(#skin)"/>
+<circle cx="39" cy="182" r="8" fill="url(#skin)"/>
+<!-- Hals & Kopf -->
+<path d="M76,78 L76,98 L94,98 L94,78 Z" fill="url(#skin)"/>
+<path d="M58,48 Q58,18 85,16 Q112,18 112,48 Q112,74 85,82 Q58,74 58,48 Z" fill="url(#skin)"/>
+<!-- Bart -->
+<path d="M62,56 Q64,86 85,92 Q106,86 108,56 Q100,72 85,72 Q70,72 62,56 Z" fill="#2b1a0e"/>
+<!-- Kopftuch -->
+<path d="M54,46 Q52,12 85,10 Q118,12 116,46 L122,92 Q114,96 108,90 L106,46 Q96,30 85,30 Q74,30 64,46 L62,90 Q56,96 48,92 Z" fill="url(#cloth)"/>
+<path d="M56,34 Q85,22 114,34" fill="none" stroke="#8a5a2c" stroke-width="6"/>
+</g>
+<g stroke="#3d2412" stroke-linecap="round" fill="none">
+<path d="M70,44 q7,-4 13,-1 M89,43 q7,-3 13,1" stroke-width="3"/>
+<path d="M85,50 q-3,8 1,11" stroke-width="2"/>
+<path d="M77,66 q8,5 16,0" stroke="#e9d6c0" stroke-width="2.4"/>
+</g>
+<g fill="#1b120b"><ellipse cx="76" cy="52" rx="3.2" ry="4"/><ellipse cx="95" cy="52" rx="3.2" ry="4"/></g>
+<g fill="#fff"><circle cx="77" cy="50.6" r="1.1"/><circle cx="96" cy="50.6" r="1.1"/></g>
+</svg>

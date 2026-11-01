@@ -1,0 +1,186 @@
+{
+  "_hinweis": "Station 8 „Die Jagd und ägyptischer Wein“. Fachgrundlage: Buchvorlage S. 44–45. Weinbäuerin Henut ist eine erfundene Figur. Die Tier-Steckbriefe stammen aus animals.json.",
+  "npcName": "Weinbäuerin Henut",
+  "npcTexture": "npc-weinbaeuerin-gross",
+  "npcScale": 0.86,
+  "intro": [
+    {
+      "speaker": "Weinbäuerin Henut",
+      "text": "Willkommen in unserem Weingarten, {name}! Ich bin Henut."
+    },
+    {
+      "speaker": "Weinbäuerin Henut",
+      "text": "Wein wird vor allem von den reichen Ägyptern sehr geschätzt. Er wächst an Holzgerüsten und Lauben."
+    },
+    {
+      "speaker": "Weinbäuerin Henut",
+      "text": "Jeden Tag gießen wir die Reben. Wenn die Trauben wachsen, verscheuchen wir die vorwitzigen Vögel."
+    },
+    {
+      "speaker": "Weinbäuerin Henut",
+      "text": "Weißt du, wie aus Trauben Wein wird?"
+    }
+  ],
+  "wine": {
+    "title": "Vom Weinberg zum Krug",
+    "step": "Teil 1 von 3",
+    "text": "Bringe die Arbeitsschritte der Weinherstellung in die richtige Reihenfolge.",
+    "items": [
+      {
+        "text": "Trauben ernten (Juli bis August)",
+        "hint": "Zuerst werden die Trauben geerntet."
+      },
+      {
+        "text": "Trauben in die Steinwanne leeren",
+        "hint": "Ist der Korb voll, leert man ihn in eine große Wanne."
+      },
+      {
+        "text": "Trauben mit den Füßen zerstampfen",
+        "hint": "Damit sie nicht ausrutschen, halten sich die Weinbauern an Seilen fest."
+      },
+      {
+        "text": "Maische in Tüchern auspressen",
+        "hint": "Danach wird die Maische in Tüchern ausgepresst."
+      },
+      {
+        "text": "Saft in offenen Gefäßen stehen lassen",
+        "hint": "Für die Gärung bleibt der Saft zuerst an der Luft."
+      },
+      {
+        "text": "In Tonkrüge füllen, mit Gips verschließen",
+        "hint": "Dann kommt der Saft in längliche Tonkrüge."
+      },
+      {
+        "text": "Schreiber notiert Jahr, Ort und Sorte",
+        "hint": "Zum Schluss wird alles genau aufgeschrieben."
+      }
+    ],
+    "shuffle": [
+      4,
+      0,
+      6,
+      2,
+      5,
+      1,
+      3
+    ],
+    "done": "Wunderbar! Ein Schreiber notierte das Jahr, den Ort der Weinlese, die Rebsorte, die Qualität und den Namen des Weinbauern."
+  },
+  "hunt": {
+    "title": "Tiere im Sumpf",
+    "step": "Teil 2 von 3",
+    "text": "Im Papyrus der Sümpfe verstecken sich Tiere. Tippe sie an, wenn du eines entdeckst. Findest du alle sechs?",
+    "animals": [
+      {
+        "species": "reiher",
+        "x": 300,
+        "y": 410,
+        "scale": 0.9
+      },
+      {
+        "species": "krokodil",
+        "x": 700,
+        "y": 520,
+        "scale": 0.9
+      },
+      {
+        "species": "nilpferd",
+        "x": 520,
+        "y": 470,
+        "scale": 0.85,
+        "swim": true
+      },
+      {
+        "species": "frosch",
+        "x": 410,
+        "y": 525,
+        "scale": 1.2
+      },
+      {
+        "species": "wildschwein",
+        "x": 770,
+        "y": 390,
+        "scale": 0.85
+      },
+      {
+        "species": "schlange",
+        "x": 610,
+        "y": 360,
+        "scale": 0.95
+      }
+    ],
+    "done": "Alle gefunden! In den Sümpfen machen auch Enten, Gänse, Kraniche, Reiher und Wachteln Rast."
+  },
+  "sort": {
+    "title": "Die Jagd",
+    "step": "Teil 3 von 3",
+    "text": "Die Jagd ist bei allen Ägyptern beliebt. Welche Tiere jagte man in der Wüste, welche in den Sümpfen? Sortiere sie ein.",
+    "cards": [
+      {
+        "text": "Löwe",
+        "zone": 0,
+        "hint": "Große, gefährliche Tiere jagte der Pharao in der Wüste."
+      },
+      {
+        "text": "Antilope",
+        "zone": 0,
+        "hint": "Antilopen leben in der Wüste."
+      },
+      {
+        "text": "Strauß",
+        "zone": 0,
+        "hint": "Strauße laufen durch die Wüste."
+      },
+      {
+        "text": "Hyäne",
+        "zone": 0,
+        "hint": "Hyänen leben am Rand der Wüste."
+      },
+      {
+        "text": "Ente",
+        "zone": 1,
+        "hint": "Wasservögel fing man im Sumpf."
+      },
+      {
+        "text": "Gans",
+        "zone": 1,
+        "hint": "Gänse rasten in den Sümpfen des Nils."
+      },
+      {
+        "text": "Reiher",
+        "zone": 1,
+        "hint": "Reiher stehen im flachen Wasser."
+      },
+      {
+        "text": "Nilpferd",
+        "zone": 1,
+        "hint": "Nilpferde jagte man vom Boot aus mit Harpunen."
+      }
+    ],
+    "order": [
+      4,
+      0,
+      6,
+      2,
+      5,
+      1,
+      7,
+      3
+    ],
+    "done": "Richtig! Der Pharao jagte zum Zeitvertreib die großen Tiere in der Wüste – ab dem Mittleren Reich vom Streitwagen aus, mit Pfeil und Bogen. Die Bauern fingen Sumpfvögel, um sich zu ernähren."
+  },
+  "outro": [
+    {
+      "speaker": "Weinbäuerin Henut",
+      "text": "Toll, {name}! Im Sumpf werfen die Jäger bumerangähnliche Wurfhölzer nach den Vögeln. Manche haben dressierte Katzen, die die Vögel im Schilf aufspüren."
+    },
+    {
+      "speaker": "Weinbäuerin Henut",
+      "text": "Vogelfänger spannen auch Netze in den Bäumen. Die Vögel kommen lebend in Käfige und werden verkauft."
+    },
+    {
+      "speaker": "Weinbäuerin Henut",
+      "text": "Deine nächste Station ist der große Marktplatz am Westufer."
+    }
+  ]
+}

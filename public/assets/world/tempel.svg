@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 290" width="380" height="290">
+<defs><linearGradient id="t" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ecd09c"/><stop offset="1" stop-color="#c9a066"/></linearGradient></defs>
+<g stroke="#3d2412" stroke-width="3" stroke-linejoin="round">
+<line x1="60" y1="20" x2="60" y2="90" stroke-width="4"/><line x1="320" y1="20" x2="320" y2="90" stroke-width="4"/>
+<path d="M61,22 l26,8 l-26,8 Z" fill="#c0392b"/><path d="M321,22 l26,8 l-26,8 Z" fill="#c0392b"/>
+<path d="M10,282 L36,70 L160,70 L176,282 Z" fill="url(#t)"/>
+<path d="M204,282 L220,70 L344,70 L370,282 Z" fill="url(#t)"/>
+<rect x="30" y="58" width="136" height="16" fill="#e2c38a"/><rect x="214" y="58" width="136" height="16" fill="#e2c38a"/>
+<rect x="150" y="120" width="80" height="162" fill="#d7b67e"/>
+<rect x="142" y="110" width="96" height="16" fill="#e2c38a"/>
+<rect x="166" y="150" width="48" height="132" fill="#3b2412"/>
+</g>
+<g stroke-width="5"><line x1="34" y1="84" x2="162" y2="84" stroke="#2f6aa6"/><line x1="218" y1="84" x2="346" y2="84" stroke="#2f6aa6"/>
+<line x1="33" y1="94" x2="163" y2="94" stroke="#c0392b"/><line x1="217" y1="94" x2="347" y2="94" stroke="#c0392b"/></g>
+<path d="M174,118 q16,-12 32,0" fill="none" stroke="#c8901f" stroke-width="4"/>
+<circle cx="190" cy="116" r="6" fill="#e0a52c" stroke="#3d2412" stroke-width="2"/>
+</svg>

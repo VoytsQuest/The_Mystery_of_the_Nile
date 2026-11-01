@@ -1,0 +1,155 @@
+{
+  "_hinweis": "Station 3 „Eine perfekt organisierte Verwaltung“. Fachgrundlage: Buchvorlage S. 24–25 (Soldaten: S. 27). Porträts aus der Referenzgrafik von Level 3. Schreiber Hori ist eine erfundene Figur.",
+  "npcName": "Schreiber Hori",
+  "npcTexture": "npc-hori-gross",
+  "npcScale": 0.86,
+  "intro": [
+    {
+      "speaker": "Schreiber Hori",
+      "text": "Hallo, {name}! Ich bin Hori, ein Schreiber im Verwaltungshaus."
+    },
+    {
+      "speaker": "Schreiber Hori",
+      "text": "Ägypten ist ein großes Land. Der Pharao kann es nicht allein regieren. Darum übergibt er viele Aufgaben dem Wesir."
+    },
+    {
+      "speaker": "Schreiber Hori",
+      "text": "Der Wesir befiehlt im Namen des Königs allen Beamten. In einem alten Text heißt es, er sei „die Augen und die Ohren des Herrschers“."
+    },
+    {
+      "speaker": "Schreiber Hori",
+      "text": "Wir Schreiber führen Buch über die Amtsgeschäfte und die Steuern. Tausende Schreiber schreiben die vielen Listen und Verzeichnisse."
+    },
+    {
+      "speaker": "Schreiber Hori",
+      "text": "Weißt du, wer welche Aufgabe hat? Probier es aus!"
+    }
+  ],
+  "rounds": [
+    {
+      "title": "Minispiel: Wer macht was?",
+      "step": "Teil 1 von 3",
+      "text": "Ziehe jede Aufgabe auf die passende Person – oder tippe erst die Aufgabe und dann die Person an.",
+      "cards": [
+        {
+          "text": "Herrscht als Gottkönig über Ägypten",
+          "target": 0,
+          "hint": "Wer steht ganz oben im Reich?"
+        },
+        {
+          "text": "Kontrolliert die Gaue (Provinzen)",
+          "target": 1,
+          "hint": "Der oberste Minister sorgt für die Einheit des Reiches."
+        },
+        {
+          "text": "Führt Buch über die Steuern",
+          "target": 2,
+          "hint": "Wer kann lesen, schreiben und rechnen?"
+        },
+        {
+          "text": "Schützt die Grenzen des Reiches",
+          "target": 3,
+          "hint": "Wer lebt in den Festungen an der Grenze?"
+        }
+      ],
+      "order": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "done": "Prima! Jede Person hat ihre Aufgabe. Jetzt wird es etwas schwieriger."
+    },
+    {
+      "title": "Minispiel: Wer macht was?",
+      "step": "Teil 2 von 3",
+      "text": "Noch vier Aufgaben: Wer ist zuständig?",
+      "cards": [
+        {
+          "text": "Ernennt den Wesir",
+          "target": 0,
+          "hint": "Den Wesir ernennt der Mächtigste im Land."
+        },
+        {
+          "text": "Verwaltet Palast und Staatsschatz",
+          "target": 1,
+          "hint": "Diese Aufgabe gehört zum obersten Minister."
+        },
+        {
+          "text": "Schreibt Listen und Verzeichnisse",
+          "target": 2,
+          "hint": "Dafür braucht man Papyrus, Binse und Tinte."
+        },
+        {
+          "text": "Begleitet Handelskarawanen",
+          "target": 3,
+          "hint": "Waren für den Pharao müssen gut beschützt werden."
+        }
+      ],
+      "order": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "done": "Sehr gut! Der Wesir ernennt außerdem die Richter, die Polizisten und die Schreiber und beaufsichtigt sie."
+    }
+  ],
+  "targets": [
+    {
+      "key": "s3-pharao",
+      "label": "Pharao"
+    },
+    {
+      "key": "s3-wesir",
+      "label": "Wesir"
+    },
+    {
+      "key": "s3-schreiber",
+      "label": "Schreiber"
+    },
+    {
+      "key": "s3-soldat",
+      "label": "Soldat"
+    }
+  ],
+  "order": {
+    "title": "Wer gibt wem Befehle?",
+    "step": "Teil 3 von 3",
+    "text": "Bringe die Personen in die richtige Reihenfolge – von oben nach unten.",
+    "items": [
+      {
+        "text": "Pharao",
+        "hint": "Ganz oben steht der Gottkönig."
+      },
+      {
+        "text": "Wesir",
+        "hint": "Der Wesir befiehlt im Namen des Königs."
+      },
+      {
+        "text": "Beamte: Schreiber, Richter, Polizisten",
+        "hint": "Die Beamten arbeiten im Auftrag des Wesirs."
+      }
+    ],
+    "shuffle": [
+      2,
+      0,
+      1
+    ],
+    "done": "Genau! Der Pharao ernennt den Wesir. Der Wesir befiehlt den Beamten. So ist das ganze Reich geordnet."
+  },
+  "outro": [
+    {
+      "speaker": "Schreiber Hori",
+      "text": "Toll gemacht, {name}! Ägypten ist außerdem in Provinzen geteilt, die Gaue. Im Alten Reich gab es 38, im Neuen Reich 42."
+    },
+    {
+      "speaker": "Schreiber Hori",
+      "text": "Im Neuen Reich gab es so viel Arbeit, dass der Pharao zwei Wesire ernannte: einen für Unterägypten und einen für Oberägypten."
+    },
+    {
+      "speaker": "Schreiber Hori",
+      "text": "Jetzt solltest du dir die Armee ansehen. Das Militärlager liegt im Osten am Rand der Wüste."
+    }
+  ]
+}

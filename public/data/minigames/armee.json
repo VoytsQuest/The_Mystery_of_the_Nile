@@ -1,0 +1,106 @@
+{
+  "_hinweis": "Station 4 „Eine mächtige Armee“. Fachgrundlage: Buchvorlage S. 26–27. Bildkarten aus der Referenzgrafik von Level 4. Hauptmann Nacht ist eine erfundene Figur.",
+  "npcName": "Hauptmann Nacht",
+  "npcTexture": "npc-hauptmann-gross",
+  "npcScale": 0.86,
+  "intro": [
+    {
+      "speaker": "Hauptmann Nacht",
+      "text": "Halt! Wer kommt da? Ach, du bist {name}. Ich bin Hauptmann Nacht. Willkommen im Militärlager!"
+    },
+    {
+      "speaker": "Hauptmann Nacht",
+      "text": "Unsere Armee schützt das Land, den Pharao und die Grenzen. Wir kämpfen zu Fuß, mit Streitwagen und manchmal auch zu Pferd."
+    },
+    {
+      "speaker": "Hauptmann Nacht",
+      "text": "Früher, im Alten Reich, gab es noch kein stehendes Heer. Truppen wurden erst aufgestellt, wenn die Grenzen bedroht waren."
+    },
+    {
+      "speaker": "Hauptmann Nacht",
+      "text": "Erst im Mittleren Reich entstand eine Armee. Im Neuen Reich wurde sie noch größer, als die Pharaonen neue Länder eroberten."
+    },
+    {
+      "speaker": "Hauptmann Nacht",
+      "text": "Ein Soldat braucht die richtige Ausrüstung. Zeig mir, was du weißt!"
+    }
+  ],
+  "select": {
+    "title": "Minispiel: Die Ausrüstung",
+    "step": "Teil 1 von 2",
+    "text": "Was gehört zur Ausrüstung eines ägyptischen Fußsoldaten? Wähle die vier richtigen Gegenstände aus.",
+    "need": 4,
+    "items": [
+      {
+        "key": "s4-speer",
+        "label": "Speer",
+        "correct": true,
+        "why": ""
+      },
+      {
+        "key": "s4-bogen",
+        "label": "Bogen",
+        "correct": true,
+        "why": ""
+      },
+      {
+        "key": "s4-schild",
+        "label": "Schild",
+        "correct": true,
+        "why": ""
+      },
+      {
+        "key": "s4-schwert",
+        "label": "Sichelschwert",
+        "correct": true,
+        "why": ""
+      },
+      {
+        "key": "s4-helm",
+        "label": "Helm",
+        "correct": false,
+        "why": "Die meisten ägyptischen Fußsoldaten kämpften ohne Helm."
+      },
+      {
+        "key": "s4-streitwagen",
+        "label": "Streitwagen",
+        "correct": false,
+        "why": "Streitwagen fuhren in einer eigenen Einheit – nicht die Fußsoldaten. Sie kamen erst mit den Hyksos nach Ägypten."
+      },
+      {
+        "key": "s4-pferd",
+        "label": "Pferd",
+        "correct": false,
+        "why": "Pferde zogen die Streitwagen. Ein Fußsoldat kämpft zu Fuß."
+      },
+      {
+        "key": "s4-trompete",
+        "label": "Trompete",
+        "correct": false,
+        "why": "Mit der Trompete gab man Signale – zum Kämpfen ist sie nicht gedacht."
+      }
+    ],
+    "done": "Richtig! Lange kämpften die Soldaten mit Axt und Lanze aus Bronze. Ein großer Schild aus Holz oder Leder schützte sie. Berühmt waren die nubischen Bogenschützen."
+  },
+  "archery": {
+    "title": "Bogenschießen",
+    "step": "Teil 2 von 2",
+    "text": "Auf dem Übungsplatz trainieren die Bogenschützen. Die Zielscheibe bewegt sich! Tippe auf „Schießen“ (oder die Leertaste), wenn sie vor deinem Pfeil ist. Du hast 5 Pfeile.",
+    "arrows": 5,
+    "done": "Gut geschossen! In Friedenszeiten üben die Soldaten in den Festungen den Umgang mit ihren Waffen und den Kampf Mann gegen Mann."
+  },
+  "outro": [
+    {
+      "speaker": "Hauptmann Nacht",
+      "text": "Nicht schlecht, {name}! Nach dem Einfall der Hyksos kamen Pferd und Streitwagen nach Ägypten."
+    },
+    {
+      "speaker": "Hauptmann Nacht",
+      "text": "Ein Streitwagen ist aus Holz und mit Leder bespannt. Zwei Pferde ziehen ihn. Auf ihm stehen zwei Soldaten: der Fahrer und der Bogenschütze."
+    },
+    {
+      "speaker": "Hauptmann Nacht",
+      "text": "Die besten Soldaten bekommen ein Stück Land oder Vieh als Lohn. Offiziere erhalten vom Pharao goldene Fliegen als Orden."
+    }
+  ]
+}

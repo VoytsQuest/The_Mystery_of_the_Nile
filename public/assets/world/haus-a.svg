@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 250" width="280" height="250">
+<defs>
+<linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d59f62"/><stop offset="1" stop-color="#b47a43"/></linearGradient>
+<linearGradient id="r" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ebc690"/><stop offset="1" stop-color="#d8ad72"/></linearGradient>
+</defs>
+<path d="M20,92 L28,40 L252,40 L260,92 Z" fill="url(#r)" stroke="#3d2412" stroke-width="3" stroke-linejoin="round"/>
+<path d="M36,48 L244,48 L250,84 L30,84 Z" fill="#cf9f63" opacity=".55"/>
+<rect x="20" y="92" width="240" height="146" rx="4" fill="url(#w)" stroke="#3d2412" stroke-width="3"/>
+<rect x="20" y="92" width="240" height="12" fill="#e7bd84" stroke="#3d2412" stroke-width="2.5"/>
+<g fill="#7a4a24" stroke="#3d2412" stroke-width="2"><circle cx="44" cy="110" r="5"/><circle cx="78" cy="110" r="5"/><circle cx="112" cy="110" r="5"/><circle cx="168" cy="110" r="5"/><circle cx="202" cy="110" r="5"/><circle cx="236" cy="110" r="5"/></g>
+<g stroke="#9a6534" stroke-width="2" opacity=".55" fill="none">
+<path d="M30,140 h40 M90,150 h30 M180,135 h50 M40,190 h30 M200,200 h40 M150,175 h25 M60,165 h20"/>
+</g>
+<path d="M114,238 L114,160 Q140,134 166,160 L166,238 Z" fill="#3b2412" stroke="#3d2412" stroke-width="3"/>
+<path d="M120,238 L120,163 Q140,144 160,163 L160,238 Z" fill="#5a3518"/>
+<rect x="40" y="140" width="34" height="26" rx="2" fill="#3b2412" stroke="#3d2412" stroke-width="3"/>
+<rect x="206" y="140" width="34" height="26" rx="2" fill="#3b2412" stroke="#3d2412" stroke-width="3"/>
+<g stroke="#8a5a2c" stroke-width="3"><line x1="40" y1="153" x2="74" y2="153"/><line x1="206" y1="153" x2="240" y2="153"/></g>
+<path d="M160,40 L160,20 L236,20 L236,40" fill="#c49254" stroke="#3d2412" stroke-width="3" stroke-linejoin="round"/>
+<g stroke="#5f8a30" stroke-width="5" stroke-linecap="round"><line x1="164" y1="18" x2="232" y2="18"/></g>
+<g stroke="#3d6e22" stroke-width="2" stroke-linecap="round"><path d="M166,14 l6,8 M176,14 l6,8 M186,14 l6,8 M196,14 l6,8 M206,14 l6,8 M216,14 l6,8 M226,14 l4,6"/></g>
+</svg>

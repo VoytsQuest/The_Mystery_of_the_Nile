@@ -1,0 +1,18 @@
+{
+  "name": "das-geheimnis-des-nils",
+  "private": true,
+  "version": "1.1.0",
+  "description": "Interaktives 2D-Lernabenteuer über das Alte Ägypten (Klasse 5)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "phaser": "3.90.0"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  }
+}

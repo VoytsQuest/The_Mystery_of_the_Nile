@@ -1,0 +1,219 @@
+{
+  "_hinweis": "Station 16 „Medizin und Magie“. Fachgrundlage: Buchvorlage S. 114–115. Heiler Sabu ist eine erfundene Figur.",
+  "npcName": "Heiler Sabu",
+  "npcTexture": "npc-heiler-gross",
+  "npcScale": 0.86,
+  "intro": [
+    {
+      "speaker": "Heiler Sabu",
+      "text": "Komm herein, {name}! Ich bin Sabu, Arzt und Priester. Unsere Ärzte sind weit über die Grenzen Ägyptens hinaus berühmt."
+    },
+    {
+      "speaker": "Heiler Sabu",
+      "text": "Ärzte lernen ihren Beruf oft vom Vater. Vorher besuchen sie die Schule im Palast oder im Tempel und studieren die alten Texte."
+    },
+    {
+      "speaker": "Heiler Sabu",
+      "text": "Wie heute gibt es Allgemeinärzte und Spezialisten. Heute ist viel los – hilf mir, die Kranken zum richtigen Arzt zu schicken!"
+    }
+  ],
+  "patients": {
+    "title": "Wer behandelt wen?",
+    "step": "Teil 1 von 4",
+    "text": "Ziehe jede Karte zum passenden Spezialisten (oder tippe Karte und Arzt nacheinander an).",
+    "targets": [
+      {
+        "key": "ic-knochen",
+        "label": "Chirurg"
+      },
+      {
+        "key": "ic-zahn",
+        "label": "Zahnarzt"
+      },
+      {
+        "key": "ic-auge",
+        "label": "Augenarzt"
+      }
+    ],
+    "cards": [
+      {
+        "text": "Ein Arbeiter von der Baustelle hat sich den Arm gebrochen.",
+        "target": 0,
+        "hint": "Chirurgen renken gebrochene Knochen ein."
+      },
+      {
+        "text": "Ein Kind hat Karies und Zahnweh.",
+        "target": 1,
+        "hint": "Wer kümmert sich um die Zähne?"
+      },
+      {
+        "text": "Ein Mann sieht schlecht und hat entzündete Augen.",
+        "target": 2,
+        "hint": "Manche Ärzte haben sich auf die Augen spezialisiert."
+      },
+      {
+        "text": "Eine Frau braucht einen Zahnersatz.",
+        "target": 1,
+        "hint": "Zahnärzte konnten sogar Zahnersatz herstellen."
+      }
+    ],
+    "order": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "done": "Sehr gut! Unfälle passierten vor allem auf den Baustellen. Die Ärzte behandelten auch Verletzungen und Abszesse und schlossen offene Wunden."
+  },
+  "remedyIntro": [
+    {
+      "speaker": "Heiler Sabu",
+      "text": "Jetzt brauche ich Heilmittel. Viele stammen aus Pflanzen."
+    },
+    {
+      "speaker": "Heiler Sabu",
+      "text": "Ich vermische sie mit Honig, Salz oder anderen Zutaten und gebe sie dann als Salbe, Sirup oder Pille."
+    }
+  ],
+  "remedies": {
+    "title": "Heilmittel aus Pflanzen",
+    "step": "Teil 2 von 4",
+    "text": "Welche 4 Pflanzen benutzten die ägyptischen Ärzte als Heilmittel?",
+    "need": 4,
+    "items": [
+      {
+        "key": "ic-feigen",
+        "label": "Feige",
+        "correct": true
+      },
+      {
+        "key": "ic-kartoffel",
+        "label": "Kartoffel",
+        "correct": false,
+        "why": "Die Kartoffel stammt aus Amerika und war in Ägypten unbekannt."
+      },
+      {
+        "key": "papyrus",
+        "label": "Papyrus",
+        "correct": true
+      },
+      {
+        "key": "ic-honig",
+        "label": "Honig",
+        "correct": false,
+        "why": "Honig ist keine Pflanze – aber die Heilmittel wurden mit Honig vermischt!"
+      },
+      {
+        "key": "ic-mohn",
+        "label": "Mohn",
+        "correct": true
+      },
+      {
+        "key": "ic-kakao",
+        "label": "Kakao",
+        "correct": false,
+        "why": "Kakao stammt aus Amerika und war in Ägypten unbekannt."
+      },
+      {
+        "key": "ic-weizen",
+        "label": "Weizen",
+        "correct": true
+      },
+      {
+        "key": "ic-zahn",
+        "label": "Zahn",
+        "correct": false,
+        "why": "Ein Zahn ist kein Heilmittel – das ist ein Fall für den Zahnarzt."
+      }
+    ],
+    "done": "Richtig: Feige, Papyrus, Mohn und Weizen. Sie wurden mit Honig, Salz oder anderen Dingen gemischt und als Salbe, Sirup oder Pille gegeben."
+  },
+  "truefalse": {
+    "title": "Stimmt das?",
+    "step": "Teil 3 von 4",
+    "text": "Was wussten die Ägypter über den Körper und über Krankheiten?",
+    "statements": [
+      {
+        "text": "Die Ägypter hielten das Herz für das wichtigste Organ.",
+        "true": true,
+        "explain": "Sie glaubten auch, dass Tränen, Urin, Blut und Luft in denselben Gefäßen durch den Körper transportiert werden."
+      },
+      {
+        "text": "Nach ägyptischer Meinung kamen Krankheiten nur von bösen Geistern.",
+        "true": false,
+        "explain": "Sie glaubten an böse Geister, machten aber auch schon unmäßige Ernährung verantwortlich: Sie verstopfe die Kanäle im Körper."
+      },
+      {
+        "text": "Die Ärzte wussten genau, wie das Gehirn und die Nerven funktionieren.",
+        "true": false,
+        "explain": "Über Organe, Muskeln, Nerven und das Gehirn wussten sie nur wenig."
+      },
+      {
+        "text": "Ein Mann wurde im Durchschnitt etwa 38 Jahre alt.",
+        "true": true,
+        "explain": "Frauen wurden im Durchschnitt nicht so alt, weil viele bei der Geburt ihrer Kinder starben. Auch die Kindersterblichkeit war hoch."
+      },
+      {
+        "text": "Konnte der Arzt nicht helfen, sprach er magische Formeln.",
+        "true": true,
+        "explain": "Magie spielte in der Heilkunst eine große Rolle."
+      }
+    ],
+    "done": "Klasse! Untersuchungen an Mumien zeigen übrigens: Viele Ägypter litten an Gelenkkrankheiten und Schäden der Wirbelsäule."
+  },
+  "amuletIntro": [
+    {
+      "speaker": "Heiler Sabu",
+      "text": "Zum Schutz vor Krankheiten tragen wir Amulette – als Schmuck um den Hals."
+    },
+    {
+      "speaker": "Heiler Sabu",
+      "text": "Kennst du die wichtigsten?"
+    }
+  ],
+  "amulets": {
+    "title": "Schützende Amulette",
+    "step": "Teil 4 von 4",
+    "text": "Tippe links auf ein Amulett und dann rechts auf seinen Namen.",
+    "left": [
+      {
+        "key": "hg-anch",
+        "label": ""
+      },
+      {
+        "key": "hg-udjat",
+        "label": ""
+      },
+      {
+        "key": "ic-skarabaeus",
+        "label": ""
+      }
+    ],
+    "right": [
+      "Lebenszeichen (Anch)",
+      "Auge des Horus",
+      "Skarabäus"
+    ],
+    "shuffle": [
+      1,
+      2,
+      0
+    ],
+    "hints": [
+      "Es sieht aus wie ein Kreuz mit einer Schlaufe oben.",
+      "Ein Auge mit einem geschwungenen Strich darunter.",
+      "Ein Käfer."
+    ],
+    "done": "Wunderbar! Diese Amulette sollten Krankheiten abwehren oder bekämpfen."
+  },
+  "outro": [
+    {
+      "speaker": "Heiler Sabu",
+      "text": "Du warst mir eine große Hilfe, {name}! Hier, nimm dieses Amulett zum Schutz auf deiner Reise."
+    },
+    {
+      "speaker": "Heiler Sabu",
+      "text": "Du hast nun alle 16 Stationen geschafft! Man erzählt sich, die verschwundene Schriftrolle sei tief in der großen Pyramide versteckt …"
+    }
+  ]
+}

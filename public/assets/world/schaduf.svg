@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 260" width="300" height="260">
+<!-- Schaduf: Hebelbaum zum Wasserschöpfen (Buch S. 41) -->
+<g stroke="#3d2412" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+<rect x="96" y="226" width="64" height="30" rx="3" fill="#b88a52"/>
+<path d="M108,228 L116,96 L128,96 L124,228 Z" fill="#8a5a2c"/>
+<path d="M134,228 L140,96 L152,96 L150,228 Z" fill="#7a4a24"/>
+<line x1="108" y1="98" x2="156" y2="98" stroke-width="6"/>
+<line x1="24" y1="150" x2="270" y2="40" stroke="#6b3f1d" stroke-width="10"/>
+<line x1="24" y1="150" x2="270" y2="40" stroke="#a26b36" stroke-width="5"/>
+<ellipse cx="34" cy="160" rx="22" ry="18" fill="#9c8a72"/>
+<line x1="262" y1="44" x2="262" y2="150" stroke-width="2"/>
+<path d="M244,150 Q262,186 280,150 Z" fill="#7a4a24"/>
+<ellipse cx="262" cy="150" rx="18" ry="5" fill="#5a3418"/>
+</g>
+</svg>

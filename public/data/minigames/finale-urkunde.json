@@ -1,0 +1,36 @@
+{
+  "_hinweis": "Texte der Abschluss-Urkunde.",
+  "title": "Urkunde",
+  "subtitle": "Das Geheimnis des Nils – Ein Lernabenteuer im Alten Ägypten",
+  "intro": "Hiermit wird feierlich bestätigt, dass",
+  "noName": "ein mutiges Kind",
+  "body": "als {figur} alle 16 Stationen im Alten Ägypten gemeistert und die verschwundene Schriftrolle wiedergefunden hat.",
+  "rankIntro": "und trägt von nun an den Ehrentitel",
+  "ranks": [
+    {
+      "min": 0.85,
+      "f": "Großmeisterin des Wissens",
+      "m": "Großmeister des Wissens"
+    },
+    {
+      "min": 0.65,
+      "f": "Meisterin des Wissens",
+      "m": "Meister des Wissens"
+    },
+    {
+      "min": 0,
+      "f": "Hüterin des Wissens",
+      "m": "Hüter des Wissens"
+    }
+  ],
+  "points": "Punkte",
+  "coins": "Goldmünzen",
+  "firstTry": "beim ersten Versuch richtig",
+  "animals": "Tiere entdeckt",
+  "rank": "Platz in der Bestenliste",
+  "dateLabel": "Ausgestellt am",
+  "signature": "Nebi",
+  "signatureLabel": "Schreiber des Pharaos",
+  "saveImage": "Als Bild speichern",
+  "continue": "Weiter"
+}

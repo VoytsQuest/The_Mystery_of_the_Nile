@@ -1,0 +1,90 @@
+/*
+ * BrandFooter – Stil. Farben/Schriften kommen über CSS-Variablen aus BrandFooter.js.
+ * Der Spielbereich (#game) endet über dem Footer: siehe .has-brand-footer unten.
+ */
+.brand-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 5;
+  box-sizing: border-box;
+  padding: 7px 16px calc(7px + env(safe-area-inset-bottom, 0px));
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.025), rgba(0, 0, 0, 0.18)),
+    var(--bf-bg, #1b120b);
+  border-top: 1px solid rgba(224, 176, 67, 0.38);
+  border-top: 1px solid color-mix(in srgb, var(--bf-accent, #e0b043) 38%, transparent);
+  color: var(--bf-text, #e8d6b0);
+  text-align: center;
+  user-select: none;
+  -webkit-user-select: none;
+  pointer-events: none; /* rein informativ, fängt keine Klicks ab */
+}
+
+.brand-footer__inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1px;
+  line-height: 1.15;
+}
+
+.brand-footer__brand {
+  font-family: var(--bf-font-display, Georgia, serif);
+  font-weight: 700;
+  font-size: 17px;
+  letter-spacing: 0.14em;
+  background: linear-gradient(180deg, #fbe7a4 0%, var(--bf-accent, #e0b043) 55%, #b8862f 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.brand-footer__slogan {
+  font-family: var(--bf-font-body, Georgia, serif);
+  font-size: 11.5px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  opacity: 0.85;
+}
+
+.brand-footer__copy {
+  font-family: var(--bf-font-body, Georgia, serif);
+  font-size: 10.5px;
+  opacity: 0.55;
+  letter-spacing: 0.02em;
+}
+
+.brand-footer__sep {
+  display: none;
+  color: var(--bf-accent, #e0b043);
+  opacity: 0.6;
+}
+
+/* Niedrige Bildschirme (Smartphones quer, kleine Tablets): alles in einer schmalen Zeile */
+@media (max-height: 560px) {
+  .brand-footer {
+    padding: 4px 12px calc(4px + env(safe-area-inset-bottom, 0px));
+  }
+  .brand-footer__inner {
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0 10px;
+  }
+  .brand-footer__brand { font-size: 13px; }
+  .brand-footer__slogan { font-size: 10px; letter-spacing: 0.16em; }
+  .brand-footer__copy { font-size: 9.5px; }
+  .brand-footer__sep { display: inline; }
+}
+
+/* Sehr schmale Geräte: etwas engere Laufweite, damit alles lesbar bleibt */
+@media (max-width: 420px) {
+  .brand-footer__slogan { letter-spacing: 0.12em; }
+}
+
+/* Spielbereich endet über dem Footer */
+.has-brand-footer #game {
+  bottom: var(--brand-footer-h, 0px);
+}

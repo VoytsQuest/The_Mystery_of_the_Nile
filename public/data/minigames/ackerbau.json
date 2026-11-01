@@ -1,0 +1,137 @@
+{
+  "_hinweis": "Station 6 „Ackerbau und Viehzucht“. Fachgrundlage: Buchvorlage S. 40–42. Bäuerin Tia ist eine erfundene Figur.",
+  "npcName": "Bäuerin Tia",
+  "npcTexture": "npc-baeuerin-gross",
+  "npcScale": 0.86,
+  "intro": [
+    {
+      "speaker": "Bäuerin Tia",
+      "text": "Hallo, {name}! Ich bin Tia. Auf unserem Hof gibt es immer viel zu tun."
+    },
+    {
+      "speaker": "Bäuerin Tia",
+      "text": "Wie gut unsere Ernte wird, hängt vom Nilhochwasser ab. Der Schlamm, den es zurücklässt, macht die Felder fruchtbar."
+    },
+    {
+      "speaker": "Bäuerin Tia",
+      "text": "Wir halten auch Tiere: Ziegen, Schafe, Schweine, Rinder, Enten, Tauben und Gänse. Der Esel trägt unsere Lasten."
+    },
+    {
+      "speaker": "Bäuerin Tia",
+      "text": "Hilfst du mir? Zuerst müssen wir wissen, was wir anbauen."
+    }
+  ],
+  "plants": {
+    "title": "Minispiel: Der Bauernhof",
+    "step": "Teil 1 von 3",
+    "text": "Welche Pflanzen bauten die ägyptischen Bauern an? Wähle die vier richtigen aus.",
+    "need": 4,
+    "items": [
+      {
+        "key": "ic-gerste",
+        "label": "Gerste",
+        "correct": true,
+        "why": ""
+      },
+      {
+        "key": "ic-kartoffel",
+        "label": "Kartoffel",
+        "correct": false,
+        "why": "Die Kartoffel stammt aus Amerika. Nach Ägypten kam sie erst viele Jahrhunderte später."
+      },
+      {
+        "key": "ic-zwiebel",
+        "label": "Zwiebel",
+        "correct": true,
+        "why": ""
+      },
+      {
+        "key": "ic-mais",
+        "label": "Mais",
+        "correct": false,
+        "why": "Mais stammt aus Amerika. Die alten Ägypter kannten ihn noch nicht."
+      },
+      {
+        "key": "ic-melone",
+        "label": "Melone",
+        "correct": true,
+        "why": ""
+      },
+      {
+        "key": "ic-tomate",
+        "label": "Tomate",
+        "correct": false,
+        "why": "Die Tomate stammt aus Amerika. Die alten Ägypter kannten sie noch nicht."
+      },
+      {
+        "key": "ic-kakao",
+        "label": "Kakao",
+        "correct": false,
+        "why": "Kakao stammt aus Amerika. Die alten Ägypter kannten ihn noch nicht."
+      },
+      {
+        "key": "ic-datteln",
+        "label": "Datteln",
+        "correct": true,
+        "why": ""
+      }
+    ],
+    "done": "Richtig! Die Bauern bauten Getreide an – vor allem Gerste und Weizen –, dazu Gemüse wie Zwiebeln und Lauch und Obst wie Melonen, Trauben, Datteln und Feigen. Aus Flachs machten sie Stoffe und Seile."
+  },
+  "schaduf": {
+    "title": "Bewässern mit dem Schaduf",
+    "step": "Teil 2 von 3",
+    "text": "In Ägypten regnet es so gut wie nie. Die Felder müssen bewässert werden! Hebe mit dem Schaduf Wasser aus dem Nil in den Kanal. Tippe auf „Wasser schöpfen“, bis alle Felder grün sind.",
+    "scoops": 8,
+    "done": "Geschafft! Der Schaduf ist ein Hebelbaum: An einem Ende hängt ein Schöpfeimer, am anderen ein Gegengewicht. Diese Erfindung war eine enorme Arbeitserleichterung – sie wird noch heute verwendet."
+  },
+  "harvest": {
+    "title": "Die Ernte",
+    "step": "Teil 3 von 3",
+    "text": "Von Mitte März bis Ende Juni wird geerntet. Bringe die Arbeitsschritte in die richtige Reihenfolge.",
+    "items": [
+      {
+        "text": "Getreide mit der Sichel schneiden",
+        "hint": "Zuerst wird das Getreide knapp unter der Ähre abgeschnitten."
+      },
+      {
+        "text": "Ähren auf dem Dreschboden verteilen",
+        "hint": "Die abgeschnittenen Ähren kommen auf den Dreschboden."
+      },
+      {
+        "text": "Rinder trampeln die Ähren",
+        "hint": "So trennt sich das Korn von der Ähre."
+      },
+      {
+        "text": "Körner in die Luft werfen",
+        "hint": "Dabei löst sich die dünne Schale vom Korn."
+      },
+      {
+        "text": "Korn in die Kornkammer bringen",
+        "hint": "Das gereinigte Korn wird zum Schluss gelagert."
+      }
+    ],
+    "shuffle": [
+      3,
+      0,
+      4,
+      2,
+      1
+    ],
+    "done": "Super! Die Sichel war aus dem Kiefer eines Nilpferds gemacht – mit scharfkantigem Feuerstein zum Schneiden. Später gab es Klingen aus Bronze und dann aus Eisen."
+  },
+  "outro": [
+    {
+      "speaker": "Bäuerin Tia",
+      "text": "Danke, {name}! Leider gibt es auch schlechte Ernten."
+    },
+    {
+      "speaker": "Bäuerin Tia",
+      "text": "Wenn das Hochwasser schwach ist, werden nur wenige Felder bewässert. Und Vögel, Nilpferde, Heuschrecken und Mäuse fressen die Pflanzen."
+    },
+    {
+      "speaker": "Bäuerin Tia",
+      "text": "Gegen die Vögel stellen wir Vogelscheuchen auf. Geh weiter zum Fischerhafen am Ostufer!"
+    }
+  ]
+}

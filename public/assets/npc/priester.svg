@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 300" width="170" height="300">
+<!-- Priester Hapu – vorläufige NPC-Grafik: kahlgeschoren, langes Leinengewand, Leopardenfell -->
+<defs>
+<linearGradient id="skin" x1="0" x2="1"><stop offset="0" stop-color="#b8743f"/><stop offset=".55" stop-color="#c98652"/><stop offset="1" stop-color="#9c5f31"/></linearGradient>
+<linearGradient id="robe" x1="0" x2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".7" stop-color="#f3ead6"/><stop offset="1" stop-color="#d9c9a4"/></linearGradient>
+<pattern id="leo" width="22" height="22" patternUnits="userSpaceOnUse"><rect width="22" height="22" fill="#e2a64a"/><circle cx="6" cy="6" r="3.4" fill="#5a3418"/><circle cx="16" cy="15" r="3.4" fill="#5a3418"/><circle cx="17" cy="4" r="2" fill="#5a3418"/></pattern>
+</defs>
+<g stroke="#3d2412" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+<path d="M52,292 Q52,281 64,281 L80,281 Q84,292 78,294 L56,294 Q52,294 52,292 Z" fill="#c9a46a"/>
+<path d="M92,281 L110,281 Q120,283 118,291 Q116,295 110,295 L92,294 Q88,288 92,281 Z" fill="#c9a46a"/>
+<path d="M50,96 Q86,84 120,96 L132,282 Q85,292 38,282 Z" fill="url(#robe)"/>
+<path d="M68,112 L58,276 M86,104 L86,284 M104,112 L114,276" fill="none" stroke="#d8cbae" stroke-width="2"/>
+<!-- Leopardenfell über der Schulter -->
+<path d="M58,96 L116,98 L122,170 Q96,186 72,168 Z" fill="url(#leo)"/>
+<path d="M120,166 Q126,182 118,190 M74,168 Q66,182 72,192" fill="none"/>
+<path d="M50,100 Q36,124 40,160 L54,162 L60,126 Z" fill="url(#skin)"/>
+<circle cx="47" cy="166" r="8" fill="url(#skin)"/>
+<!-- Räuchergefäß -->
+<path d="M120,104 Q138,116 140,140 L128,150 L118,136 Z" fill="url(#skin)"/>
+<line x1="130" y1="148" x2="156" y2="150" stroke="#c8901f" stroke-width="5"/>
+<path d="M150,140 h14 v12 h-14 z" fill="#e0b043"/>
+<path d="M76,78 L76,96 L94,96 L94,78 Z" fill="url(#skin)"/>
+<ellipse cx="59" cy="52" rx="6" ry="9" fill="#b8743f"/>
+<ellipse cx="111" cy="52" rx="6" ry="9" fill="#9c5f31"/>
+<path d="M60,46 Q60,12 85,10 Q110,12 110,46 Q110,74 85,82 Q60,74 60,46 Z" fill="url(#skin)"/>
+</g>
+<path d="M157,136 q-6,-10 2,-18 q6,-8 0,-16" stroke="#9a9a9a" stroke-width="3" fill="none" opacity=".7"/>
+<g stroke="#3d2412" stroke-linecap="round" fill="none">
+<path d="M70,42 q7,-4 13,-1 M89,41 q7,-3 13,1" stroke-width="3"/>
+<path d="M85,50 q-3,8 1,11" stroke-width="2"/>
+<path d="M78,66 q7,4 14,0" stroke-width="2.4"/>
+</g>
+<g fill="#1b120b"><ellipse cx="76" cy="49" rx="3.2" ry="4"/><ellipse cx="95" cy="49" rx="3.2" ry="4"/></g>
+<g fill="#fff"><circle cx="77" cy="47.6" r="1.1"/><circle cx="96" cy="47.6" r="1.1"/></g>
+<path d="M64,18 Q82,10 100,14" stroke="#fff" stroke-width="3" opacity=".4" fill="none" stroke-linecap="round"/>
+</svg>

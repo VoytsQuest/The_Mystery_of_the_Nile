@@ -1,0 +1,147 @@
+{
+  "_hinweis": "Station 2 „Der Pharao als Gottkönig“. Fachgrundlage: Buchvorlage S. 20–21. Bildkarten aus der Referenzgrafik von Level 2. Der Wesir ist eine Figur ohne Namen.",
+  "npcName": "Wesir",
+  "npcTexture": "npc-wesir-gross",
+  "npcScale": 0.86,
+  "intro": [
+    {
+      "speaker": "Wesir",
+      "text": "Willkommen im Königspalast, {name}. Ich bin der Wesir – nach dem Pharao der mächtigste Mann im Land."
+    },
+    {
+      "speaker": "Wesir",
+      "text": "Der Pharao ist nicht nur ein König. Er ist zugleich Mensch und Gott. Die Menschen glauben, dass er der Sohn des Sonnengottes Re ist."
+    },
+    {
+      "speaker": "Wesir",
+      "text": "Er gilt auch als Verkörperung des Falkengottes Horus. Als Hohepriester dient er den Göttern in den Tempeln."
+    },
+    {
+      "speaker": "Wesir",
+      "text": "Das Wort „Pharao“ kommt vom ägyptischen „Per'aa“. Es bedeutet „Großes Haus“ – erst später nannte man den König selbst so."
+    },
+    {
+      "speaker": "Wesir",
+      "text": "Seine Macht zeigt der Pharao durch besondere Zeichen. Erkennst du sie?"
+    }
+  ],
+  "select": {
+    "title": "Minispiel: Symbole der Macht",
+    "step": "Teil 1 von 2",
+    "text": "Welche Zeichen trägt oder benutzt der Pharao, um seine Herrschaft zu zeigen? Wähle die vier richtigen aus.",
+    "need": 4,
+    "items": [
+      {
+        "key": "s2-nemes",
+        "label": "Nemes-Kopftuch",
+        "correct": true,
+        "why": ""
+      },
+      {
+        "key": "s2-krummstab",
+        "label": "Krummstab und Geißel",
+        "correct": true,
+        "why": ""
+      },
+      {
+        "key": "s2-schreibtafel",
+        "label": "Schreibtafel",
+        "correct": false,
+        "why": "Damit arbeiten die Schreiber – sie ist kein Herrschaftszeichen."
+      },
+      {
+        "key": "s2-thron",
+        "label": "Thron",
+        "correct": true,
+        "why": ""
+      },
+      {
+        "key": "s2-waage",
+        "label": "Waage",
+        "correct": false,
+        "why": "Mit der Waage wiegt man Waren ab. Sie gehört nicht zu den Zeichen des Königs."
+      },
+      {
+        "key": "s2-faecher",
+        "label": "Federfächer",
+        "correct": true,
+        "why": ""
+      },
+      {
+        "key": "s2-pyramide",
+        "label": "Pyramide",
+        "correct": false,
+        "why": "Die Pyramide ist ein Grabmal für den Pharao – aber kein Zeichen, das er trägt oder benutzt."
+      },
+      {
+        "key": "s2-schwert",
+        "label": "Schwert",
+        "correct": false,
+        "why": "Waffen tragen die Soldaten. Die königlichen Zeichen sind Krummstab und Geißel."
+      },
+      {
+        "key": "s2-krokodil",
+        "label": "Krokodil",
+        "correct": false,
+        "why": "Das Krokodil ist das Tier des Gottes Sobek – kein Zeichen der Herrschaft."
+      }
+    ],
+    "done": "Richtig! Der Pharao zeigt sich nie mit bloßem Haupt. Krummstab und Geißel sind die königlichen Insignien. Er sitzt auf dem Thron, und Diener tragen Federfächer neben ihm."
+  },
+  "crowns": {
+    "title": "Die Kronen des Pharaos",
+    "step": "Teil 2 von 2",
+    "text": "Der Pharao besitzt mehrere Kronen. Tippe links eine Krone an und dann rechts ihre Bedeutung.",
+    "left": [
+      {
+        "key": "krone-weiss",
+        "label": "Weiße Krone"
+      },
+      {
+        "key": "krone-rot",
+        "label": "Rote Krone"
+      },
+      {
+        "key": "krone-doppel",
+        "label": "Doppelkrone"
+      },
+      {
+        "key": "krone-blau",
+        "label": "Blaue Krone"
+      }
+    ],
+    "right": [
+      "Oberägypten",
+      "Unterägypten",
+      "das vereinigte Reich",
+      "Kriegshelm"
+    ],
+    "shuffle": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "hints": [
+      "Die weiße Krone steht für den Süden – also das obere Niltal.",
+      "Die rote Krone steht für den Norden mit dem Delta.",
+      "Sie verbindet zwei Kronen – also auch zwei Länder.",
+      "Diese Krone aus Leder trug der Pharao im Krieg."
+    ],
+    "done": "Super! Die Doppelkrone zeigt: Ober- und Unterägypten sind ein Reich. An der Krone sitzt die Uräusschlange – eine Kobra, die den Pharao beschützen soll."
+  },
+  "outro": [
+    {
+      "speaker": "Wesir",
+      "text": "Sehr gut, {name}! Der Pharao lebt nach der Ordnung der Göttin Maat. Sie steht für Wahrheit und Gerechtigkeit."
+    },
+    {
+      "speaker": "Wesir",
+      "text": "Gekrönt wird der Pharao in Memphis. Die Priester überreichen ihm dort die Zeichen seiner Macht."
+    },
+    {
+      "speaker": "Wesir",
+      "text": "Nun weißt du, warum alle Ägypter dem Pharao folgen. Geh weiter zum Verwaltungshaus – dort siehst du, wie das Reich regiert wird."
+    }
+  ]
+}

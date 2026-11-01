@@ -1,0 +1,213 @@
+{
+  "_hinweis": "Station 13 „Hieroglyphen – mit Bildzeichen schreiben“. Fachgrundlage: Buchvorlage S. 108–109. Tempelschreiber Kenna ist eine erfundene Figur. Die Hieroglyphen-Bilder stammen aus der bereitgestellten Grafik. Die Regel „Menschen und Tiere schauen zum Anfang der Zeile“ ergänzt das Buchbeispiel mit dem Schilfrohr (bitte prüfen).",
+  "npcName": "Tempelschreiber Kenna",
+  "npcTexture": "npc-tempelschreiber-gross",
+  "npcScale": 0.86,
+  "intro": [
+    {
+      "speaker": "Tempelschreiber Kenna",
+      "text": "Willkommen im Schrifttempel, {name}! Ich bin Kenna, Schreiber dieses Tempels."
+    },
+    {
+      "speaker": "Tempelschreiber Kenna",
+      "text": "Siehst du die Wände? Das sind Hieroglyphen – heilige Zeichen. Jedes Bildzeichen stellt etwas aus dem täglichen Leben dar: einen Mann, ein Auge, ein Schilfrohr …"
+    },
+    {
+      "speaker": "Tempelschreiber Kenna",
+      "text": "Nach unserem Glauben hat der Gott Thot die Schrift zu den Menschen gebracht. Willst du lernen, sie zu lesen?"
+    }
+  ],
+  "signs": {
+    "title": "Bildzeichen aus dem Alltag",
+    "step": "Teil 1 von 4",
+    "text": "Tippe links auf ein Zeichen und dann rechts auf seine Bedeutung.",
+    "left": [
+      {
+        "key": "hg-arm",
+        "label": ""
+      },
+      {
+        "key": "hg-brot",
+        "label": ""
+      },
+      {
+        "key": "hg-wasser",
+        "label": ""
+      },
+      {
+        "key": "hg-teich",
+        "label": ""
+      },
+      {
+        "key": "hg-sonne",
+        "label": ""
+      }
+    ],
+    "right": [
+      "Arm",
+      "Brot",
+      "Wasser (Fluss)",
+      "Wasser (Teich)",
+      "Sonne"
+    ],
+    "shuffle": [
+      2,
+      4,
+      0,
+      3,
+      1
+    ],
+    "hints": [
+      "Man sieht eine Hand und einen Unterarm.",
+      "Ein halbrunder Laib, wie frisch aus dem Ofen.",
+      "Kleine Wellen, die sich bewegen – wie in einem Fluss.",
+      "Ein Becken voller Wasser mit festem Rand.",
+      "Eine runde Scheibe, die am Himmel leuchtet."
+    ],
+    "done": "Sehr gut! Aber Vorsicht: Ein Zeichen kann ein ganzes Wort bedeuten oder nur einen Laut. Ein kleiner Strich neben dem Zeichen zeigt: Hier ist das Wort gemeint."
+  },
+  "directionIntro": [
+    {
+      "speaker": "Tempelschreiber Kenna",
+      "text": "Hieroglyphen kann man in verschiedene Richtungen schreiben: von links nach rechts, von rechts nach links – oder sogar von oben nach unten."
+    },
+    {
+      "speaker": "Tempelschreiber Kenna",
+      "text": "Wie findet man die Leserichtung heraus? Achte darauf, wohin Menschen und Tiere schauen: Sie blicken immer zum Anfang der Zeile."
+    }
+  ],
+  "direction": {
+    "title": "In welche Richtung liest man?",
+    "questions": [
+      {
+        "step": "Teil 2 von 4 · Zeile 1 von 3",
+        "line": {
+          "glyphs": [
+            "falke",
+            "mann",
+            "brot",
+            "ibis"
+          ],
+          "face": "R"
+        },
+        "q": "Schau dir die Zeile auf dem Papyrus an. Wohin schauen der Falke und der Mann? In welche Richtung liest man?",
+        "options": [
+          "Von links nach rechts",
+          "Von rechts nach links"
+        ],
+        "correct": 1,
+        "hint": "Die Figuren schauen nach rechts – dort fängt die Zeile an.",
+        "explain": "Richtig! Die Zeichen schauen nach rechts, also beginnt man rechts und liest von rechts nach links."
+      },
+      {
+        "step": "Teil 2 von 4 · Zeile 2 von 3",
+        "line": {
+          "glyphs": [
+            "frau",
+            "schakal",
+            "wasser",
+            "kobra"
+          ],
+          "face": "L"
+        },
+        "q": "Und diese Zeile? Wohin schauen die Frau und der Schakal?",
+        "options": [
+          "Von links nach rechts",
+          "Von rechts nach links"
+        ],
+        "correct": 0,
+        "hint": "Diesmal schauen alle nach links.",
+        "explain": "Genau! Die Zeichen schauen nach links, also liest man von links nach rechts."
+      },
+      {
+        "step": "Teil 2 von 4 · Zeile 3 von 3",
+        "line": {
+          "glyphs": [
+            "geier",
+            "anch",
+            "eule",
+            "brot"
+          ],
+          "face": "R",
+          "vertical": true
+        },
+        "q": "Diese Zeichen stehen in einer Spalte untereinander – so wie auf den Säulen und Tempelwänden. Wie liest man sie?",
+        "options": [
+          "Von oben nach unten",
+          "Von unten nach oben"
+        ],
+        "correct": 0,
+        "hint": "Man beginnt am oberen Ende der Spalte.",
+        "explain": "Richtig! Spalten liest man von oben nach unten. So stehen die Hieroglyphen auch auf den Säulen im Palast und an den Tempeln."
+      }
+    ]
+  },
+  "scripts": {
+    "title": "Die Schriften der Ägypter",
+    "step": "Teil 3 von 4",
+    "text": "Bringe die Schriften in die Reihenfolge, in der sie entstanden sind.",
+    "items": [
+      {
+        "text": "Hieroglyphen (um 3100 v. Chr.)",
+        "hint": "Die heiligen Bildzeichen kamen zuerst."
+      },
+      {
+        "text": "Hieratische Schrift: vereinfachte Zeichen",
+        "hint": "Für Alltag, Verwaltung und Buchführung wurden die Zeichen vereinfacht."
+      },
+      {
+        "text": "Demotische Schrift: noch einfacher",
+        "hint": "Die hieratische Schrift wurde im Lauf der Zeit weiter vereinfacht."
+      },
+      {
+        "text": "Koptische Schrift: mit griechischen Buchstaben",
+        "hint": "Sie entstand, nachdem sich die Griechen in Ägypten niedergelassen hatten."
+      }
+    ],
+    "shuffle": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "done": "Super! Die koptische Schrift entstand, als sich die Griechen um 630 v. Chr. in Ägypten niederließen. Sie half später, die Hieroglyphen zu entschlüsseln."
+  },
+  "truefalse": {
+    "title": "Stimmt das?",
+    "step": "Teil 4 von 4",
+    "text": "Was weißt du jetzt über die Hieroglyphen?",
+    "statements": [
+      {
+        "text": "Die Ägypter haben die Schrift erfunden.",
+        "true": false,
+        "explain": "Die Schrift entstand um 3300 v. Chr. im Zweistromland, östlich von Ägypten. Die Hieroglyphen tauchten etwas später auf, um 3100 v. Chr."
+      },
+      {
+        "text": "Hieroglyphen wurden auch für Einkaufslisten und die Buchführung benutzt.",
+        "true": false,
+        "explain": "Hieroglyphen waren heilige Zeichen für religiöse Texte und Grab- oder Tempelinschriften. Im Alltag benutzte man die hieratische Schrift."
+      },
+      {
+        "text": "Im Alten Reich gab es etwa 750 verschiedene Zeichen, zur Zeit Kleopatras etwa 2500.",
+        "true": true,
+        "explain": "Im Lauf der Jahrhunderte fügten die Schreiber immer mehr Zeichen hinzu."
+      },
+      {
+        "text": "Ein Bildzeichen kann für ein Wort oder für einen Laut stehen.",
+        "true": true,
+        "explain": "Das macht die Schrift so schwierig: Das Bild einer Ente kann das Wort „Ente“ bedeuten oder nur einen Laut."
+      }
+    ],
+    "done": "Ausgezeichnet! Du kannst schon fast wie ein Schreiber denken."
+  },
+  "outro": [
+    {
+      "speaker": "Tempelschreiber Kenna",
+      "text": "Wunderbar, {name}! Wenn du mehr über das Schreiben lernen willst, besuche die Schreiberschule im Delta."
+    },
+    {
+      "speaker": "Tempelschreiber Kenna",
+      "text": "Dort unterrichtet Schulmeister Bak. Aber Vorsicht – er ist streng!"
+    }
+  ]
+}

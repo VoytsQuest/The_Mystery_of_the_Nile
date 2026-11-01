@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 300" width="170" height="300">
+<!-- Wesir – vorläufige NPC-Grafik: langes Gewand, mit einem Band um den Hals gehalten (Buch S. 25) -->
+<defs>
+<linearGradient id="skin" x1="0" x2="1"><stop offset="0" stop-color="#a8673a"/><stop offset=".55" stop-color="#bd7a48"/><stop offset="1" stop-color="#8e542c"/></linearGradient>
+<linearGradient id="robe" x1="0" x2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset=".65" stop-color="#efe3c8"/><stop offset="1" stop-color="#d2bf98"/></linearGradient>
+</defs>
+<g stroke="#3d2412" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+<path d="M52,292 Q52,281 64,281 L80,281 Q84,292 78,294 L56,294 Q52,294 52,292 Z" fill="#7a4a24"/>
+<path d="M92,281 L110,281 Q120,283 118,291 Q116,295 110,295 L92,294 Q88,288 92,281 Z" fill="#7a4a24"/>
+<!-- Langes Gewand bis zu den Knöcheln -->
+<path d="M50,96 Q86,84 120,96 L134,282 Q85,292 36,282 Z" fill="url(#robe)"/>
+<path d="M66,110 L56,276 M86,104 L86,284 M104,110 L114,276" fill="none" stroke="#d2c19c" stroke-width="2"/>
+<!-- Band um den Hals -->
+<path d="M62,96 L85,150 L108,96" fill="none" stroke="#8a5a2c" stroke-width="4"/>
+<circle cx="85" cy="150" r="6" fill="#e0b043"/>
+<!-- Arme mit Schriftrolle -->
+<path d="M50,100 Q36,124 40,160 L54,162 L60,126 Z" fill="url(#robe)"/>
+<path d="M120,100 Q140,120 136,150 L118,158 L112,140 L122,134 Z" fill="url(#robe)"/>
+<circle cx="47" cy="166" r="8" fill="url(#skin)"/>
+<rect x="104" y="146" width="40" height="20" rx="9" fill="#f1dfb3" transform="rotate(-20 124 156)"/>
+<circle cx="116" cy="158" r="7" fill="url(#skin)"/>
+<!-- Kopf: kahl, Halskragen -->
+<path d="M76,78 L76,96 L94,96 L94,78 Z" fill="url(#skin)"/>
+<path d="M60,92 Q85,112 110,92 Q100,86 85,86 Q70,86 60,92 Z" fill="#2f6aa6"/>
+<path d="M64,94 Q85,106 106,94" fill="none" stroke="#e0b043" stroke-width="3"/>
+<ellipse cx="59" cy="52" rx="6" ry="9" fill="#a8673a"/>
+<ellipse cx="111" cy="52" rx="6" ry="9" fill="#8e542c"/>
+<path d="M60,46 Q60,12 85,10 Q110,12 110,46 Q110,74 85,82 Q60,74 60,46 Z" fill="url(#skin)"/>
+</g>
+<g stroke="#3d2412" stroke-linecap="round" fill="none">
+<path d="M70,42 q7,-4 13,-1 M89,41 q7,-3 13,1" stroke-width="3"/>
+<path d="M85,50 q-3,8 1,11" stroke-width="2"/>
+<path d="M78,66 q7,3 14,0" stroke-width="2.4"/>
+<path d="M66,26 Q85,18 104,26" stroke-width="1.5" opacity=".5"/>
+</g>
+<g fill="#1b120b"><ellipse cx="76" cy="49" rx="3.2" ry="4"/><ellipse cx="95" cy="49" rx="3.2" ry="4"/></g>
+<g fill="#fff"><circle cx="77" cy="47.6" r="1.1"/><circle cx="96" cy="47.6" r="1.1"/></g>
+<path d="M64,18 Q82,10 100,14" stroke="#fff" stroke-width="3" opacity=".35" fill="none" stroke-linecap="round"/>
+</svg>

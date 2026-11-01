@@ -1,0 +1,139 @@
+{
+  "_hinweis": "Station 5 „Die ägyptische Gesellschaft“. Fachgrundlage: Buchvorlage S. 38–39. Priester Hapu ist eine erfundene Figur. Die Pyramide ist eine vereinfachte Darstellung; die Stufen sind bewusst nur nummeriert.",
+  "npcName": "Priester Hapu",
+  "npcTexture": "npc-priester-gross",
+  "npcScale": 0.86,
+  "intro": [
+    {
+      "speaker": "Priester Hapu",
+      "text": "Sei gegrüßt, {name}. Ich bin Hapu, Priester im Tempel dieses Dorfes."
+    },
+    {
+      "speaker": "Priester Hapu",
+      "text": "Die ägyptische Gesellschaft ist in Klassen unterteilt. Es gibt große Unterschiede zwischen Arm und Reich."
+    },
+    {
+      "speaker": "Priester Hapu",
+      "text": "Der Pharao besitzt alle Reichtümer und hat die absolute Macht. Nur eine kleine Gruppe hat besondere Vorrechte."
+    },
+    {
+      "speaker": "Priester Hapu",
+      "text": "Zu welcher Klasse man gehört, ist meist schon bei der Geburt festgelegt."
+    },
+    {
+      "speaker": "Priester Hapu",
+      "text": "Ordne die Menschen in die Gesellschaftspyramide ein. Ganz oben steht nur einer."
+    }
+  ],
+  "pyramid": {
+    "title": "Die Gesellschaftspyramide",
+    "step": "Teil 1 von 2",
+    "text": "Ziehe jede Person auf die passende Stufe – oder tippe erst die Person und dann die Stufe an. Stufe 1 ist die Spitze.",
+    "cards": [
+      {
+        "text": "Pharao",
+        "zone": 0,
+        "hint": "Er besitzt alle Reichtümer und hat die absolute Macht."
+      },
+      {
+        "text": "Wesir",
+        "zone": 1,
+        "hint": "Wesire gehören zum Adel und bilden den Hofstaat des Königs."
+      },
+      {
+        "text": "Königliche Familie",
+        "zone": 1,
+        "hint": "Die Mitglieder der königlichen Familie gehören zum Adel."
+      },
+      {
+        "text": "Schreiber",
+        "zone": 2,
+        "hint": "Schreiber sind Beamte: Sie lesen, schreiben und treiben Steuern ein."
+      },
+      {
+        "text": "Priester",
+        "zone": 2,
+        "hint": "Priester genießen hohes Ansehen, gehören aber nicht zum Adel."
+      },
+      {
+        "text": "Handwerker",
+        "zone": 2,
+        "hint": "Maler, Bildhauer und Goldschmiede arbeiten für Tempel und Paläste."
+      },
+      {
+        "text": "Fellache (Bauer)",
+        "zone": 3,
+        "hint": "Die Bauern sind die große Mehrheit – sie besitzen ihr Land nicht selbst."
+      },
+      {
+        "text": "Diener",
+        "zone": 3,
+        "hint": "Den ärmsten Ägyptern bleibt oft nur, den Adligen zu dienen."
+      },
+      {
+        "text": "Sklave",
+        "zone": 3,
+        "hint": "Sklaven waren meist Kriegsgefangene aus fremden Ländern."
+      }
+    ],
+    "order": [
+      3,
+      6,
+      0,
+      8,
+      1,
+      4,
+      7,
+      2,
+      5
+    ],
+    "done": "Richtig! Der Pharao steht an der Spitze. Es folgen die Adligen, dann Schreiber, Priester und Handwerker. Fellachen, Diener und Sklaven gehören zu den unteren Schichten – sie sind die große Mehrheit der Bevölkerung."
+  },
+  "truefalse": {
+    "title": "Stimmt das?",
+    "step": "Teil 2 von 2",
+    "text": "Lies jede Aussage über das Leben der Menschen. Stimmt sie?",
+    "statements": [
+      {
+        "text": "Die Kinder von Bauern konnten leicht Schreiber werden.",
+        "true": false,
+        "explain": "Die Kinder der Schreiber konnten Schreiber werden. Kinder von Dienern und Fellachen hatten kaum eine Chance auf einen Aufstieg."
+      },
+      {
+        "text": "Die Fellachen besaßen ihre Felder selbst.",
+        "true": false,
+        "explain": "Das ganze Land gehörte dem Pharao. Die Bauern waren beim König, bei Adligen oder Priestern angestellt und bekamen einen Teil der Ernte."
+      },
+      {
+        "text": "Diener durften ihren Arbeitgeber verlassen.",
+        "true": true,
+        "explain": "Diener konnten jederzeit gehen – doch häufig fehlte ihnen das Geld dazu. Sklaven dagegen durften ihren Herrn nicht verlassen."
+      },
+      {
+        "text": "Sklaven waren meist Kriegsgefangene aus fremden Ländern.",
+        "true": true,
+        "explain": "Sie wurden auf Feldzügen in Nubien, Palästina, Syrien oder in der Libyschen Wüste gefangen genommen."
+      },
+      {
+        "text": "Das Amt des Priesters wurde meist vom Vater an den Sohn vererbt.",
+        "true": true,
+        "explain": "Jeder Priester gehörte zu einem bestimmten Tempel. Das Amt ging meist vom Vater an den Sohn."
+      }
+    ],
+    "done": "Sehr gut! Weil der Glaube an die Götter tief verwurzelt war, nahmen die meisten Ägypter ihre Lebensumstände hin und lehnten sich nicht gegen die Mächtigen auf."
+  },
+  "outro": [
+    {
+      "speaker": "Priester Hapu",
+      "text": "Gut gemacht, {name}! Adlige wohnten in prächtigen Häusern mit vielen Dienern."
+    },
+    {
+      "speaker": "Priester Hapu",
+      "text": "Die Bauern dagegen bekamen nur einen Teil der Ernte. Das reichte nicht immer, um die Familie zu ernähren."
+    },
+    {
+      "speaker": "Priester Hapu",
+      "text": "Besuche als Nächstes den Bauernhof im Norden. Dort siehst du, wie die Fellachen arbeiten."
+    }
+  ]
+}

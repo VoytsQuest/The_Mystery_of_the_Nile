@@ -1,0 +1,245 @@
+{
+  "_hinweis": "Station 9 „Der Tauschhandel und die Steuerlast“. Fachgrundlage: Buchvorlage S. 56–57. Händlerin Meret ist eine erfundene Figur. Die Warenwerte in Runde 2 und 3 sowie die Steueranteile in den Rechenaufgaben sind für das Spiel ausgedachte Beispielzahlen und werden im Spiel als solche gekennzeichnet.",
+  "npcName": "Händlerin Meret",
+  "npcTexture": "npc-haendlerin-gross",
+  "npcScale": 0.86,
+  "intro": [
+    {
+      "speaker": "Händlerin Meret",
+      "text": "Willkommen auf dem großen Markt, {name}! Ich bin Meret, die Händlerin."
+    },
+    {
+      "speaker": "Händlerin Meret",
+      "text": "Münzen gibt es bei uns noch nicht. Die kamen erst viel später auf. Wir tauschen Waren gegen Waren."
+    },
+    {
+      "speaker": "Händlerin Meret",
+      "text": "Ich nehme dein Angebot an, wenn der Wert stimmt und ich deine Ware gebrauchen kann. Und natürlich feilschen wir dabei!"
+    },
+    {
+      "speaker": "Händlerin Meret",
+      "text": "Damit wir den Wert vergleichen können, rechnen wir mit einem Metallgewicht: dem Deben. Hilf mir beim Tauschen!"
+    }
+  ],
+  "trade": {
+    "title": "Der große Markt",
+    "empty": "Lege zuerst Waren auf die rechte Waagschale. Tippe dazu auf eine Ware.",
+    "tooLittle": "Zu wenig: {sum} von {target} Deben. Es fehlen noch {diff} Deben. Lege etwas dazu.",
+    "tooMuch": "Zu viel: {sum} statt {target} Deben. Du würdest {diff} Deben verschenken! Tippe eine Ware auf der Waage an, um sie wieder herunterzunehmen.",
+    "rounds": [
+      {
+        "step": "Tausch 1 von 3",
+        "text": "Ein Haus ist 10 Deben wert. Lege Waren mit genau demselben Wert auf die Waage. (Beispiel aus dem Buch)",
+        "target": {
+          "icon": "haus",
+          "label": "Haus",
+          "value": 10
+        },
+        "goods": [
+          {
+            "icon": "tuch",
+            "label": "Tuch",
+            "value": 3,
+            "count": 2
+          },
+          {
+            "icon": "bett",
+            "label": "Bett",
+            "value": 4,
+            "count": 1
+          },
+          {
+            "icon": "sandalen",
+            "label": "Sandalen",
+            "value": 1,
+            "count": 2
+          }
+        ],
+        "done": "Genau! So steht es auch im Buch: Ein Haus im Wert von 10 Deben wurde gegen zwei Tücher (zusammen 6 Deben) und ein Bett (4 Deben) getauscht."
+      },
+      {
+        "step": "Tausch 2 von 3",
+        "text": "Ein Bauer möchte einen goldenen Armreif für 6 Deben. Was kann er dafür geben? (Werte für das Spiel ausgedacht)",
+        "target": {
+          "icon": "armreif",
+          "label": "Armreif",
+          "value": 6
+        },
+        "goods": [
+          {
+            "icon": "getreidesack",
+            "label": "Getreide",
+            "value": 2,
+            "count": 3
+          },
+          {
+            "icon": "fischkorb",
+            "label": "Fische",
+            "value": 1,
+            "count": 2
+          },
+          {
+            "icon": "oelkrug",
+            "label": "Krug Öl",
+            "value": 5,
+            "count": 1
+          }
+        ],
+        "done": "Ein guter Tausch! Es gibt sogar mehrere richtige Lösungen – Hauptsache, der Wert stimmt."
+      },
+      {
+        "step": "Tausch 3 von 3",
+        "text": "Jetzt wird es kniffliger: Ein Bett kostet 4 Deben. Finde Waren mit genau diesem Wert. (Werte für das Spiel ausgedacht)",
+        "target": {
+          "icon": "bett",
+          "label": "Bett",
+          "value": 4
+        },
+        "goods": [
+          {
+            "icon": "oelkrug",
+            "label": "Krug Öl",
+            "value": 3,
+            "count": 1
+          },
+          {
+            "icon": "sandalen",
+            "label": "Sandalen",
+            "value": 2,
+            "count": 1
+          },
+          {
+            "icon": "fischkorb",
+            "label": "Fische",
+            "value": 1,
+            "count": 1
+          }
+        ],
+        "done": "Perfekt ausgeglichen! Die Waage zeigt: Beide Seiten sind gleich viel wert."
+      }
+    ],
+    "help": "Tippe auf eine Ware, um sie auf die rechte Waagschale zu legen. Tippst du sie auf der Waage an, nimmst du sie wieder herunter."
+  },
+  "units": {
+    "title": "Schat und Deben",
+    "questions": [
+      {
+        "step": "Rechenfrage 1 von 2",
+        "q": "Für kleinere Werte gab es den Schat. 12 Schat ergeben 1 Deben. Ein Armreif ist 1 Deben wert. Wie viele Schat sind das?",
+        "options": [
+          "7 Schat",
+          "12 Schat",
+          "90 Schat"
+        ],
+        "correct": 1,
+        "hint": "Lies noch einmal genau: Wie viele Schat ergeben einen Deben?",
+        "explain": "Richtig: 1 Deben = 12 Schat."
+      },
+      {
+        "step": "Rechenfrage 2 von 2",
+        "q": "1 Schat entsprach 7,5 Gramm Gold. Ein Deben (12 Schat) wog also …",
+        "options": [
+          "12 Gramm Gold",
+          "90 Gramm Gold",
+          "75 Gramm Gold"
+        ],
+        "correct": 1,
+        "hint": "Rechne 12 × 7,5. Tipp: 10 × 7,5 = 75, dazu noch 2 × 7,5.",
+        "explain": "Genau: 12 × 7,5 g = 90 g Gold. So steht es im Buch."
+      }
+    ]
+  },
+  "taxIntro": [
+    {
+      "speaker": "Händlerin Meret",
+      "text": "Puh, das war ein guter Markttag! Aber dort kommt schon der Schreiber des Pharaos …"
+    },
+    {
+      "speaker": "Händlerin Meret",
+      "text": "Der Bau und die Pflege der Tempel, Paläste und Gräber kosten riesige Summen. Deshalb zahlt jeder Steuern – nur die Adligen nicht."
+    },
+    {
+      "speaker": "Händlerin Meret",
+      "text": "Bezahlt wird nicht mit Geld, sondern mit Waren: mit Getreidesäcken, Tieren oder anderen Dingen. Rechnest du mit?"
+    }
+  ],
+  "taxes": {
+    "title": "Die Steuerlast",
+    "questions": [
+      {
+        "step": "Steuer-Beispiel 1 von 3",
+        "q": "Fischer geben einen Teil ihres Fangs ab. Beispiel: Ein Fischer fängt 20 Fische und muss jeden 5. Fisch abgeben. Wie viele Fische gibt er ab?",
+        "options": [
+          "4 Fische",
+          "5 Fische",
+          "15 Fische"
+        ],
+        "correct": 0,
+        "hint": "Zähle in Fünferschritten bis 20: 5, 10, 15, 20 – wie oft?",
+        "explain": "Richtig: 20 : 5 = 4. Der Fischer gibt 4 Fische ab. (Ausgedachtes Rechenbeispiel)"
+      },
+      {
+        "step": "Steuer-Beispiel 2 von 3",
+        "q": "Nach der Flut vermessen die Schreiber die Felder und schätzen die Ernte. Beispiel: Ein Bauer erntet 30 Säcke Getreide, der Schreiber verlangt 10 Säcke. Wie viele Säcke bleiben der Familie?",
+        "options": [
+          "10 Säcke",
+          "40 Säcke",
+          "20 Säcke"
+        ],
+        "correct": 2,
+        "hint": "Abgeben heißt: weniger. Rechne 30 − 10.",
+        "explain": "Genau: 30 − 10 = 20 Säcke bleiben der Familie. (Ausgedachtes Rechenbeispiel)"
+      },
+      {
+        "step": "Steuer-Beispiel 3 von 3",
+        "q": "Händler zahlen eine Steuer auf Waren, die sie ein- oder ausführen. Beispiel: Ein Händler bringt 12 Krüge Öl und gibt jeden 4. Krug ab. Wie viele Krüge darf er behalten?",
+        "options": [
+          "3 Krüge",
+          "9 Krüge",
+          "8 Krüge"
+        ],
+        "correct": 1,
+        "hint": "Erst ausrechnen, wie viele er abgibt (12 : 4), dann von 12 abziehen.",
+        "explain": "Richtig: Er gibt 12 : 4 = 3 Krüge ab und behält 12 − 3 = 9 Krüge. (Ausgedachtes Rechenbeispiel)"
+      }
+    ]
+  },
+  "truefalse": {
+    "title": "Stimmt das?",
+    "step": "Zum Schluss",
+    "text": "Was weißt du über die Steuern im Alten Ägypten?",
+    "statements": [
+      {
+        "text": "Die Adligen mussten keine Steuern zahlen.",
+        "true": true,
+        "explain": "Alle zahlten Steuern – außer den Adligen."
+      },
+      {
+        "text": "Die Steuern wurden mit Goldmünzen bezahlt.",
+        "true": false,
+        "explain": "Bis zum Ende des Neuen Reiches gab es keine Münzen. Bezahlt wurde mit Waren wie Getreide oder Tieren."
+      },
+      {
+        "text": "Zu den Frondiensten gehörte es, Kanäle zu reparieren oder im Steinbruch zu arbeiten.",
+        "true": true,
+        "explain": "Solche öffentlichen Arbeiten hießen Frondienste. Reiche bezahlten manchmal Arme, die für sie arbeiteten."
+      },
+      {
+        "text": "Wer einen Teil seiner Ernte versteckte, wurde belohnt.",
+        "true": false,
+        "explain": "Im Gegenteil: Ein Fellache, der Ernte versteckte, wurde mit Stockschlägen bestraft."
+      }
+    ],
+    "done": "Super! Die Schreiber zählten sogar das Vieh der Fellachen – ihnen entging fast nichts."
+  },
+  "outro": [
+    {
+      "speaker": "Händlerin Meret",
+      "text": "Du kannst tauschen und rechnen wie ein echter Marktprofi, {name}!"
+    },
+    {
+      "speaker": "Händlerin Meret",
+      "text": "Übrigens: Erst Ptolemaios I. ließ um 304 v. Chr. Münzen mit seinem Kopf prägen. Bis dahin wurde getauscht."
+    }
+  ]
+}

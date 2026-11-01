@@ -1,0 +1,167 @@
+{
+  "_hinweis": "Station 15 „Wissenschaft im alten Ägypten“. Fachgrundlage: Buchvorlage S. 112–113. Sternkundiger Senu ist eine erfundene Figur. Die Zahlzeichen sind nach der Abbildung im Buch selbst gezeichnet.",
+  "npcName": "Sternkundiger Senu",
+  "npcTexture": "npc-gelehrter-gross",
+  "npcScale": 0.86,
+  "intro": [
+    {
+      "speaker": "Sternkundiger Senu",
+      "text": "Sei gegrüßt, {name}! Ich bin Senu. Hier im Haus der Gelehrten messen wir die Zeit, Längen und Gewichte – und wir rechnen viel."
+    },
+    {
+      "speaker": "Sternkundiger Senu",
+      "text": "Unsere Zahlen schreiben wir mit Zeichen: ein Strich für 1, ein Bogen für 10, ein Schnörkel für 100 und eine Lotusblume für 1000."
+    },
+    {
+      "speaker": "Sternkundiger Senu",
+      "text": "Eine Null gibt es nicht. Wir setzen die Zeichen einfach nebeneinander. Probier es selbst!"
+    }
+  ],
+  "build": {
+    "title": "Der Zahlenbaukasten",
+    "text": "Lege diese Zahl mit ägyptischen Zeichen. Jedes Antippen legt ein Zeichen auf den Papyrus.",
+    "undo": "Ein Zeichen wegnehmen",
+    "empty": "Noch leer – tippe auf ein Zahlzeichen.",
+    "emptyHint": "Tippe zuerst auf die Zahlzeichen, um die Zahl zu legen.",
+    "wrong": "Auf dem Papyrus steht {sum}, gesucht ist {n}. Zähle Tausender, Hunderter, Zehner und Einer einzeln.",
+    "reveal": "Tipp: Du brauchst {parts}.",
+    "done": "Richtig! {n} schreibt man mit {parts}.",
+    "rounds": [
+      23,
+      314,
+      1205
+    ]
+  },
+  "read": {
+    "title": "Zahlen lesen",
+    "questions": [
+      {
+        "step": "Teil 2 von 4 · Zahl 1 von 2",
+        "number": 132,
+        "q": "Welche Zahl steht auf dem Papyrus?",
+        "options": [
+          "231",
+          "132",
+          "1032"
+        ],
+        "correct": 1,
+        "hint": "Ein Schnörkel = 100, jeder Bogen = 10, jeder Strich = 1.",
+        "explain": "Genau: 1 Schnörkel, 3 Bögen und 2 Striche = 132."
+      },
+      {
+        "step": "Teil 2 von 4 · Zahl 2 von 2",
+        "number": 2041,
+        "q": "Und diese Zahl? Achtung: Es gibt keine Null!",
+        "options": [
+          "241",
+          "2401",
+          "2041"
+        ],
+        "correct": 2,
+        "hint": "Zwei Lotusblumen, keine Schnörkel, vier Bögen, ein Strich.",
+        "explain": "Richtig: 2 Lotusblumen, 4 Bögen und 1 Strich = 2041. Da es keine Null gibt, fehlen die Hunderter einfach."
+      }
+    ]
+  },
+  "timeIntro": [
+    {
+      "speaker": "Sternkundiger Senu",
+      "text": "Auch die Zeit messen wir genau. Mit der Sonnenuhr: ein Querholz im rechten Winkel über einem Balken mit Mess-Skala."
+    },
+    {
+      "speaker": "Sternkundiger Senu",
+      "text": "Und mit der Wasseruhr: Aus einem geeichten Gefäß fließt das Wasser durch ein Loch im Boden langsam in ein anderes. Am Wasserstand erkennt man die Zeit."
+    }
+  ],
+  "time": {
+    "title": "Kalender und Elle",
+    "questions": [
+      {
+        "step": "Teil 3 von 4 · Frage 1 von 3",
+        "q": "Unser Jahr hat zwölf Monate mit je 30 Tagen. Wie viele Tage sind das?",
+        "options": [
+          "300 Tage",
+          "360 Tage",
+          "365 Tage"
+        ],
+        "correct": 1,
+        "hint": "Rechne 12 × 30. Tipp: 10 × 30 = 300, dazu 2 × 30.",
+        "explain": "Richtig: 12 × 30 = 360 Tage. Dazu kommen noch 5 Festtage für Osiris, Horus, Seth, Isis und Nephthys – zusammen 365 Tage."
+      },
+      {
+        "step": "Teil 3 von 4 · Frage 2 von 3",
+        "q": "Wann beginnt das ägyptische Jahr?",
+        "options": [
+          "Am 1. Januar",
+          "Am 19. Juli",
+          "Am 24. Dezember"
+        ],
+        "correct": 1,
+        "hint": "Es ist mitten im Sommer.",
+        "explain": "Genau: Das Jahr beginnt am 19. Juli. Unser heutiger Kalender geht auf den Kalender der Ägypter zurück."
+      },
+      {
+        "step": "Teil 3 von 4 · Frage 3 von 3",
+        "q": "Eine königliche Elle (52,4 cm) hat 7 Handbreit, jede Handbreit hat 4 Finger. Wie viele Finger hat eine Elle?",
+        "options": [
+          "11 Finger",
+          "28 Finger",
+          "24 Finger"
+        ],
+        "correct": 1,
+        "hint": "Rechne 7 × 4.",
+        "explain": "Richtig: 7 × 4 = 28 Finger. Als Maße benutzten die Ägypter Körpermaße."
+      }
+    ]
+  },
+  "nightBanner": "Die Nacht bricht herein …",
+  "nightIntro": [
+    {
+      "speaker": "Sternkundiger Senu",
+      "text": "Sieh nur, {name}! Nachts beobachten wir den Himmel ganz genau."
+    }
+  ],
+  "truefalse": {
+    "title": "Stimmt das?",
+    "step": "Teil 4 von 4",
+    "text": "Was wussten die Ägypter über den Himmel – und über ihre Messgeräte?",
+    "statements": [
+      {
+        "text": "Die Ägypter kannten den Polarstern und die Sternbilder Großer und Kleiner Bär.",
+        "true": true,
+        "explain": "Sie erkannten eine Vielzahl von Sternen und Sternbildern."
+      },
+      {
+        "text": "Sie konnten Merkur, Venus, Mars, Jupiter und Saturn mit bloßem Auge unterscheiden.",
+        "true": true,
+        "explain": "Diese Planeten sind ohne Fernrohr sichtbar."
+      },
+      {
+        "text": "Die Wasseruhr funktioniert nur, wenn die Sonne scheint.",
+        "true": false,
+        "explain": "Die Wasseruhr funktioniert tagsüber und nachts – das war ihr großer Vorteil."
+      },
+      {
+        "text": "Die ägyptischen Zahlen hatten ein Zeichen für die Null.",
+        "true": false,
+        "explain": "Es gab keine Null. Jede Einheit hatte ihr eigenes Zeichen."
+      },
+      {
+        "text": "Man weiß sicher, dass die Ägypter Finsternisse im Voraus berechnen konnten.",
+        "true": false,
+        "explain": "Sie kannten Sonnen- und Mondfinsternisse. Ob sie diese erklären oder voraussagen konnten, weiß man aber nicht."
+      }
+    ],
+    "done": "Wunderbar! Du hast den Blick eines echten Sternkundigen."
+  },
+  "outro": [
+    {
+      "speaker": "Sternkundiger Senu",
+      "text": "Du rechnest und beobachtest wie ein Gelehrter, {name}!"
+    },
+    {
+      "speaker": "Sternkundiger Senu",
+      "text": "Östlich des Deltas wohnt Heiler Sabu. Bei ihm erfährst du, wie die Ägypter Kranke behandelt haben."
+    }
+  ]
+}

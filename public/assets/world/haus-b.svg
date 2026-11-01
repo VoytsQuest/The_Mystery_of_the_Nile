@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 230" width="220" height="230">
+<defs>
+<linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cf955a"/><stop offset="1" stop-color="#a86f3c"/></linearGradient>
+<linearGradient id="r" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e6bd84"/><stop offset="1" stop-color="#d2a468"/></linearGradient>
+</defs>
+<path d="M18,84 L26,36 L194,36 L202,84 Z" fill="url(#r)" stroke="#3d2412" stroke-width="3" stroke-linejoin="round"/>
+<path d="M120,36 L126,8 L190,8 L194,36 Z" fill="#d9ad72" stroke="#3d2412" stroke-width="3" stroke-linejoin="round"/>
+<path d="M126,8 h64 v-0" stroke="#3d2412"/>
+<rect x="18" y="84" width="184" height="134" rx="4" fill="url(#w)" stroke="#3d2412" stroke-width="3"/>
+<rect x="18" y="84" width="184" height="11" fill="#e2b47a" stroke="#3d2412" stroke-width="2.5"/>
+<g stroke="#8f5a2e" stroke-width="2" opacity=".5" fill="none"><path d="M30,130 h40 M130,120 h50 M40,180 h30 M150,190 h30 M100,160 h20"/></g>
+<path d="M44,218 L44,150 Q66,128 88,150 L88,218 Z" fill="#3b2412" stroke="#3d2412" stroke-width="3"/>
+<rect x="132" y="128" width="40" height="28" rx="2" fill="#3b2412" stroke="#3d2412" stroke-width="3"/>
+<rect x="122" y="196" width="60" height="22" fill="#9b6a3a" stroke="#3d2412" stroke-width="2.5"/>
+<g fill="#b8823f" stroke="#3d2412" stroke-width="2"><ellipse cx="136" cy="196" rx="9" ry="4"/><ellipse cx="160" cy="196" rx="9" ry="4"/></g>
+<g stroke="#c0392b" stroke-width="4" stroke-linecap="round"><line x1="28" y1="92" x2="70" y2="92"/></g>
+</svg>
